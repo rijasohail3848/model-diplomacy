@@ -84,9 +84,10 @@ sup { font-size: 7pt; line-height: 0; }
 <h4>Summary</h4>
 <p>When a language model reads a word, it turns it into a long list of numbers that stands for what it knows about
 that word. Researchers at Stanford recently showed that this list can be translated from one model to another with a
-simple geometric step (a rotation), and the second model will use it as if it were its own. They tested only facts
-both models already knew. This note asks a harder question: if the second model gets a fact <i>wrong</i>, can the
-first model's translated list correct it?</p>
+simple geometric step (a rotation), and the second model will use it as if it were its own. They also showed, as a
+first example, that this can sometimes rescue facts the second model fails to recall. This note looks at that case in
+depth: if the second model gets a fact <i>wrong</i>, how often can the first model's translated list correct it, in
+which areas, in which languages, and why?</p>
 <p>Often, yes. A small model that places the city of Carora in Canada says Venezuela once it receives the other
 model's list for "Carora". Across thousands of facts, this fixes 48–56% of misplaced cities, 34% of drugs whose use the
 model got wrong, and 25% of companies placed in the wrong country. The model's own list fixes only 8–16% of the same
@@ -6985,9 +6986,11 @@ turns one model's keys so they line up with the other's. <b>Layer</b>: models pr
 one model's keys up with another's, and then swapped keys: in the second model, the key for "Vietnam" was replaced with
 the first model's rotated key for "France". The second model then answered as if it had read "France". The name refers
 to the idea that well-trained models end up with similar pictures of the world.</p>
-<p>In all their tests, both models already knew the facts. The swapped key only had to say <i>which</i> country was meant;
-the second model supplied the answer from its own memory. Whether a key can also bring in knowledge the second model
-lacks was not tested.</p>
+<p>Most of their tests used facts both models already knew, so the swapped key only had to say <i>which</i> country was
+meant. In a final proof of concept, they took facts the second model failed to recall but appears to store somewhere
+(they call these <i>dark memories</i>) and showed that a rotated key from the first model recovers 18% of them. That
+raises open questions this note takes up: how often a rotated key corrects wrong answers in general, whether this holds
+beyond geography (medicines, companies) and across languages, and what the geometry looks like when it works.</p>
 <div class="aside"><h5>An everyday comparison</h5>
 <p>Picture two maps of the same region, drawn by different people at different angles and sizes. By matching a few
 landmarks that appear on both, you can work out how to turn and resize one map to fit the other. After that, any point
@@ -9225,6 +9228,8 @@ the result is what it shows about how models store knowledge.</li>
 <li><b>The recipient must know the answer word.</b> The key helps SmolLM2 choose Venezuela; it cannot teach it a country
 it has never heard of.</li>
 <li><b>Imperfect labels.</b> "Gets it wrong" is judged from one question, and Wikidata's lists of drug uses are incomplete.</li>
+<li><b>Dark memories not separated.</b> Plato's Key distinguishes facts the recipient stores but fails to recall; this
+note has not yet checked which of its gap facts are of that kind.</li>
 <li><b>Related work</b> on aligning and combining models has not yet been reviewed in full.</li>
 </ul>
 <p>Next steps include more model pairs, larger models, choosing layers for each domain, and harder kinds of facts.</p>

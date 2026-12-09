@@ -1,117 +1,120 @@
-# Model Diplomacy: Borrowed Knowledge
+# Borrowed Knowledge
 
-**When one AI model gets a fact wrong, another model's internal representation of that fact can often fix the answer, with no retraining and no text passed between them.**
+**Rija Sohail** · December 2026 · [Research note (PDF)](paper/borrowed_knowledge.pdf)
 
-📄 **Read the research note:** [Borrowed Knowledge (PDF, 13 pages)](paper/borrowed_knowledge.pdf)
+[Plato's Key](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key) (Cheng, Liu, Yau, Ré, 2026) showed that a rotation and one global scale, fit in closed form, let one LLM use another's representations. As a proof of concept, rotated donor keys also unlocked 18% of a recipient's *dark memories*: facts it stores but fails to recall. How far does this go when the recipient gets a fact wrong? Does it hold beyond simple factual recall, across scripts, and what does the geometry look like when it works?
 
-🔗 **Builds on:** [Plato's Key](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key), Hazy Research, Stanford (V. Cheng, J. Liu, M. Yau, C. Ré, Nov 2026)
+For example, SmolLM2-1.7B, prompted with "Fact: Carora is a city in the country of", answers "Canada". We take Qwen2.5-1.5B's hidden state at "Carora", rotate and scale it, and swap it in for SmolLM2's state at a *different* city. SmolLM2 answers "Venezuela" (Fig. 1).
 
-![Rotated keys from one model land in the right place in another](figures/fig_maps.png)
+![Rotated donor keys land among the right cities in the recipient's space](figures/fig_maps.png)
 
-*Each dot is a city as SmolLM2 stores it internally. The rings are Qwen's versions, translated into SmolLM2's space with one rotation. Right: SmolLM2 alone says Carora is in Canada. Given Qwen's translated key, it says Venezuela.*
+*Figure 1. City keys in SmolLM2's representation space (dots) and Qwen's rotated keys for held-out cities (rings), in a 2-D projection fit on SmolLM2's keys alone. Right: SmolLM2's own key for Carora sits away from Venezuela; Qwen's rotated key lands among Venezuelan cities.*
 
----
+Our main findings:
 
-## The idea in one minute
+- **Rotated donor keys correct facts the recipient gets wrong.** On cities the recipient places in the wrong country, the rotated donor key gives the right country 56% of the time for SmolLM2 and 48% for OLMo-2-1B, against 16% and 8% for the recipient's own key and under 1% for controls (Fig. 2).
+- **The effect holds beyond geography.** Drugs (what they treat): 34% vs 12%. Companies (home country): 25% vs 8%.
+- **The recipient misfiles; the donor key refiles.** A rotated key lands nearest the *same city* in 68% of held-out cases, out of 1,077. For misplaced cities, the recipient's own key often sits among the wrong country's cities, and the donor key moves it into the right neighbourhood (57% vs 28%; Fig. 3).
+- **Keys cross scripts.** A rotation fit only on English names transfers keys built from Arabic, Chinese and Japanese names (40–53%, vs 8–12% when the recipient reads the name itself), in proportion to the donor's fluency (Fig. 5).
 
-When a language model reads a word such as "Carora", it turns it into a long list of numbers: its **key** for that word. Plato's Key showed that one model's keys can be lined up with another's using a single **rotation**, learned from facts both models know. Then a key from model A can be placed inside model B, and B answers as if it had read the word itself.
+These results fit Plato's Key's reading of failed recall: often the recipient's representation is misplaced, not missing, and a better-placed key from another model can fix it.
 
-That work used only facts **both** models knew. This project asks a harder question:
+## 1. Rotated keys correct wrong answers
 
-> If model B gets a fact **wrong**, can model A's rotated key correct it?
+We use Qwen2.5-1.5B as donor and SmolLM2-1.7B and OLMo-2-1B as recipients, with facts from Wikidata. A *gap fact* is one the donor answers correctly and the recipient does not. We fit the map on 70% of facts both models recall, never on gap facts, and swap each gap subject's key into a prompt about a different subject with a different answer, so a correct answer can only come from the swapped key.
 
-Often, yes.
+![Accuracy on gap facts](figures/fig_gaps.png)
 
-| Subject | Small model alone | With the other model's key |
+*Figure 2. Accuracy on facts the recipient gets wrong. Error bars: 95% Wilson intervals over three splits. Paired sign tests, donor vs own key: p = 4×10⁻¹⁹, 2×10⁻⁴⁰, 7×10⁻⁷, 9×10⁻³⁴. Random rotation and the recipient's mean key stay at 0–6%.*
+
+| Subject | Recipient alone | With rotated donor key |
 |---|---|---|
-| Carora (city) | Canada ❌ | **Venezuela** ✅ |
-| Gqeberha (city) | Ethiopia ❌ | **South Africa** ✅ |
-| Thiamazole (drug) | fungal infections ❌ | **hyperthyroidism** ✅ |
-| Velpatasvir (drug) | certain types of cancer ❌ | **hepatitis C** ✅ |
-| Axa (company) | Luxembourg ❌ | **France** ✅ |
-| Jungheinrich (company) | Switzerland ❌ | **Germany** ✅ |
+| Gqeberha | Ethiopia | **South Africa** |
+| Thiamazole | fungal infections | **hyperthyroidism** |
+| Velpatasvir | certain types of cancer | **hepatitis C** |
+| Axa | Luxembourg | **France** |
+| Jungheinrich | Switzerland | **Germany** |
 
-*Real outputs. Donor: Qwen2.5-1.5B. Recipients: SmolLM2-1.7B and OLMo-2-1B. Facts from Wikidata.*
+The effect survives the obvious confounds. Restricting to cases where the recipient named a different country, the donor key is right 53% (SmolLM2) and 48% (OLMo-2) of the time. Scored against shuffled answers, donor-key outputs match only about 3%, so the key is not a bias toward common countries. For drugs, many first-pass "gaps" were rewordings ("seizures" for *epilepsy*); on 55 strict gaps with no shared word or synonym, the result held (34% vs 12%).
 
-## Main results
+*One model's key can supply a fact another model gets wrong, across three domains and two recipients.*
 
-![Accuracy on facts the recipient gets wrong](figures/fig_gaps.png)
+## 2. Why it works: the donor key lands in the right neighbourhood
 
-| Domain (recipient) | Facts it gets wrong | Donor's rotated key | Recipient's own key | Random rotation |
-|---|---|---|---|---|
-| Cities (SmolLM2) | 74 | **56%** | 16% | 1% |
-| Cities (OLMo-2) | 138 | **48%** | 8% | 1% |
-| Drugs, what they treat (SmolLM2) | 55 | **34%** | 12% | 5% |
-| Companies, home country (SmolLM2) | 347 | **25%** | 8% | 1% |
+Plato's Key showed that representations are interchangeable. We look at *where* a rotated key lands in the recipient's space, using stored keys only.
 
-Three random splits, 95% confidence intervals, paired sign tests (p from 7×10⁻⁷ to 2×10⁻⁴⁰). The rotation never sees a test fact, and the key is placed into a sentence about a *different* subject, so the right answer can only come from the key.
-
-## Why it works
-
-**The two models' maps line up.** For cities the rotation never saw, the translated key lands closest to the *same city* 68% of the time, out of 1,077 cities (random rotation: 0.3%). For cities the recipient gets wrong, its own key often sits among the wrong country's cities; the donor's key moves it into the right neighbourhood (57% vs 28%).
-
-**Answers move across the map.** Blending the recipient's own key into the donor's step by step, accuracy rises from 14% to 66%, and the answers travel geographically: Awka goes Indonesia → Ghana → Nigeria.
+- **The maps align closely.** For 331 held-out cities, the nearest recipient key to the rotated donor key is the same city in 225 cases (68%) and a city in the same country in 310 (94%). Under a random rotation: 0.3%.
+- **Misplaced cities are misfiled.** Among the ten nearest known cities, the majority country is correct 57% of the time around the donor key and 28% around the recipient's own key. SmolLM2 files Gqeberha among Egyptian cities; Qwen's key places it next to Bulawayo, Potchefstroom and Gaborone.
+- **Blending moves the answer across the map.** Interpolating from the recipient's key (0) to the donor's (1), accuracy rises from 14% to 66%, and intermediate answers move geographically: Awka goes Indonesia → Ghana → Nigeria; Carora goes India → Honduras → Venezuela (Fig. 3, left).
+- **The shared map is broad.** Transfer is weak from the donor's first few layers and flat at 53–70% from layer 8 on (Fig. 3, right).
 
 <p>
-<img src="figures/fig_dial.png" width="49%" alt="Blending the two keys">
-<img src="figures/fig_layers.png" width="49%" alt="Which layers carry the shared map">
+<img src="figures/fig_dial.png" width="49%" alt="Interpolating between own and donor key">
+<img src="figures/fig_layers.png" width="49%" alt="Transfer accuracy by layer pair">
 </p>
 
-## It also crosses languages
+*Figure 3. Left: accuracy on 74 misplaced cities as the key moves from the recipient's own (0) to the rotated donor key (1). Right: validation transfer accuracy for each donor and recipient layer.*
 
-The rotation is learned from **English names only**, yet a key Qwen builds from an **Arabic, Chinese or Japanese** name still works inside SmolLM2, which only reads English: 40–53% correct, against 8–12% when SmolLM2 reads the foreign name itself. Transfer is strongest in the language the donor knows best.
+*The recipient's own representation is often in the wrong place; a rotated key from another model puts it back.*
 
-![Across languages](figures/fig_languages.png)
+## 3. Keys cross scripts
 
-## Possible uses, and what did not work
+We fit the rotation on English names only, then give the donor each name in Arabic, Chinese, Japanese, German or French. The recipient sees only English.
 
-What this could be useful for:
-- **Studying how models store knowledge.** Different models, from different teams and data, organise facts in nearly the same geometry. This is a cheap probe of that shared structure.
-- **Model-to-model knowledge transfer without text.** Settings where models can exchange internal states but not prompts or weights.
-- **Diagnosing what a model knows.** Looking at where a model places an entity, compared with a stronger model, shows *why* it answers wrongly (e.g. Gqeberha stored among Egyptian cities).
+![Transfer across languages](figures/fig_languages.png)
 
-Tested and **did not** beat simple baselines (reported in full):
-- **Reading foreign technical terms:** for drug names written in Chinese, translating first (71%) beats passing the key (44%). For Japanese drug names the key fails.
-- **Detecting a model's own mistakes** from how well its keys transfer: no better than chance at the fact level (AUC 0.50).
+*Figure 4. Qwen2.5-1.5B → SmolLM2-1.7B. Orange: recipient reads the foreign name. Blue: donor key from the foreign name. Grey ring: donor key from the English name. Random controls 2–4%.*
 
-**Limits:** small models (1–2B), one donor, simple one-step facts. If you can ask the donor directly, it is right on every one of these facts; the interest is in what this shows about shared representations.
+For non-Latin scripts the recipient alone gets 8–12% right; the donor's key from the same name, 40–53%. Per fact, a foreign key keeps 86–102% of the English key's accuracy when the donor can name the answer in that language (3-shot), and 45–51% when it cannot (Fig. 5).
 
-## Run it
+![Transfer by donor fluency](figures/fig_fluency.png)
+
+*Figure 5. Foreign-key accuracy as a share of English-key accuracy, split by whether the donor can name the capital in that language.*
+
+*A language reaches the shared space only as well as the donor knows it.*
+
+## 4. What did not work
+
+- **Foreign technical terms.** Keys from Chinese drug names transfer (44% vs 1% reading the name), but translating first and querying in English is better (71%). For Japanese drug names the key fails (5%, control level).
+- **Finding a model's errors.** Transfer rates track fluency across five languages (Spearman 0.90, n = 5) but do not flag individual errors beyond a 3-shot check (AUC 0.50).
+
+![Drug names in other languages](figures/fig_drugs_translate.png)
+
+## Looking ahead
+
+Rotated keys from one LLM can correct another's wrong answers, and the geometry suggests why: models agree not only on which entity a name denotes but on where it sits among everything else they know. This is a small study (1–2B models, one donor, one-hop facts), and we have not yet checked which of our gap facts are dark memories in Plato's Key's sense. Natural next steps: more and larger model pairs, per-domain layer selection, and multi-hop relations.
+
+## Reproduce
 
 ```bash
 uv venv .venv --python 3.12 && uv pip install --python .venv/bin/python -r requirements.txt
-.venv/bin/python src/fetch_cities.py                   # Wikidata -> data/cities_en.json
-.venv/bin/python src/gap_test.py                       # knowledge-gap test: Qwen2.5-1.5B -> SmolLM2-1.7B
-.venv/bin/python src/mechanism.py                      # where the keys land (no model run)
-.venv/bin/python src/dial.py                           # blend own key -> donor key
-.venv/bin/python src/make_paper_figures.py && python3 src/make_paper.py   # figures + paper HTML
+.venv/bin/python src/fetch_cities.py          # Wikidata -> data/cities_en.json
+.venv/bin/python src/gap_test.py              # gap test: Qwen2.5-1.5B -> SmolLM2-1.7B
+.venv/bin/python src/mechanism.py             # where rotated keys land (no model run)
+.venv/bin/python src/dial.py                  # interpolate own key -> donor key
+.venv/bin/python src/make_paper_figures.py && python3 src/make_paper.py
 ```
 
-Small models in bfloat16, one loaded at a time. Data used here is included in `data/`; every model output behind every number is in `results/`. Large hidden-state caches are not included and are rebuilt on first run.
+Facts are in `data/` and every model output behind every number is in `results/`. Hidden-state caches are rebuilt on first run.
 
-## Repository map
-
-| Path | What it is |
+| Path | Contents |
 |---|---|
-| [`paper/`](paper/) | The research note (PDF + HTML) and its figures |
-| [`src/run.py`](src/run.py) | Core method: key extraction, rotation fit, layer search, swaps, controls |
-| [`src/gap_test.py`](src/gap_test.py), [`src/gap_checks.py`](src/gap_checks.py) | Knowledge-gap test and its robustness checks (cities, companies) |
-| [`src/med_gap_test.py`](src/med_gap_test.py), [`src/med_gap_checks.py`](src/med_gap_checks.py) | Medical case study (drug → condition treated) |
-| [`src/mechanism.py`](src/mechanism.py), [`src/dial.py`](src/dial.py) | Why it works: alignment, neighbourhoods, blending |
-| [`src/fetch_*.py`](src/) | Wikidata fact collection |
-| [`results/`](results/) | Every run's summary and all model outputs |
-| [`CASE_STUDY.md`](CASE_STUDY.md) | Short write-up of the findings |
+| [`paper/`](paper/) | Research note (PDF, HTML) and figures |
+| [`src/run.py`](src/run.py) | Key extraction, Procrustes fit, layer search, swaps, controls |
+| [`src/gap_test.py`](src/gap_test.py), [`src/gap_checks.py`](src/gap_checks.py) | Gap test and confound checks (cities, companies) |
+| [`src/med_gap_test.py`](src/med_gap_test.py), [`src/med_gap_checks.py`](src/med_gap_checks.py) | Drugs (condition treated) |
+| [`src/mechanism.py`](src/mechanism.py), [`src/dial.py`](src/dial.py) | Alignment, neighbourhoods, interpolation |
+| [`results/`](results/) | Per-run summaries and all outputs |
 
-## Credit
+## Acknowledgements
 
-The transfer method is from **[Plato's Key](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key)** by Vivien Cheng, Jerry Liu, Morris Yau and Chris Ré (Hazy Research, Stanford). This project extends their tests to facts the recipient gets wrong, to other languages, and to an analysis of why it works. All facts come from [Wikidata](https://www.wikidata.org).
+The transfer method is from [Plato's Key](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key) by Vivien Cheng, Jerry Liu, Morris Yau and Chris Ré (Hazy Research, Stanford). Facts are from [Wikidata](https://www.wikidata.org).
 
 ---
 
-# Lab notebook: full experiment log
+# Lab notebook
 
-Everything below is the detailed, chronological record of each experiment, with setups, tables and caveats.
-
+The full chronological record of each experiment, with setups, tables and caveats.
 
 ## Part 0: does an English-fit rotation carry Arabic?
 
@@ -124,7 +127,7 @@ Stanford, 25 Nov 2026): <https://hazyresearch.stanford.edu/blog/2026-11-25-plato
 
 Plato's Key shows that one LLM's internal "key" for a subject (the hidden state at the last token of
 "France") can be rotated and rescaled into a different LLM. The recipient then retrieves the right
-fact ("Paris") as if it had read "France" itself. The original work is English-only.
+fact ("Paris") as if it had read "France" itself. The original work tests English names only.
 
 **My question:** fit that rotation on **English names only**. Then give the donor the subject's
 **Arabic name** (Arabic script, Arabic prefix). Does the *same* rotation still carry it into an English

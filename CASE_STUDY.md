@@ -7,8 +7,9 @@
 ## Overview
 Independent research project. Role: sole researcher. Done over three days (6–8 Dec 2026). I extended Stanford
 Hazy Research's "Plato's Key" (Nov 2026), which moves a fact's internal representation from one model to
-another with a single rotation. I tested questions the original left open: does it work across
-languages, can it fix facts the receiving model gets wrong, and does it help with technical terms?
+another with a single rotation. The original tested English names only, and showed as a proof of concept that rotated keys can unlock some
+"dark memories" (facts the recipient stores but fails to recall). I tested how far this goes: does it work across
+languages, how often does it fix facts the receiving model gets wrong, in which domains, and why?
 
 Four findings:
 1. **It fills knowledge gaps.** On cities an English model places in the wrong country, a key from another
@@ -29,8 +30,9 @@ transfer reached a median 41%.
 That work left two open questions:
 - **Language.** Every experiment was in English. Is the shared space language-independent, or is it really
   an English space? Most small open models are trained mostly on English.
-- **Knowledge.** Every swap used facts both models already knew, so the key only had to say *which*
-  entity. Can it also carry something the receiving model doesn't know?
+- **Knowledge.** Most swaps used facts both models already knew, so the key only had to say *which*
+  entity. A final proof of concept recovered 18% of the recipient's "dark memories". How often, and in which
+  domains, can a key fix facts the receiving model gets wrong?
 
 My goal: test both honestly with small open models anyone can run, and report whatever came out.
 
@@ -177,7 +179,8 @@ matter more than compute.
 
 ## 2-minute verbal version
 "Stanford showed last month that you can move a fact from one AI model into another with just a rotation,
-no training, but only in English and only for facts both models already knew. I tested both limits.
+no training. They tested English names, mostly on facts both models knew, with a small proof of concept on facts
+the receiving model fails to recall. I pushed on both.
 First, I found cities that an English model places in the wrong country, like saying Machala is in Brazil.
 Passing in another model's internal representation fixed about half of them, on two different recipient
 models, against under 2% for random controls. So the shared space carries knowledge, not just a pointer. It also fixed about a third of the drugs a small
