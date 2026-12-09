@@ -1,0 +1,11 @@
+.venv/
+results/*/cache_*
+__pycache__/
+logs/
+results/gap_test/cache_*
+
+# social drafts, not part of the research repo
+posts/
+.DS_Store
+*.npz
+!results/mechanism_pca.npz

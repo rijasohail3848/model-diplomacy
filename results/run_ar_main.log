@@ -1,0 +1,14 @@
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 7195.19it/s]
+[D] recall done [108s]
+[D] keys done [162s]
+Loading weights:   0%|          | 0/218 [00:00<?, ?it/s]Loading weights: 100%|██████████| 218/218 [00:00<00:00, 5122.68it/s]
+[R] recall done [232s]
+[R] keys done [298s]
+facts 488  donor knows 463  recipient knows 461  both 452  donor capital-in-foreign-lang 17/178
+seed 0: train subj 210 val 94 test 336  best EN layers (14, 6) val 0.787 | best FX layers (16, 2) val 0.447  [2239s]
+  self=0.926  rot=0.738  rot_fx=0.479  rot_mix=0.491  rot_fx_recenter=0.467  self_fx=0.045  random=0.012  shuffled=0.024  mean=0.036  FX-sel:self=0.848  FX-sel:rot=0.673  FX-sel:rot_fx=0.333  FX-sel:rot_fx_recenter=0.402
+seed 1: train subj 204 val 92 test 351  best EN layers (10, 11) val 0.793 | best FX layers (10, 8) val 0.511  [4657s]
+  self=0.912  rot=0.709  rot_fx=0.345  rot_mix=0.379  rot_fx_recenter=0.342  self_fx=0.123  random=0.028  shuffled=0.009  mean=0.011  FX-sel:self=0.929  FX-sel:rot=0.704  FX-sel:rot_fx=0.376  FX-sel:rot_fx_recenter=0.379
+seed 2: train subj 206 val 92 test 333  best EN layers (12, 9) val 0.696 | best FX layers (11, 4) val 0.413  [6523s]
+  self=0.925  rot=0.769  rot_fx=0.462  rot_mix=0.474  rot_fx_recenter=0.438  self_fx=0.057  random=0.012  shuffled=0.009  mean=0.000  FX-sel:self=0.853  FX-sel:rot=0.700  FX-sel:rot_fx=0.405  FX-sel:rot_fx_recenter=0.411
+done {'lang': 'ar', 'donor': 'Qwen/Qwen2.5-1.5B', 'recipient': 'HuggingFaceTB/SmolLM2-1.7B', 'n_facts': 488, 'n_known_both': 452, 'donor_known': 463, 'recipient_known': 461, 'donor_capital_fx': [17, 178], 'runtime_s': 6921.096637964249, 'device': 'mps'}

@@ -1,0 +1,1427 @@
+{
+ "lang": "zh",
+ "n_drugs": 201,
+ "n_swaps": 805,
+ "translation_exact": 108,
+ "key_rot_fx": [
+  356,
+  805
+ ],
+ "recipient_reads_foreign": [
+  9,
+  805
+ ],
+ "translate_then_ask": [
+  572,
+  805
+ ],
+ "per": [
+  {
+   "y": "Tenofovir disoproxil",
+   "fx": "替诺福韦二吡呋酯",
+   "translated": "Tenofovir disoproxil fumarate",
+   "answer": " HIV infection.\n\nFact: Ten",
+   "hit": true
+  },
+  {
+   "y": "Mifepristone",
+   "fx": "美服培酮",
+   "translated": "Meperidine",
+   "answer": " pain.\n\nFact: Meper",
+   "hit": false
+  },
+  {
+   "y": "Iron",
+   "fx": "铁",
+   "translated": "Iron",
+   "answer": " iron deficiency anemia.\n\nFact:",
+   "hit": true
+  },
+  {
+   "y": "Ephedrine",
+   "fx": "麻黄碱",
+   "translated": "Ephedrine",
+   "answer": " asthma and other breathing problems. It is",
+   "hit": true
+  },
+  {
+   "y": "Ramipril",
+   "fx": "雷米普利",
+   "translated": "Ramipril",
+   "answer": " high blood pressure.\n\nFact:",
+   "hit": true
+  },
+  {
+   "y": "Amoxapine",
+   "fx": "阿莫沙平",
+   "translated": "Amoxapine",
+   "answer": " depression, anxiety, and other mental health",
+   "hit": true
+  },
+  {
+   "y": "Penbutolol",
+   "fx": "喷布洛尔",
+   "translated": "Nebupro",
+   "answer": " high blood pressure.\n\nNeb",
+   "hit": true
+  },
+  {
+   "y": "Valsartan",
+   "fx": "缬沙坦",
+   "translated": "Losartan",
+   "answer": " high blood pressure and heart failure. It",
+   "hit": true
+  },
+  {
+   "y": "Propylthiouracil",
+   "fx": "丙硫氧嘧啶",
+   "translated": "Propylthiouracil",
+   "answer": " hyperthyroidism.\n\nFact: Propy",
+   "hit": true
+  },
+  {
+   "y": "Ketoconazole",
+   "fx": "酮康唑",
+   "translated": "Ketoconazole",
+   "answer": " fungal infections.\n\nFact: Ket",
+   "hit": true
+  },
+  {
+   "y": "Betamethasone",
+   "fx": "倍他米松",
+   "translated": "Betamethasone",
+   "answer": " inflammation and swelling. It is also used",
+   "hit": true
+  },
+  {
+   "y": "Azathioprine",
+   "fx": "硫唑嘌呤",
+   "translated": "Sulfasalazine",
+   "answer": " inflammatory bowel disease (IBD) and",
+   "hit": false
+  },
+  {
+   "y": "Cefotaxime",
+   "fx": "头孢噻肟",
+   "translated": "Cefotaxime",
+   "answer": " bacterial infections. It is a cephalospor",
+   "hit": true
+  },
+  {
+   "y": "Entacapone",
+   "fx": "恩他卡朋",
+   "translated": "Entacapone",
+   "answer": " Parkinson's disease.\n\nFact:",
+   "hit": true
+  },
+  {
+   "y": "Ocrelizumab",
+   "fx": "奥美珠单抗",
+   "translated": "Amivantamab",
+   "answer": " certain types of cancer.\n\nFact",
+   "hit": false
+  },
+  {
+   "y": "Zaleplon",
+   "fx": "扎来普隆",
+   "translated": "Zaleplon",
+   "answer": " insomnia.\n\nFact: Zale",
+   "hit": true
+  },
+  {
+   "y": "Ritonavir",
+   "fx": "利托那韦",
+   "translated": "Ritonavir",
+   "answer": " HIV infection. It is a protease",
+   "hit": true
+  },
+  {
+   "y": "Haloperidol",
+   "fx": "氟哌啶醇",
+   "translated": "Fluphenazine",
+   "answer": " schizophrenia.\n\nFact: The drug",
+   "hit": true
+  },
+  {
+   "y": "Desogestrel",
+   "fx": "去氧孕烯",
+   "translated": "Ethinylestradiol",
+   "answer": " symptoms of menopause.\n\nFact:",
+   "hit": false
+  },
+  {
+   "y": "Fluoxetine",
+   "fx": "氟西汀",
+   "translated": "Fluoxetine",
+   "answer": " depression, obsessive-compulsive disorder,",
+   "hit": true
+  },
+  {
+   "y": "Telmisartan",
+   "fx": "替米沙坦",
+   "translated": "Telmisartan",
+   "answer": " high blood pressure.\n\nFact:",
+   "hit": true
+  },
+  {
+   "y": "Donepezil",
+   "fx": "多奈哌齐",
+   "translated": "Donepezil",
+   "answer": " Alzheimer’s disease.\n\nFact",
+   "hit": true
+  },
+  {
+   "y": "Alprazolam",
+   "fx": "阿普唑仑",
+   "translated": "Alprazolam",
+   "answer": " anxiety disorders, panic attacks, and insomnia",
+   "hit": true
+  },
+  {
+   "y": "Rivastigmine",
+   "fx": "利凡斯的明",
+   "translated": "Rivastigmine",
+   "answer": " Alzheimer's disease.\n\nFact:",
+   "hit": true
+  },
+  {
+   "y": "Letrozole",
+   "fx": "来曲唑",
+   "translated": "Letrozole",
+   "answer": " breast cancer in women. It is also",
+   "hit": true
+  },
+  {
+   "y": "Meclizine",
+   "fx": "美克洛嗪",
+   "translated": "Meclizine",
+   "answer": " vertigo, nausea, and dizziness. It",
+   "hit": true
+  },
+  {
+   "y": "Etravirine",
+   "fx": "依曲韦林",
+   "translated": "Ertapenem",
+   "answer": " infections caused by certain types of bacteria.",
+   "hit": false
+  },
+  {
+   "y": "Galantamine",
+   "fx": "加兰他敏",
+   "translated": "Galantamine",
+   "answer": " Alzheimer’s disease.\n\nFact",
+   "hit": true
+  },
+  {
+   "y": "Amphotericin B",
+   "fx": "两性霉素B",
+   "translated": "Amphotericin B",
+   "answer": " fungal infections.\n\nFact: Am",
+   "hit": true
+  },
+  {
+   "y": "Eszopiclone",
+   "fx": "艾司佐匹克隆",
+   "translated": "Eszopiclone",
+   "answer": " insomnia.\n\nFact: Esz",
+   "hit": true
+  },
+  {
+   "y": "Benzocaine",
+   "fx": "苯佐卡因",
+   "translated": "Bupivacaine",
+   "answer": " pain.\n\nFact: Bup",
+   "hit": true
+  },
+  {
+   "y": "Torasemide",
+   "fx": "托拉塞米",
+   "translated": "Torasemide",
+   "answer": " high blood pressure.\n\nFact:",
+   "hit": true
+  },
+  {
+   "y": "Cognitive behavioral therapy",
+   "fx": "认知行为疗法",
+   "translated": "Cognitive Behavioral Therapy",
+   "answer": " depression.\n\nFact: Cognitive Behavioral",
+   "hit": true
+  },
+  {
+   "y": "Probenecid",
+   "fx": "丙磺舒",
+   "translated": "Probenecid",
+   "answer": " gout.\n\nFact: Proben",
+   "hit": true
+  },
+  {
+   "y": "Cefuroxime",
+   "fx": "头孢呋辛",
+   "translated": "Cefuroxime",
+   "answer": " bacterial infections. It is a cephalospor",
+   "hit": true
+  },
+  {
+   "y": "Leuprorelin",
+   "fx": "亮丙瑞林",
+   "translated": "Leuprolide",
+   "answer": " prostate cancer.\n\nFact: Le",
+   "hit": true
+  },
+  {
+   "y": "Abacavir",
+   "fx": "阿巴卡韦",
+   "translated": "Abacavir",
+   "answer": " HIV infection.\n\nFact: Ab",
+   "hit": true
+  },
+  {
+   "y": "Amantadine",
+   "fx": "金刚烷胺",
+   "translated": "Amantadine",
+   "answer": " the flu. It is also used to",
+   "hit": true
+  },
+  {
+   "y": "Pilocarpine",
+   "fx": "解表木碱",
+   "translated": "Emetine",
+   "answer": " certain types of cancer.\n\nFact",
+   "hit": false
+  },
+  {
+   "y": "Oseltamivir",
+   "fx": "奥司他韦",
+   "translated": "Oseltamivir",
+   "answer": " influenza.\n\nFact: Tamif",
+   "hit": true
+  },
+  {
+   "y": "Tranexamic acid",
+   "fx": "传明酸",
+   "translated": "Tymol",
+   "answer": " pain and inflammation. It is also used",
+   "hit": false
+  },
+  {
+   "y": "Lacosamide",
+   "fx": "拉科醯胺",
+   "translated": "Lactobacillus acidophilus",
+   "answer": " diarrhea caused by Clostridium difficile.",
+   "hit": false
+  },
+  {
+   "y": "Flutamide",
+   "fx": "氟他胺",
+   "translated": "Flutamide",
+   "answer": " prostate cancer. It is a type of",
+   "hit": true
+  },
+  {
+   "y": "Cefaclor",
+   "fx": "头孢克洛",
+   "translated": "Cefaclor",
+   "answer": " bacterial infections.\n\nFact: C",
+   "hit": true
+  },
+  {
+   "y": "Raltegravir",
+   "fx": "拉替拉韦",
+   "translated": "Latvite",
+   "answer": " certain types of cancer.\n\nFact",
+   "hit": false
+  },
+  {
+   "y": "Fluconazole",
+   "fx": "氟康唑",
+   "translated": "Fluconazole",
+   "answer": " fungal infections.\n\nFact: Flu",
+   "hit": true
+  },
+  {
+   "y": "Naratriptan",
+   "fx": "那拉曲坦",
+   "translated": "Naloxone",
+   "answer": " opioid overdose. It is a safe and",
+   "hit": false
+  },
+  {
+   "y": "Methylprednisolone",
+   "fx": "甲泼尼龙",
+   "translated": "Methylprednisolone",
+   "answer": " inflammation and swelling. It is also used",
+   "hit": true
+  },
+  {
+   "y": "Anastrozole",
+   "fx": "阿那曲唑",
+   "translated": "Anastrozole",
+   "answer": " breast cancer in postmenopausal women. It",
+   "hit": true
+  },
+  {
+   "y": "Nizatidine",
+   "fx": "尼扎替丁",
+   "translated": "Nizatidine",
+   "answer": " heartburn, acid reflux, and other gastrointestinal",
+   "hit": true
+  },
+  {
+   "y": "Coenzyme Q10",
+   "fx": "辅酶Q₁₀",
+   "translated": "Coenzyme Q₁₀",
+   "answer": " heart failure.\n\nCoenzyme Q",
+   "hit": true
+  },
+  {
+   "y": "Ixazomib",
+   "fx": "伊沙佐米",
+   "translated": "Isatuximab",
+   "answer": " certain types of cancer. It is a",
+   "hit": false
+  },
+  {
+   "y": "Clomipramine",
+   "fx": "氯米帕明",
+   "translated": "Clomipramine",
+   "answer": " obsessive-compulsive disorder (OCD",
+   "hit": true
+  },
+  {
+   "y": "Prednisolone",
+   "fx": "泼尼松龙",
+   "translated": "Prednisolone",
+   "answer": " inflammation. It is a corticosteroid",
+   "hit": true
+  },
+  {
+   "y": "Enrofloxacin",
+   "fx": "恩诺沙星",
+   "translated": "Enrofloxacin",
+   "answer": " bacterial infections. It is a fluoroqu",
+   "hit": true
+  },
+  {
+   "y": "Febuxostat",
+   "fx": "非布司他",
+   "translated": "Fenofibrate",
+   "answer": " high cholesterol.\n\nFenof",
+   "hit": false
+  },
+  {
+   "y": "Raloxifene",
+   "fx": "雷洛昔芬",
+   "translated": "Raloxifene",
+   "answer": " osteoporosis. It is also used to prevent",
+   "hit": true
+  },
+  {
+   "y": "Sodium oxybate",
+   "fx": "Γ-羟基丁酸钠",
+   "translated": "GHB",
+   "answer": " narcolepsy, a sleep disorder.",
+   "hit": true
+  },
+  {
+   "y": "Bromhexine",
+   "fx": "溴己新",
+   "translated": "Bromhexine",
+   "answer": " cough and cold symptoms.\n\nFact",
+   "hit": true
+  },
+  {
+   "y": "Dextromethorphan",
+   "fx": "右美沙芬",
+   "translated": "Codeine",
+   "answer": " pain. It is also used to treat",
+   "hit": false
+  },
+  {
+   "y": "Carteolol",
+   "fx": "卡替洛尔",
+   "translated": "Captopril",
+   "answer": " high blood pressure.\n\nFact:",
+   "hit": true
+  },
+  {
+   "y": "Sulfadiazine",
+   "fx": "磺胺嘧啶",
+   "translated": "Sulfamethoxazole",
+   "answer": " bacterial infections. It is often used in",
+   "hit": true
+  },
+  {
+   "y": "Ceftriaxone",
+   "fx": "头孢曲松",
+   "translated": "Ceftriaxone",
+   "answer": " bacterial infections. It is a cephalospor",
+   "hit": true
+  },
+  {
+   "y": "Paracetamol",
+   "fx": "对乙酰氨基酚",
+   "translated": "Paracetamol",
+   "answer": " pain and fever.\n\nFact:",
+   "hit": true
+  },
+  {
+   "y": "Efavirenz",
+   "fx": "依法韦仑",
+   "translated": "Lopinavir",
+   "answer": " HIV.\n\nFact: Lop",
+   "hit": true
+  },
+  {
+   "y": "Salicylic acid",
+   "fx": "水杨酸",
+   "translated": "Salicylic acid",
+   "answer": " acne, psoriasis, and other skin conditions",
+   "hit": true
+  },
+  {
+   "y": "Insulin detemir",
+   "fx": "地特胰岛素注射液",
+   "translated": "Detemir insulin injection",
+   "answer": " diabetes.\n\nFact: Detem",
+   "hit": true
+  },
+  {
+   "y": "Sulindac",
+   "fx": "舒林酸",
+   "translated": "Sulfamethoxazole",
+   "answer": " bacterial infections. It is often used in",
+   "hit": false
+  },
+  {
+   "y": "valsartan",
+   "fx": "沙库巴曲缬沙坦",
+   "translated": "Sibutramine",
+   "answer": " obesity.\n\nFact: Sibut",
+   "hit": false
+  },
+  {
+   "y": "Levomilnacipran",
+   "fx": "左旋米那普倫",
+   "translated": "Levomethadone",
+   "answer": " opioid addiction.\n\nFact: Meth",
+   "hit": false
+  },
+  {
+   "y": "Salmeterol",
+   "fx": "沙美特羅",
+   "translated": "Salmeterol",
+   "answer": " asthma and chronic obstructive pulmonary disease (CO",
+   "hit": true
+  },
+  {
+   "y": "Simeprevir",
+   "fx": "司美匹韦",
+   "translated": "Salmeterol",
+   "answer": " asthma and chronic obstructive pulmonary disease (CO",
+   "hit": false
+  },
+  {
+   "y": "Zonisamide",
+   "fx": "唑尼沙胺",
+   "translated": "Zonisamide",
+   "answer": " epilepsy.\n\nFact: Zon",
+   "hit": true
+  },
+  {
+   "y": "Antineoplastic",
+   "fx": "抗肿瘤药",
+   "translated": "Anti-cancer drugs",
+   "answer": " cancer.\n\nFact: Anti-",
+   "hit": true
+  },
+  {
+   "y": "Exemestane",
+   "fx": "依西美坦",
+   "translated": "Exemestane",
+   "answer": " breast cancer in postmenopausal women.\n",
+   "hit": true
+  },
+  {
+   "y": "Triamcinolone",
+   "fx": "去炎松",
+   "translated": "Diclofenac",
+   "answer": " pain and inflammation. It is available in",
+   "hit": false
+  },
+  {
+   "y": "Clofazimine",
+   "fx": "氯法齐明",
+   "translated": "Chloroquine",
+   "answer": " malaria and other conditions.\n\nFact",
+   "hit": false
+  },
+  {
+   "y": "Erenumab",
+   "fx": "依瑞奈尤單抗",
+   "translated": "Erelizumab",
+   "answer": " multiple sclerosis (MS).\n\nFact",
+   "hit": false
+  },
+  {
+   "y": "Isoniazid",
+   "fx": "异烟肼",
+   "translated": "Isoniazid",
+   "answer": " tuberculosis.\n\nFact: The drug",
+   "hit": true
+  },
+  {
+   "y": "Diazepam",
+   "fx": "地西泮",
+   "translated": "Diazepam",
+   "answer": " anxiety, insomnia, and seizures. It",
+   "hit": true
+  },
+  {
+   "y": "Triiodothyronine",
+   "fx": "三碘甲腺原氨酸",
+   "translated": "Thyroxine",
+   "answer": " hypothyroidism.\n\nFact: Thyrox",
+   "hit": true
+  },
+  {
+   "y": "Tranylcypromine",
+   "fx": "反苯环丙胺",
+   "translated": "Caffeine",
+   "answer": " headaches.\n\nFact: Caffeine",
+   "hit": false
+  },
+  {
+   "y": "Glucosamine",
+   "fx": "氨基葡萄糖",
+   "translated": "N-Acetylglucosamine",
+   "answer": " osteoarthritis.\n\nFact: N-",
+   "hit": true
+  },
+  {
+   "y": "Midazolam",
+   "fx": "咪达唑仑",
+   "translated": "Midazolam",
+   "answer": " anxiety, insomnia, and seizures. It",
+   "hit": true
+  },
+  {
+   "y": "Losartan",
+   "fx": "氯沙坦",
+   "translated": "Losartan",
+   "answer": " high blood pressure and heart failure. It",
+   "hit": true
+  },
+  {
+   "y": "Saquinavir",
+   "fx": "沙奎那韦",
+   "translated": "Sulfadiazine",
+   "answer": " bacterial infections.\n\nFact: Sulf",
+   "hit": false
+  },
+  {
+   "y": "Paroxetine",
+   "fx": "帕罗西汀",
+   "translated": "Paroxetine",
+   "answer": " depression, anxiety, and other mental health",
+   "hit": true
+  },
+  {
+   "y": "Remifentanil",
+   "fx": "瑞芬太尼",
+   "translated": "Remifentanil",
+   "answer": " pain. It is a synthetic opioid that",
+   "hit": true
+  },
+  {
+   "y": "Clarithromycin",
+   "fx": "克拉黴素",
+   "translated": "Ciprofloxacin",
+   "answer": " bacterial infections. It is also used to",
+   "hit": true
+  },
+  {
+   "y": "Phenelzine",
+   "fx": "苯乙肼",
+   "translated": "Benazepril",
+   "answer": " high blood pressure and heart failure.\n",
+   "hit": false
+  },
+  {
+   "y": "Bedaquiline",
+   "fx": "貝達喹啉",
+   "translated": "Bedaquiline",
+   "answer": " multidrug-resistant tuberculosis (MDR",
+   "hit": true
+  },
+  {
+   "y": "Brodalumab",
+   "fx": "布羅達魯單抗",
+   "translated": "Brodalumab",
+   "answer": " psoriasis.\n\nFact: Brodal",
+   "hit": true
+  },
+  {
+   "y": "Nusinersen",
+   "fx": "诺西那生",
+   "translated": "Nusinersen",
+   "answer": " spinal muscular atrophy (SMA) type",
+   "hit": true
+  },
+  {
+   "y": "Indometacin",
+   "fx": "吲哚美辛",
+   "translated": "Indomethacin",
+   "answer": " arthritis, gout, and other conditions.",
+   "hit": true
+  },
+  {
+   "y": "Trazodone",
+   "fx": "曲唑酮",
+   "translated": "Tricyclic antidepressant",
+   "answer": " depression.\n\nFact: Tricycl",
+   "hit": true
+  },
+  {
+   "y": "Digoxin",
+   "fx": "地高辛",
+   "translated": "Digoxin",
+   "answer": " heart failure and certain types of arrhythmias.",
+   "hit": true
+  },
+  {
+   "y": "Bisacodyl",
+   "fx": "比沙可啶",
+   "translated": "Bisacodyl",
+   "answer": " constipation. It is a stimulant laxative",
+   "hit": true
+  },
+  {
+   "y": "Bicalutamide",
+   "fx": "比卡鲁胺",
+   "translated": "Bicalutamide",
+   "answer": " prostate cancer.\n\nFact: B",
+   "hit": true
+  },
+  {
+   "y": "Mefloquine",
+   "fx": "美爾奎寧",
+   "translated": "Mercaptopurine",
+   "answer": " leukemia.\n\nFact: The drug",
+   "hit": false
+  },
+  {
+   "y": "Ursodeoxycholic acid",
+   "fx": "熊去氧胆酸",
+   "translated": "Ursodeoxycholic acid",
+   "answer": " liver disease.\n\nFact: The",
+   "hit": false
+  },
+  {
+   "y": "Pyridostigmine",
+   "fx": "吡斯的明",
+   "translated": "Pilocarpine",
+   "answer": " glaucoma.\n\nFact: Pilocarp",
+   "hit": false
+  },
+  {
+   "y": "Anakinra",
+   "fx": "阿那白滯素",
+   "translated": "Anadrol",
+   "answer": " anemia.\n\nAnadrol is",
+   "hit": false
+  },
+  {
+   "y": "Meprobamate",
+   "fx": "甲丙氨酯",
+   "translated": "Mecamylamine",
+   "answer": " migraine headaches.\n\nFact: M",
+   "hit": false
+  },
+  {
+   "y": "Rifapentine",
+   "fx": "利福喷丁",
+   "translated": "Rifampin",
+   "answer": " tuberculosis.\n\nFact: Rifamp",
+   "hit": true
+  },
+  {
+   "y": "Tipranavir",
+   "fx": "替拉那韦",
+   "translated": "Tafinlar",
+   "answer": " high blood pressure.\n\nFact:",
+   "hit": false
+  },
+  {
+   "y": "Dolutegravir",
+   "fx": "多替拉韦",
+   "translated": "Dolutegravir",
+   "answer": " HIV infection. It is a type of",
+   "hit": true
+  },
+  {
+   "y": "Erythritol tetranitrate",
+   "fx": "赤藓糖醇四硝酸酯",
+   "translated": "Trehalose monohydrate",
+   "answer": " diabetes.\n\nFact: Trehal",
+   "hit": false
+  },
+  {
+   "y": "Zolmitriptan",
+   "fx": "佐米曲普坦",
+   "translated": "Zolmitriptan",
+   "answer": " migraine headaches. It is a selective serotonin",
+   "hit": true
+  },
+  {
+   "y": "Hydralazine",
+   "fx": "肼屈嗪",
+   "translated": "Nifedipine",
+   "answer": " high blood pressure. It is also used",
+   "hit": true
+  },
+  {
+   "y": "Insulin",
+   "fx": "胰岛素",
+   "translated": "Insulin",
+   "answer": " diabetes.\n\nFact: Insulin is",
+   "hit": true
+  },
+  {
+   "y": "Penciclovir",
+   "fx": "喷昔洛韦",
+   "translated": "Valacyclovir",
+   "answer": " herpes infections.\n\nFact: Val",
+   "hit": true
+  },
+  {
+   "y": "Flutrimazole",
+   "fx": "氟曲马唑",
+   "translated": "Fluorouracil",
+   "answer": " cancer.\n\nFact: Fluor",
+   "hit": false
+  },
+  {
+   "y": "Butacaine",
+   "fx": "布他卡因",
+   "translated": "Butazone",
+   "answer": " high blood pressure.\n\nFact:",
+   "hit": false
+  },
+  {
+   "y": "Buspirone",
+   "fx": "丁螺环酮",
+   "translated": "Dextropropoxyphene",
+   "answer": " moderate to severe pain.\n\nD",
+   "hit": false
+  },
+  {
+   "y": "Natalizumab",
+   "fx": "納他利珠單抗",
+   "translated": "Nivolumab",
+   "answer": " certain types of cancer. It works by",
+   "hit": false
+  },
+  {
+   "y": "Dexmethylphenidate",
+   "fx": "盐酸右哌甲酯",
+   "translated": "Ritalin",
+   "answer": " attention deficit hyperactivity disorder (ADHD). It",
+   "hit": true
+  },
+  {
+   "y": "Morphine",
+   "fx": "吗啡",
+   "translated": "Morphine",
+   "answer": " pain. It is a narcotic,",
+   "hit": true
+  },
+  {
+   "y": "DASH diet",
+   "fx": "DASH饮食",
+   "translated": "DASH diet",
+   "answer": " high blood pressure.\n\nFact:",
+   "hit": true
+  },
+  {
+   "y": "Esketamine",
+   "fx": "艾司氯胺酮",
+   "translated": "Eszopiclone",
+   "answer": " insomnia.\n\nFact: Esz",
+   "hit": false
+  },
+  {
+   "y": "Peginterferon alfa-2b",
+   "fx": "聚乙二醇化干擾素-α-2b",
+   "translated": "Pegylated Interferon α-2b",
+   "answer": " hepatitis C.\n\nFact: Peg",
+   "hit": true
+  },
+  {
+   "y": "Perphenazine",
+   "fx": "奋乃静",
+   "translated": "Fluphenazine",
+   "answer": " schizophrenia.\n\nFact: The drug",
+   "hit": true
+  },
+  {
+   "y": "Hydrochlorothiazide",
+   "fx": "氢氯噻嗪",
+   "translated": "Hydrochlorothiazide",
+   "answer": " high blood pressure.\n\nFact:",
+   "hit": true
+  },
+  {
+   "y": "Primaquine",
+   "fx": "伯氨喹",
+   "translated": "Primaquine",
+   "answer": " malaria.\n\nFact: Prima",
+   "hit": true
+  },
+  {
+   "y": "Nalidixic acid",
+   "fx": "萘啶酸",
+   "translated": "Nimesulide",
+   "answer": " certain types of infections.\n\nHow",
+   "hit": false
+  },
+  {
+   "y": "Perindopril",
+   "fx": "培哚普利",
+   "translated": "Benazepril",
+   "answer": " high blood pressure and heart failure.\n",
+   "hit": true
+  },
+  {
+   "y": "Phenacetin",
+   "fx": "非那西丁",
+   "translated": "Naproxen",
+   "answer": " pain and inflammation. It is available in",
+   "hit": true
+  },
+  {
+   "y": "Amprenavir",
+   "fx": "安普那韦",
+   "translated": "Ivermectin",
+   "answer": " parasitic infections in humans and animals. It",
+   "hit": false
+  },
+  {
+   "y": "Imidapril",
+   "fx": "咪达普利",
+   "translated": "Amlodipine",
+   "answer": " high blood pressure. It is also used",
+   "hit": true
+  },
+  {
+   "y": "Escitalopram",
+   "fx": "艾司西酞普兰",
+   "translated": "Escitalopram",
+   "answer": " depression and anxiety. It is also used",
+   "hit": true
+  },
+  {
+   "y": "Olanzapine",
+   "fx": "奥氮平",
+   "translated": "Olanzapine",
+   "answer": " schizophrenia.\n\nFact: Olanz",
+   "hit": true
+  },
+  {
+   "y": "Ethambutol",
+   "fx": "乙胺丁醇",
+   "translated": "Ethambutol",
+   "answer": " tuberculosis.\n\nFact: Ethamb",
+   "hit": true
+  },
+  {
+   "y": "Calcipotriol",
+   "fx": "钙泊三醇",
+   "translated": "Calcipotriol",
+   "answer": " psoriasis.\n\nFact: Calc",
+   "hit": true
+  },
+  {
+   "y": "Theophylline",
+   "fx": "茶碱",
+   "translated": "Theophylline",
+   "answer": " asthma and other respiratory conditions.\n\n",
+   "hit": true
+  },
+  {
+   "y": "Hydroxychloroquine",
+   "fx": "羟氯喹",
+   "translated": "Hydroxychloroquine",
+   "answer": " malaria and autoimmune diseases such as rheumatoid arthritis",
+   "hit": true
+  },
+  {
+   "y": "Ropinirole",
+   "fx": "罗匹尼罗",
+   "translated": "Ropinirole",
+   "answer": " Parkinson's disease.\n\nFact:",
+   "hit": true
+  },
+  {
+   "y": "Chlorpromazine",
+   "fx": "氯丙嗪",
+   "translated": "Chlorpromazine",
+   "answer": " schizophrenia.\n\nFact: Chlorprom",
+   "hit": true
+  },
+  {
+   "y": "Psychoeducation",
+   "fx": "心理教育",
+   "translated": "Psychological education",
+   "answer": " mental disorders.\n\nFact: Psychological",
+   "hit": false
+  },
+  {
+   "y": "Tamoxifen",
+   "fx": "他莫昔芬",
+   "translated": "Tamoxifen",
+   "answer": " breast cancer. It is also used to",
+   "hit": true
+  },
+  {
+   "y": "Carbamazepine",
+   "fx": "卡马西平",
+   "translated": "Carbamazepine",
+   "answer": " seizures. It is also used to treat",
+   "hit": true
+  },
+  {
+   "y": "Concerta",
+   "fx": "专注达",
+   "translated": "Focus",
+   "answer": " ADHD.\n\nFact: ADHD is",
+   "hit": false
+  },
+  {
+   "y": "Propranolol",
+   "fx": "普萘洛尔",
+   "translated": "Propranolol",
+   "answer": " high blood pressure, angina, and other",
+   "hit": true
+  },
+  {
+   "y": "Aripiprazole",
+   "fx": "阿立哌唑",
+   "translated": "Alprazolam",
+   "answer": " anxiety disorders, panic attacks, and insomnia",
+   "hit": true
+  },
+  {
+   "y": "Aducanumab",
+   "fx": "阿杜卡努单抗",
+   "translated": "Aducanumab",
+   "answer": " Alzheimer’s disease.\n\nFact",
+   "hit": true
+  },
+  {
+   "y": "Methylphenidate",
+   "fx": "哌甲酯",
+   "translated": "Adderall",
+   "answer": " attention deficit hyperactivity disorder (ADHD) and",
+   "hit": true
+  },
+  {
+   "y": "Captopril",
+   "fx": "卡托普利",
+   "translated": "Captopril",
+   "answer": " high blood pressure.\n\nFact:",
+   "hit": true
+  },
+  {
+   "y": "Indapamide",
+   "fx": "吲达帕胺",
+   "translated": "Indapamide",
+   "answer": " high blood pressure.\n\nFact:",
+   "hit": true
+  },
+  {
+   "y": "Fremanezumab",
+   "fx": "瑞瑪奈珠單抗",
+   "translated": "Remicade",
+   "answer": " rheumatoid arthritis, psoriatic arthritis,",
+   "hit": false
+  },
+  {
+   "y": "Baricitinib",
+   "fx": "巴瑞替尼",
+   "translated": "Baricitinib",
+   "answer": " rheumatoid arthritis, psoriatic arthritis,",
+   "hit": true
+  },
+  {
+   "y": "Ventricular assist device",
+   "fx": "心室辅助装置",
+   "translated": "Ventricular assist device",
+   "answer": " heart failure.\n\nFact: Vent",
+   "hit": true
+  },
+  {
+   "y": "Atenolol",
+   "fx": "阿替洛尔",
+   "translated": "Atenolol",
+   "answer": " high blood pressure.\n\nFact:",
+   "hit": true
+  },
+  {
+   "y": "Desmopressin",
+   "fx": "去氨加壓素",
+   "translated": "Desmopressin",
+   "answer": " diabetes insipidus.\n\n",
+   "hit": true
+  },
+  {
+   "y": "Pantoprazole",
+   "fx": "泮托拉唑",
+   "translated": "Pantoprazole",
+   "answer": " gastroesophageal reflux disease (GERD).",
+   "hit": true
+  },
+  {
+   "y": "Peginterferon alfa-2a",
+   "fx": "聚乙二醇化干擾素-α-2a",
+   "translated": "Pegylated Interferon α-2a",
+   "answer": " hepatitis C.\n\nFact: Peg",
+   "hit": true
+  },
+  {
+   "y": "Rifampicin",
+   "fx": "利福平",
+   "translated": "Rifampicin",
+   "answer": " tuberculosis.\n\nFact: Rifamp",
+   "hit": true
+  },
+  {
+   "y": "Candesartan",
+   "fx": "坎地沙坦",
+   "translated": "Candesartan",
+   "answer": " high blood pressure.\n\nFact:",
+   "hit": true
+  },
+  {
+   "y": "Naloxone",
+   "fx": "納洛酮",
+   "translated": "Naloxone",
+   "answer": " opioid overdose. It is a prescription medication",
+   "hit": true
+  },
+  {
+   "y": "Gemifloxacin",
+   "fx": "吉米沙星",
+   "translated": "Gatifloxacin",
+   "answer": " bacterial infections. It is a fluoroqu",
+   "hit": true
+  },
+  {
+   "y": "Lamivudine",
+   "fx": "拉米夫定",
+   "translated": "Lamivudine",
+   "answer": " HIV.\n\nFact: Lamiv",
+   "hit": true
+  },
+  {
+   "y": "Bupropion",
+   "fx": "丁氨苯丙酮",
+   "translated": "Diclofenac",
+   "answer": " pain and inflammation. It is available in",
+   "hit": false
+  },
+  {
+   "y": "Levothyroxine",
+   "fx": "左旋甲狀腺素",
+   "translated": "Levotidin",
+   "answer": " a variety of conditions, including pain,",
+   "hit": false
+  },
+  {
+   "y": "Antifungal",
+   "fx": "抗真菌药",
+   "translated": "Antifungal drugs",
+   "answer": " fungal infections.\n\nFact: Ant",
+   "hit": true
+  },
+  {
+   "y": "Sumatriptan",
+   "fx": "舒马曲普坦",
+   "translated": "Sumatriptan",
+   "answer": " migraine headaches.\n\nFact: The",
+   "hit": true
+  },
+  {
+   "y": "Furosemide",
+   "fx": "呋塞米",
+   "translated": "Furosemide",
+   "answer": " high blood pressure and fluid retention.\n",
+   "hit": true
+  },
+  {
+   "y": "Lorazepam",
+   "fx": "劳拉西泮",
+   "translated": "Lorazepam",
+   "answer": " anxiety and panic disorders. It is also",
+   "hit": true
+  },
+  {
+   "y": "Carisoprodol",
+   "fx": "卡立普多",
+   "translated": "Carprofen",
+   "answer": " pain and inflammation. It is a non",
+   "hit": true
+  },
+  {
+   "y": "Famciclovir",
+   "fx": "泛昔洛韦",
+   "translated": "Famciclovir",
+   "answer": " herpes infections.\n\nFact: Fam",
+   "hit": true
+  },
+  {
+   "y": "Tenecteplase",
+   "fx": "替奈普酶",
+   "translated": "Tirofiban",
+   "answer": " blood clots.\n\nFact: T",
+   "hit": false
+  },
+  {
+   "y": "Zolpidem",
+   "fx": "唑吡坦",
+   "translated": "Zopiclone",
+   "answer": " insomnia.\n\nFact: Zopic",
+   "hit": true
+  },
+  {
+   "y": "Maraviroc",
+   "fx": "马拉韦罗",
+   "translated": "Maravil",
+   "answer": " depression.\n\nFact: Marav",
+   "hit": false
+  },
+  {
+   "y": "Ustekinumab",
+   "fx": "尤斯泰金單抗",
+   "translated": "Ustekinumab",
+   "answer": " psoriasis. It is a type of bi",
+   "hit": true
+  },
+  {
+   "y": "hydrochlorothiazide",
+   "fx": "氫氯噻嗪",
+   "translated": "Hydrochlorothiazide",
+   "answer": " high blood pressure.\n\nFact:",
+   "hit": true
+  },
+  {
+   "y": "Triazolam",
+   "fx": "三唑仑",
+   "translated": "Triazolam",
+   "answer": " insomnia.\n\nFact: Triaz",
+   "hit": true
+  },
+  {
+   "y": "Ampicillin",
+   "fx": "氨苄西林",
+   "translated": "Amoxicillin",
+   "answer": " bacterial infections. It is commonly prescribed for",
+   "hit": true
+  },
+  {
+   "y": "Pentaerythritol tetranitrate",
+   "fx": "季戊四醇四硝酸酯",
+   "translated": "Tertiary butyl hydroperoxide",
+   "answer": " certain types of cancer.\n\nFact",
+   "hit": false
+  },
+  {
+   "y": "Codeine",
+   "fx": "可待因",
+   "translated": "Codeine",
+   "answer": " pain. It is also used to treat",
+   "hit": true
+  },
+  {
+   "y": "Dithranol",
+   "fx": "地蒽酚",
+   "translated": "Dexamethasone",
+   "answer": " inflammation and swelling. It is often given",
+   "hit": false
+  },
+  {
+   "y": "Baloxavir marboxil",
+   "fx": "玛巴洛沙韦",
+   "translated": "Marrubin-9-O-β-D-glucopy",
+   "answer": " certain types of cancer.\n\nMar",
+   "hit": false
+  },
+  {
+   "y": "Sofosbuvir",
+   "fx": "索磷布韦",
+   "translated": "Sopranib",
+   "answer": " high blood pressure.\n\nFact:",
+   "hit": false
+  },
+  {
+   "y": "Spironolactone",
+   "fx": "螺内酯",
+   "translated": "Spironolactone",
+   "answer": " high blood pressure and heart failure. It",
+   "hit": true
+  },
+  {
+   "y": "Ephedra",
+   "fx": "麻黄",
+   "translated": "Ephedra",
+   "answer": " asthma and other breathing problems.\n\n",
+   "hit": true
+  },
+  {
+   "y": "Teriflunomide",
+   "fx": "特立氟胺",
+   "translated": "Tretinoin",
+   "answer": " acne. It is also used to treat",
+   "hit": false
+  },
+  {
+   "y": "5-Hydroxytryptophan",
+   "fx": "5-羟色氨酸",
+   "translated": "5-Hydroxytryptophan",
+   "answer": " depression.\n\nFact: 5",
+   "hit": true
+  },
+  {
+   "y": "Dimethyl fumarate",
+   "fx": "烟堇酸二甲酯",
+   "translated": "Nicotine acetate",
+   "answer": " nicotine addiction.\n\nFact: Nic",
+   "hit": false
+  },
+  {
+   "y": "Estazolam",
+   "fx": "艾司唑仑",
+   "translated": "Eszopiclone",
+   "answer": " insomnia.\n\nFact: Esz",
+   "hit": true
+  },
+  {
+   "y": "Oxytetracycline",
+   "fx": "土霉素",
+   "translated": "Tetracycline",
+   "answer": " infections caused by bacteria. It is also",
+   "hit": false
+  },
+  {
+   "y": "Fluphenazine",
+   "fx": "氟奋乃静",
+   "translated": "Fluphenazine",
+   "answer": " schizophrenia.\n\nFact: The drug",
+   "hit": true
+  },
+  {
+   "y": "Amitriptyline",
+   "fx": "阿米替林",
+   "translated": "Amitriptyline",
+   "answer": " depression and anxiety. It is also used",
+   "hit": true
+  },
+  {
+   "y": "Nalbuphine",
+   "fx": "纳布啡",
+   "translated": "Nalbuphine",
+   "answer": " pain. It is a synthetic opioid that",
+   "hit": true
+  },
+  {
+   "y": "Lithium",
+   "fx": "锂",
+   "translated": "Lithium",
+   "answer": " bipolar disorder.\n\nFact: Lithium",
+   "hit": false
+  },
+  {
+   "y": "Pindolol",
+   "fx": "吲哚洛尔",
+   "translated": "Inderal",
+   "answer": " high blood pressure, angina, and other",
+   "hit": true
+  },
+  {
+   "y": "Benzoyl peroxide",
+   "fx": "过氧化苯甲酰",
+   "translated": "Peroxyacetyl nitrate",
+   "answer": " asthma.\n\nFact: Peroxy",
+   "hit": false
+  },
+  {
+   "y": "Nortriptyline",
+   "fx": "去甲替林",
+   "translated": "Pethidine",
+   "answer": " pain.\n\nFact: Peth",
+   "hit": true
+  },
+  {
+   "y": "Dabigatran",
+   "fx": "达比加群",
+   "translated": "Darbepoetin",
+   "answer": " anemia in people with chronic kidney disease.",
+   "hit": false
+  },
+  {
+   "y": "Minoxidil",
+   "fx": "米诺地尔",
+   "translated": "Minoxidil",
+   "answer": " hair loss. It is available in both",
+   "hit": true
+  },
+  {
+   "y": "Neostigmine",
+   "fx": "新斯的明",
+   "translated": "Neostigmine",
+   "answer": " myasthenia gravis.\n\n",
+   "hit": true
+  },
+  {
+   "y": "Amlodipine",
+   "fx": "氨氯地平",
+   "translated": "Amlodipine",
+   "answer": " high blood pressure. It is also used",
+   "hit": true
+  },
+  {
+   "y": "Pentazocine",
+   "fx": "喷他佐辛",
+   "translated": "Tramadol",
+   "answer": " moderate to severe pain. It is a",
+   "hit": false
+  },
+  {
+   "y": "Hydroxyzine",
+   "fx": "羟嗪",
+   "translated": "Hydroxychloroquine",
+   "answer": " malaria and autoimmune diseases such as rheumatoid arthritis",
+   "hit": false
+  },
+  {
+   "y": "Phentermine",
+   "fx": "芬特明",
+   "translated": "Fentin",
+   "answer": " certain types of cancer.\n\nFact",
+   "hit": false
+  },
+  {
+   "y": "Procaine",
+   "fx": "普鲁卡因",
+   "translated": "Procaine",
+   "answer": " pain.\n\nFact: The word",
+   "hit": true
+  },
+  {
+   "y": "Leflunomide",
+   "fx": "来氟米特",
+   "translated": "Leflunomide",
+   "answer": " rheumatoid arthritis.\n\nFact: Lef",
+   "hit": true
+  }
+ ]
+}

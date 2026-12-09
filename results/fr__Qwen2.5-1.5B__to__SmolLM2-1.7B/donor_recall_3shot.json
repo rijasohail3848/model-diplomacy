@@ -1,0 +1,1318 @@
+{
+ "Q244": {
+  "en": "Barbados",
+  "fx": "Barbade",
+  "want": "Bridgetown",
+  "got": " Bridgetown.\nLa capitale de",
+  "ok": true
+ },
+ "Q252": {
+  "en": "Indonesia",
+  "fx": "Indonésie",
+  "want": "Jakarta",
+  "got": " Jakarta.\nLa capitale de la Ch",
+  "ok": true
+ },
+ "Q756617": {
+  "en": "Danish Realm",
+  "fx": "Danemark",
+  "want": "Copenhague",
+  "got": " Copenhague.\nLa capitale de",
+  "ok": true
+ },
+ "Q29999": {
+  "en": "Kingdom of the Netherlands",
+  "fx": "Pays-Bas",
+  "want": "Amsterdam",
+  "got": " Amsterdam.\nLa capitale de la Ch",
+  "ok": true
+ },
+ "Q912": {
+  "en": "Mali",
+  "fx": "Mali",
+  "want": "Bamako",
+  "got": " Bamako.\nLa capitale de la",
+  "ok": true
+ },
+ "Q916": {
+  "en": "Angola",
+  "fx": "Angola",
+  "want": "Luanda",
+  "got": " Luanda.\nLa capitale de la",
+  "ok": true
+ },
+ "Q917": {
+  "en": "Bhutan",
+  "fx": "Bhoutan",
+  "want": "Thimphou",
+  "got": " Thimphu.\nLa capitale",
+  "ok": false
+ },
+ "Q921": {
+  "en": "Brunei",
+  "fx": "Brunei",
+  "want": "Bandar Seri Begawan",
+  "got": " Bandar Seri Begawan.\nLa",
+  "ok": true
+ },
+ "Q924": {
+  "en": "Tanzania",
+  "fx": "Tanzanie",
+  "want": "Dodoma",
+  "got": " Dar es Salaam.\nLa capitale",
+  "ok": false
+ },
+ "Q928": {
+  "en": "Philippines",
+  "fx": "Philippines",
+  "want": "Manille",
+  "got": " Manila.\nLa capitale de la Ch",
+  "ok": false
+ },
+ "Q929": {
+  "en": "Central African Republic",
+  "fx": "République centrafricaine",
+  "want": "Bangui",
+  "got": " Bangui.\nLa capitale de la",
+  "ok": true
+ },
+ "Q945": {
+  "en": "Togo",
+  "fx": "Togo",
+  "want": "Lomé",
+  "got": " Lomé.\nLa capitale de",
+  "ok": true
+ },
+ "Q948": {
+  "en": "Tunisia",
+  "fx": "Tunisie",
+  "want": "Tunis",
+  "got": " Tunis.\nLa capitale de la Tur",
+  "ok": true
+ },
+ "Q954": {
+  "en": "Zimbabwe",
+  "fx": "Zimbabwe",
+  "want": "Harare",
+  "got": " Harare.\nLa capitale de la",
+  "ok": true
+ },
+ "Q736": {
+  "en": "Ecuador",
+  "fx": "Équateur",
+  "want": "Quito",
+  "got": " Quito.\nLa capitale de la",
+  "ok": true
+ },
+ "Q739": {
+  "en": "Colombia",
+  "fx": "Colombie",
+  "want": "Bogota",
+  "got": " Bogotá.\nLa capitale de",
+  "ok": false
+ },
+ "Q754": {
+  "en": "Trinidad and Tobago",
+  "fx": "Trinité-et-Tobago",
+  "want": "Port-d'Espagne",
+  "got": " Port-au-Prince.\nLa capitale",
+  "ok": false
+ },
+ "Q757": {
+  "en": "Saint Vincent and the Grenadines",
+  "fx": "Saint-Vincent-et-les-Grenadines",
+  "want": "Kingstown",
+  "got": " Saint-Vincent.\nLa capitale",
+  "ok": false
+ },
+ "Q760": {
+  "en": "Saint Lucia",
+  "fx": "Sainte-Lucie",
+  "want": "Castries (Sainte-Lucie)",
+  "got": " Port-au-Prince.\nLa capitale",
+  "ok": false
+ },
+ "Q763": {
+  "en": "Saint Kitts and Nevis",
+  "fx": "Saint-Christophe-et-Niévès",
+  "want": "Basseterre",
+  "got": " Saint-Christophe-et-Niév",
+  "ok": false
+ },
+ "Q766": {
+  "en": "Jamaica",
+  "fx": "Jamaïque",
+  "want": "Kingston (Jamaïque)",
+  "got": " Kingston.\nLa capitale de l'",
+  "ok": true
+ },
+ "Q769": {
+  "en": "Grenada",
+  "fx": "Grenade",
+  "want": "Saint-Georges (Grenade)",
+  "got": " Grenade.\nLa capitale de la",
+  "ok": false
+ },
+ "Q774": {
+  "en": "Guatemala",
+  "fx": "Guatemala",
+  "want": "Guatemala (ville)",
+  "got": " Guatemala.\nLa capitale de la Ch",
+  "ok": true
+ },
+ "Q778": {
+  "en": "The Bahamas",
+  "fx": "Bahamas",
+  "want": "Nassau (Bahamas)",
+  "got": " Nassau.\nLa capitale de la",
+  "ok": true
+ },
+ "Q781": {
+  "en": "Antigua and Barbuda",
+  "fx": "Antigua-et-Barbuda",
+  "want": "Saint John's",
+  "got": " Saint-Jean.\nLa capitale de",
+  "ok": true
+ },
+ "Q783": {
+  "en": "Honduras",
+  "fx": "Honduras",
+  "want": "Tegucigalpa",
+  "got": " San José.\nLa capitale de la",
+  "ok": false
+ },
+ "Q784": {
+  "en": "Dominica",
+  "fx": "Dominique",
+  "want": "Roseau (ville de la Dominique)",
+  "got": " Paris.\nLa capitale de la France",
+  "ok": false
+ },
+ "Q786": {
+  "en": "Dominican Republic",
+  "fx": "République dominicaine",
+  "want": "Saint-Domingue (ville)",
+  "got": " Santo Domingo.\nLa capitale de",
+  "ok": false
+ },
+ "Q790": {
+  "en": "Haiti",
+  "fx": "Haïti",
+  "want": "Port-au-Prince",
+  "got": " Port-au-Prince.\nLa capitale",
+  "ok": true
+ },
+ "Q792": {
+  "en": "El Salvador",
+  "fx": "Salvador",
+  "want": "San Salvador (Salvador)",
+  "got": " Salvador.\nLa capitale de la Ch",
+  "ok": false
+ },
+ "Q794": {
+  "en": "Iran",
+  "fx": "Iran",
+  "want": "Téhéran",
+  "got": " Téhéran.\nLa capitale",
+  "ok": true
+ },
+ "Q796": {
+  "en": "Iraq",
+  "fx": "Irak",
+  "want": "Bagdad",
+  "got": " Bagdad.\nLa capitale de la",
+  "ok": true
+ },
+ "Q800": {
+  "en": "Costa Rica",
+  "fx": "Costa Rica",
+  "want": "San José (Costa Rica)",
+  "got": " San José.\nLa capitale de la",
+  "ok": true
+ },
+ "Q801": {
+  "en": "Israel",
+  "fx": "Israël",
+  "want": "Jérusalem",
+  "got": " Tel-Aviv.\nLa capitale",
+  "ok": false
+ },
+ "Q804": {
+  "en": "Panama",
+  "fx": "Panama",
+  "want": "Panama (ville)",
+  "got": " Panama City.\nLa capitale de la",
+  "ok": true
+ },
+ "Q810": {
+  "en": "Jordan",
+  "fx": "Jordanie",
+  "want": "Amman",
+  "got": " Amman.\nLa capitale de la",
+  "ok": true
+ },
+ "Q811": {
+  "en": "Nicaragua",
+  "fx": "Nicaragua",
+  "want": "Managua",
+  "got": " Managua.\nLa capitale de la",
+  "ok": true
+ },
+ "Q813": {
+  "en": "Kyrgyzstan",
+  "fx": "Kirghizistan",
+  "want": "Bichkek",
+  "got": " Bishkek.\nLa capitale de",
+  "ok": false
+ },
+ "Q817": {
+  "en": "Kuwait",
+  "fx": "Koweït",
+  "want": "Koweït (ville)",
+  "got": " Baïji.\nLa capitale de",
+  "ok": false
+ },
+ "Q819": {
+  "en": "Laos",
+  "fx": "Laos",
+  "want": "Vientiane",
+  "got": " Vientiane.\nLa capitale de",
+  "ok": true
+ },
+ "Q822": {
+  "en": "Lebanon",
+  "fx": "Liban",
+  "want": "Beyrouth",
+  "got": " Beyrouth.\nLa capitale de",
+  "ok": true
+ },
+ "Q826": {
+  "en": "Maldives",
+  "fx": "Maldives",
+  "want": "Malé",
+  "got": " Male.\nLa capitale de la Ch",
+  "ok": false
+ },
+ "Q833": {
+  "en": "Malaysia",
+  "fx": "Malaisie",
+  "want": "Kuala Lumpur",
+  "got": " Kuala Lumpur.\nLa capitale de la",
+  "ok": true
+ },
+ "Q836": {
+  "en": "Myanmar",
+  "fx": "Birmanie",
+  "want": "Naypyidaw",
+  "got": " Rangoon.\nLa capitale de",
+  "ok": false
+ },
+ "Q837": {
+  "en": "Nepal",
+  "fx": "Népal",
+  "want": "Katmandou",
+  "got": " Kathmandou.\nLa capitale de",
+  "ok": false
+ },
+ "Q842": {
+  "en": "Oman",
+  "fx": "Oman",
+  "want": "Mascate",
+  "got": " Muscat.\nLa capitale de la",
+  "ok": false
+ },
+ "Q843": {
+  "en": "Pakistan",
+  "fx": "Pakistan",
+  "want": "Islamabad",
+  "got": " Islamabad.\nLa capitale de la Ch",
+  "ok": true
+ },
+ "Q846": {
+  "en": "Qatar",
+  "fx": "Qatar",
+  "want": "Doha",
+  "got": " Doha.\nLa capitale de la",
+  "ok": true
+ },
+ "Q851": {
+  "en": "Saudi Arabia",
+  "fx": "Arabie saoudite",
+  "want": "Riyad",
+  "got": " Riyad.\nLa capitale de la",
+  "ok": true
+ },
+ "Q858": {
+  "en": "Syria",
+  "fx": "Syrie",
+  "want": "Damas",
+  "got": " Damas.\nLa capitale de la",
+  "ok": true
+ },
+ "Q863": {
+  "en": "Tajikistan",
+  "fx": "Tadjikistan",
+  "want": "Douchanbé",
+  "got": " Dushanbe.\nLa capitale",
+  "ok": false
+ },
+ "Q865": {
+  "en": "Taiwan",
+  "fx": "Taïwan",
+  "want": "Taipei",
+  "got": " Taipei.\nLa capitale de la Ch",
+  "ok": true
+ },
+ "Q869": {
+  "en": "Thailand",
+  "fx": "Thaïlande",
+  "want": "Bangkok",
+  "got": " Bangkok.\nLa capitale de la Ch",
+  "ok": true
+ },
+ "Q874": {
+  "en": "Turkmenistan",
+  "fx": "Turkménistan",
+  "want": "Achgabat",
+  "got": " Aéres.\nLa capitale de",
+  "ok": false
+ },
+ "Q878": {
+  "en": "United Arab Emirates",
+  "fx": "Émirats arabes unis",
+  "want": "Abou Dabi (ville)",
+  "got": " Abu Dhabi.\nLa capitale de la",
+  "ok": false
+ },
+ "Q881": {
+  "en": "Vietnam",
+  "fx": "Vietnam",
+  "want": "Hanoï",
+  "got": " Hanoï.\nLa capitale de",
+  "ok": true
+ },
+ "Q884": {
+  "en": "South Korea",
+  "fx": "Corée du Sud",
+  "want": "Séoul",
+  "got": " Séoul.\nLa capitale de la",
+  "ok": true
+ },
+ "Q889": {
+  "en": "Afghanistan",
+  "fx": "Afghanistan",
+  "want": "Kaboul",
+  "got": " Kaboul.\nLa capitale de la",
+  "ok": true
+ },
+ "Q902": {
+  "en": "Bangladesh",
+  "fx": "Bangladesh",
+  "want": "Dacca",
+  "got": " Dhaka.\nLa capitale de la",
+  "ok": false
+ },
+ "Q262": {
+  "en": "Algeria",
+  "fx": "Algérie",
+  "want": "Alger",
+  "got": " Alger.\nLa capitale de la Ch",
+  "ok": true
+ },
+ "Q265": {
+  "en": "Uzbekistan",
+  "fx": "Ouzbékistan",
+  "want": "Tachkent",
+  "got": " Tashkent.\nLa capitale",
+  "ok": false
+ },
+ "Q298": {
+  "en": "Chile",
+  "fx": "Chili",
+  "want": "Santiago",
+  "got": " Santiago.\nLa capitale de la Ch",
+  "ok": true
+ },
+ "Q334": {
+  "en": "Singapore",
+  "fx": "Singapour",
+  "want": "Singapour",
+  "got": " Singapour.\nLa capitale de",
+  "ok": true
+ },
+ "Q347": {
+  "en": "Liechtenstein",
+  "fx": "Liechtenstein",
+  "want": "Vaduz",
+  "got": " Vienne.\nLa capitale de la",
+  "ok": false
+ },
+ "Q398": {
+  "en": "Bahrain",
+  "fx": "Bahreïn",
+  "want": "Manama",
+  "got": " Manama.\nLa capitale de la",
+  "ok": true
+ },
+ "Q399": {
+  "en": "Armenia",
+  "fx": "Arménie",
+  "want": "Erevan",
+  "got": " Yerevan.\nLa capitale de",
+  "ok": false
+ },
+ "Q403": {
+  "en": "Serbia",
+  "fx": "Serbie",
+  "want": "Belgrade",
+  "got": " Belgrade.\nLa capitale de la",
+  "ok": true
+ },
+ "Q408": {
+  "en": "Australia",
+  "fx": "Australie",
+  "want": "Canberra",
+  "got": " Sydney.\nLa capitale de la Ch",
+  "ok": false
+ },
+ "Q414": {
+  "en": "Argentina",
+  "fx": "Argentine",
+  "want": "Buenos Aires",
+  "got": " Buenos Aires.\nLa capitale de la",
+  "ok": true
+ },
+ "Q419": {
+  "en": "Peru",
+  "fx": "Pérou",
+  "want": "Lima",
+  "got": " Lima.\nLa capitale de la Ch",
+  "ok": true
+ },
+ "Q423": {
+  "en": "North Korea",
+  "fx": "Corée du Nord",
+  "want": "Pyongyang",
+  "got": " Pyongyang.\nLa capitale de la Ch",
+  "ok": true
+ },
+ "Q424": {
+  "en": "Cambodia",
+  "fx": "Cambodge",
+  "want": "Phnom Penh",
+  "got": " Phnom Penh.\nLa capitale",
+  "ok": true
+ },
+ "Q574": {
+  "en": "Timor-Leste",
+  "fx": "Timor oriental",
+  "want": "Dili",
+  "got": " Dili.\nLa capitale de la",
+  "ok": true
+ },
+ "Q657": {
+  "en": "Chad",
+  "fx": "Tchad",
+  "want": "N'Djaména",
+  "got": " N'Djamena.\nLa capitale",
+  "ok": false
+ },
+ "Q664": {
+  "en": "New Zealand",
+  "fx": "Nouvelle-Zélande",
+  "want": "Wellington",
+  "got": " Auckland.\nLa capitale de la Ch",
+  "ok": false
+ },
+ "Q668": {
+  "en": "India",
+  "fx": "Inde",
+  "want": "New Delhi",
+  "got": " New Delhi.\nLa capitale de la",
+  "ok": true
+ },
+ "Q672": {
+  "en": "Tuvalu",
+  "fx": "Tuvalu",
+  "want": "Funafuti",
+  "got": " Funafuti.\nLa capitale de",
+  "ok": true
+ },
+ "Q678": {
+  "en": "Tonga",
+  "fx": "Tonga",
+  "want": "Nukuʻalofa",
+  "got": " Nuku'alofa.\nLa capit",
+  "ok": false
+ },
+ "Q683": {
+  "en": "Samoa",
+  "fx": "Samoa",
+  "want": "Apia",
+  "got": " Apia.\nLa capitale de la",
+  "ok": true
+ },
+ "Q685": {
+  "en": "Solomon Islands",
+  "fx": "Îles Salomon",
+  "want": "Honiara",
+  "got": " Nouméa.\nLa capitale de",
+  "ok": false
+ },
+ "Q686": {
+  "en": "Vanuatu",
+  "fx": "Vanuatu",
+  "want": "Port-Vila",
+  "got": " Port Vila.\nLa capitale de",
+  "ok": false
+ },
+ "Q691": {
+  "en": "Papua New Guinea",
+  "fx": "Papouasie-Nouvelle-Guinée",
+  "want": "Port Moresby",
+  "got": " Nouméa.\nLa capitale de",
+  "ok": false
+ },
+ "Q695": {
+  "en": "Palau",
+  "fx": "Palaos",
+  "want": "Ngerulmud",
+  "got": " Nicosie.\nLa capitale de",
+  "ok": false
+ },
+ "Q697": {
+  "en": "Nauru",
+  "fx": "Nauru",
+  "want": "Yaren",
+  "got": " Nauru.\nLa capitale de",
+  "ok": false
+ },
+ "Q702": {
+  "en": "Federated States of Micronesia",
+  "fx": "États fédérés de Micronésie",
+  "want": "Palikir",
+  "got": " Nuku'alofa.\nLa capit",
+  "ok": false
+ },
+ "Q709": {
+  "en": "Marshall Islands",
+  "fx": "Îles Marshall",
+  "want": "Majuro",
+  "got": " Majuro.\nLa capitale de la",
+  "ok": true
+ },
+ "Q710": {
+  "en": "Kiribati",
+  "fx": "Kiribati",
+  "want": "Tarawa-Sud",
+  "got": " Tarawa.\nLa capitale de la",
+  "ok": false
+ },
+ "Q711": {
+  "en": "Mongolia",
+  "fx": "Mongolie",
+  "want": "Oulan-Bator",
+  "got": " Ulaanbaatar.\nLa capit",
+  "ok": false
+ },
+ "Q712": {
+  "en": "Fiji",
+  "fx": "Fidji",
+  "want": "Suva",
+  "got": " Suva.\nLa capitale de la",
+  "ok": true
+ },
+ "Q717": {
+  "en": "Venezuela",
+  "fx": "Venezuela",
+  "want": "Caracas",
+  "got": " Caracas.\nLa capitale de la",
+  "ok": true
+ },
+ "Q730": {
+  "en": "Suriname",
+  "fx": "Suriname",
+  "want": "Paramaribo",
+  "got": " Paramaribo.\nLa capitale de",
+  "ok": true
+ },
+ "Q733": {
+  "en": "Paraguay",
+  "fx": "Paraguay",
+  "want": "Asuncion",
+  "got": " Asunción.\nLa capitale de",
+  "ok": false
+ },
+ "Q734": {
+  "en": "Guyana",
+  "fx": "Guyana",
+  "want": "Georgetown (Guyana)",
+  "got": " Guyana.\nLa capitale de la",
+  "ok": false
+ },
+ "Q16": {
+  "en": "Canada",
+  "fx": "Canada",
+  "want": "Ottawa",
+  "got": " Ottawa.\nLa capitale de l'",
+  "ok": true
+ },
+ "Q20": {
+  "en": "Norway",
+  "fx": "Norvège",
+  "want": "Oslo",
+  "got": " Oslo.\nLa capitale de la Ch",
+  "ok": true
+ },
+ "Q27": {
+  "en": "Republic of Ireland",
+  "fx": "Irlande",
+  "want": "Dublin",
+  "got": " Dublin.\nLa capitale de la Ch",
+  "ok": true
+ },
+ "Q28": {
+  "en": "Hungary",
+  "fx": "Hongrie",
+  "want": "Budapest",
+  "got": " Budapest.\nLa capitale de la Ch",
+  "ok": true
+ },
+ "Q29": {
+  "en": "Spain",
+  "fx": "Espagne",
+  "want": "Madrid",
+  "got": " Madrid.\nLa capitale de la Ch",
+  "ok": true
+ },
+ "Q30": {
+  "en": "United States",
+  "fx": "États-Unis",
+  "want": "Washington (district de Columbia)",
+  "got": " Washington.\nLa capitale de la Ch",
+  "ok": true
+ },
+ "Q31": {
+  "en": "Belgium",
+  "fx": "Belgique",
+  "want": "Ville de Bruxelles",
+  "got": " Bruxelles.\nLa capitale de",
+  "ok": false
+ },
+ "Q32": {
+  "en": "Luxembourg",
+  "fx": "Luxembourg",
+  "want": "Luxembourg (ville)",
+  "got": " Luxembourg.\nLa capitale de la Ch",
+  "ok": true
+ },
+ "Q33": {
+  "en": "Finland",
+  "fx": "Finlande",
+  "want": "Helsinki",
+  "got": " Helsinki.\nLa capitale de la Ch",
+  "ok": true
+ },
+ "Q34": {
+  "en": "Sweden",
+  "fx": "Suède",
+  "want": "Stockholm",
+  "got": " Stockholm.\nLa capitale de la Ch",
+  "ok": true
+ },
+ "Q36": {
+  "en": "Poland",
+  "fx": "Pologne",
+  "want": "Varsovie",
+  "got": " Varsovie.\nLa capitale de",
+  "ok": true
+ },
+ "Q37": {
+  "en": "Lithuania",
+  "fx": "Lituanie",
+  "want": "Vilnius",
+  "got": " Vilnius.\nLa capitale de",
+  "ok": true
+ },
+ "Q38": {
+  "en": "Italy",
+  "fx": "Italie",
+  "want": "Rome",
+  "got": " Rome.\nLa capitale de la Ch",
+  "ok": true
+ },
+ "Q39": {
+  "en": "Switzerland",
+  "fx": "Suisse",
+  "want": "Berne",
+  "got": " Berne.\nLa capitale de la",
+  "ok": true
+ },
+ "Q40": {
+  "en": "Austria",
+  "fx": "Autriche",
+  "want": "Vienne (Autriche)",
+  "got": " Vienne.\nLa capitale de la",
+  "ok": true
+ },
+ "Q41": {
+  "en": "Greece",
+  "fx": "Grèce",
+  "want": "Athènes",
+  "got": " Athènes.\nLa capitale de",
+  "ok": true
+ },
+ "Q43": {
+  "en": "Turkey",
+  "fx": "Turquie",
+  "want": "Ankara",
+  "got": " Ankara.\nLa capitale de la Ch",
+  "ok": true
+ },
+ "Q45": {
+  "en": "Portugal",
+  "fx": "Portugal",
+  "want": "Lisbonne",
+  "got": " Lisbonne.\nLa capitale de la",
+  "ok": true
+ },
+ "Q77": {
+  "en": "Uruguay",
+  "fx": "Uruguay",
+  "want": "Montevideo",
+  "got": " Montevideo.\nLa capitale de",
+  "ok": true
+ },
+ "Q96": {
+  "en": "Mexico",
+  "fx": "Mexique",
+  "want": "Mexico",
+  "got": " Mexico.\nLa capitale de la Ch",
+  "ok": true
+ },
+ "Q114": {
+  "en": "Kenya",
+  "fx": "Kenya",
+  "want": "Nairobi",
+  "got": " Nairobi.\nLa capitale de la Ch",
+  "ok": true
+ },
+ "Q115": {
+  "en": "Ethiopia",
+  "fx": "Éthiopie",
+  "want": "Addis-Abeba",
+  "got": " Addis-Abeba.\nLa capit",
+  "ok": true
+ },
+ "Q117": {
+  "en": "Ghana",
+  "fx": "Ghana",
+  "want": "Accra",
+  "got": " Accra.\nLa capitale de la",
+  "ok": true
+ },
+ "Q145": {
+  "en": "United Kingdom",
+  "fx": "Royaume-Uni",
+  "want": "Londres",
+  "got": " Londres.\nLa capitale de la",
+  "ok": true
+ },
+ "Q148": {
+  "en": "China",
+  "fx": "Chine",
+  "want": "Pékin",
+  "got": " Pékin.\nLa capitale de la",
+  "ok": true
+ },
+ "Q155": {
+  "en": "Brazil",
+  "fx": "Brésil",
+  "want": "Brasilia",
+  "got": " Brasilia.\nLa capitale de l",
+  "ok": true
+ },
+ "Q159": {
+  "en": "Russia",
+  "fx": "Russie",
+  "want": "Moscou",
+  "got": " Moscou.\nLa capitale de la",
+  "ok": true
+ },
+ "Q183": {
+  "en": "Germany",
+  "fx": "Allemagne",
+  "want": "Berlin",
+  "got": " Berlin.\nLa capitale de la Ch",
+  "ok": true
+ },
+ "Q184": {
+  "en": "Belarus",
+  "fx": "Biélorussie",
+  "want": "Minsk",
+  "got": " Minsk.\nLa capitale de la",
+  "ok": true
+ },
+ "Q189": {
+  "en": "Iceland",
+  "fx": "Islande",
+  "want": "Reykjavik",
+  "got": " Reykjavik.\nLa capitale",
+  "ok": true
+ },
+ "Q191": {
+  "en": "Estonia",
+  "fx": "Estonie",
+  "want": "Tallinn",
+  "got": " Tallinn.\nLa capitale de la",
+  "ok": true
+ },
+ "Q211": {
+  "en": "Latvia",
+  "fx": "Lettonie",
+  "want": "Riga",
+  "got": " Riga.\nLa capitale de la",
+  "ok": true
+ },
+ "Q212": {
+  "en": "Ukraine",
+  "fx": "Ukraine",
+  "want": "Kiev",
+  "got": " Kiev.\nLa capitale de la Russ",
+  "ok": true
+ },
+ "Q213": {
+  "en": "Czech Republic",
+  "fx": "Tchéquie",
+  "want": "Prague",
+  "got": " Bruxelles.\nLa capitale de",
+  "ok": false
+ },
+ "Q214": {
+  "en": "Slovakia",
+  "fx": "Slovaquie",
+  "want": "Bratislava",
+  "got": " Bratislava.\nLa capitale",
+  "ok": true
+ },
+ "Q215": {
+  "en": "Slovenia",
+  "fx": "Slovénie",
+  "want": "Ljubljana",
+  "got": " Ljubljana.\nLa capit",
+  "ok": true
+ },
+ "Q217": {
+  "en": "Moldova",
+  "fx": "Moldavie",
+  "want": "Chișinău",
+  "got": " Bucarest.\nLa capitale de",
+  "ok": false
+ },
+ "Q218": {
+  "en": "Romania",
+  "fx": "Roumanie",
+  "want": "Bucarest",
+  "got": " Bucarest.\nLa capitale de",
+  "ok": true
+ },
+ "Q219": {
+  "en": "Bulgaria",
+  "fx": "Bulgarie",
+  "want": "Sofia",
+  "got": " Sofia.\nLa capitale de la Tur",
+  "ok": true
+ },
+ "Q221": {
+  "en": "North Macedonia",
+  "fx": "Macédoine du Nord",
+  "want": "Skopje",
+  "got": " Skopje.\nLa capitale de",
+  "ok": true
+ },
+ "Q222": {
+  "en": "Albania",
+  "fx": "Albanie",
+  "want": "Tirana",
+  "got": " Tirana.\nLa capitale de la",
+  "ok": true
+ },
+ "Q224": {
+  "en": "Croatia",
+  "fx": "Croatie",
+  "want": "Zagreb",
+  "got": " Zagreb.\nLa capitale de la",
+  "ok": true
+ },
+ "Q225": {
+  "en": "Bosnia and Herzegovina",
+  "fx": "Bosnie-Herzégovine",
+  "want": "Sarajevo",
+  "got": " Sarajevo.\nLa capitale de",
+  "ok": true
+ },
+ "Q227": {
+  "en": "Azerbaijan",
+  "fx": "Azerbaïdjan",
+  "want": "Bakou",
+  "got": " Baku.\nLa capitale de la",
+  "ok": false
+ },
+ "Q228": {
+  "en": "Andorra",
+  "fx": "Andorre",
+  "want": "Andorre-la-Vieille",
+  "got": " Andorre-la-Vieille.\nLa",
+  "ok": true
+ },
+ "Q229": {
+  "en": "Cyprus",
+  "fx": "Chypre",
+  "want": "Nicosie",
+  "got": " Nicosie.\nLa capitale de",
+  "ok": true
+ },
+ "Q230": {
+  "en": "Georgia",
+  "fx": "Géorgie",
+  "want": "Tbilissi",
+  "got": " Tbilissi.\nLa capitale",
+  "ok": true
+ },
+ "Q232": {
+  "en": "Kazakhstan",
+  "fx": "Kazakhstan",
+  "want": "Astana",
+  "got": " Astana.\nLa capitale de la",
+  "ok": true
+ },
+ "Q233": {
+  "en": "Malta",
+  "fx": "Malte",
+  "want": "La Valette",
+  "got": " Valletta.\nLa capitale de",
+  "ok": true
+ },
+ "Q235": {
+  "en": "Monaco",
+  "fx": "Monaco",
+  "want": "Monaco",
+  "got": " Monaco.\nLa capitale de la Ch",
+  "ok": true
+ },
+ "Q236": {
+  "en": "Montenegro",
+  "fx": "Monténégro",
+  "want": "Podgorica",
+  "got": " Sarajevo.\nLa capitale de",
+  "ok": false
+ },
+ "Q237": {
+  "en": "Vatican City",
+  "fx": "Vatican",
+  "want": "Vatican",
+  "got": " Rome.\nLa capitale de la Ch",
+  "ok": false
+ },
+ "Q238": {
+  "en": "San Marino",
+  "fx": "Saint-Marin",
+  "want": "Ville de Saint-Marin",
+  "got": " Valletta.\nLa capitale de",
+  "ok": false
+ },
+ "Q241": {
+  "en": "Cuba",
+  "fx": "Cuba",
+  "want": "La Havane",
+  "got": " La Havane.\nLa capitale de",
+  "ok": true
+ },
+ "Q242": {
+  "en": "Belize",
+  "fx": "Belize",
+  "want": "Belmopan",
+  "got": " Belém.\nLa capitale de la",
+  "ok": false
+ },
+ "Q953": {
+  "en": "Zambia",
+  "fx": "Zambie",
+  "want": "Lusaka",
+  "got": " Lusaka.\nLa capitale de",
+  "ok": true
+ },
+ "Q958": {
+  "en": "South Sudan",
+  "fx": "Soudan du Sud",
+  "want": "Djouba",
+  "got": " Juba.\nLa capitale de la",
+  "ok": false
+ },
+ "Q962": {
+  "en": "Benin",
+  "fx": "Bénin",
+  "want": "Porto-Novo",
+  "got": " Porto-Novo.\nLa capitale de",
+  "ok": true
+ },
+ "Q963": {
+  "en": "Botswana",
+  "fx": "Botswana",
+  "want": "Gaborone",
+  "got": " Gaborone.\nLa capitale de",
+  "ok": true
+ },
+ "Q965": {
+  "en": "Burkina Faso",
+  "fx": "Burkina Faso",
+  "want": "Ouagadougou",
+  "got": " Ouagadougou.\nLa capit",
+  "ok": true
+ },
+ "Q967": {
+  "en": "Burundi",
+  "fx": "Burundi",
+  "want": "Gitega",
+  "got": " Bujumbura.\nLa capitale",
+  "ok": false
+ },
+ "Q970": {
+  "en": "Comoros",
+  "fx": "Comores",
+  "want": "Moroni (Comores)",
+  "got": " Moroni.\nLa capitale de la",
+  "ok": true
+ },
+ "Q971": {
+  "en": "Republic of the Congo",
+  "fx": "République du Congo",
+  "want": "Brazzaville",
+  "got": " Kinshasa.\nLa capitale de",
+  "ok": false
+ },
+ "Q974": {
+  "en": "Democratic Republic of the Congo",
+  "fx": "République démocratique du Congo",
+  "want": "Kinshasa",
+  "got": " Kinshasa.\nLa capitale de",
+  "ok": true
+ },
+ "Q977": {
+  "en": "Djibouti",
+  "fx": "Djibouti",
+  "want": "Djibouti (ville)",
+  "got": " Djibouti.\nLa capitale",
+  "ok": true
+ },
+ "Q983": {
+  "en": "Equatorial Guinea",
+  "fx": "Guinée équatoriale",
+  "want": "Ciudad de la Paz",
+  "got": " Libreville.\nLa capitale de",
+  "ok": false
+ },
+ "Q986": {
+  "en": "Eritrea",
+  "fx": "Érythrée",
+  "want": "Asmara",
+  "got": " Addis-Abeba.\nLa capit",
+  "ok": false
+ },
+ "Q1000": {
+  "en": "Gabon",
+  "fx": "Gabon",
+  "want": "Libreville",
+  "got": " Libreville.\nLa capitale de",
+  "ok": true
+ },
+ "Q1005": {
+  "en": "The Gambia",
+  "fx": "Gambie",
+  "want": "Banjul",
+  "got": " Banjul.\nLa capitale de",
+  "ok": true
+ },
+ "Q1006": {
+  "en": "Guinea",
+  "fx": "Guinée",
+  "want": "Conakry",
+  "got": " Conakry.\nLa capitale de",
+  "ok": true
+ },
+ "Q1007": {
+  "en": "Guinea-Bissau",
+  "fx": "Guinée-Bissau",
+  "want": "Bissau",
+  "got": " Bissau.\nLa capitale de",
+  "ok": true
+ },
+ "Q1008": {
+  "en": "Ivory Coast",
+  "fx": "Côte d'Ivoire",
+  "want": "Yamoussoukro",
+  "got": " Abidjan.\nLa capitale de",
+  "ok": false
+ },
+ "Q1009": {
+  "en": "Cameroon",
+  "fx": "Cameroun",
+  "want": "Yaoundé",
+  "got": " Yaoundé.\nLa capitale de",
+  "ok": true
+ },
+ "Q1011": {
+  "en": "Cape Verde",
+  "fx": "Cap-Vert",
+  "want": "Praia",
+  "got": " Dakar.\nLa capitale de la",
+  "ok": false
+ },
+ "Q1013": {
+  "en": "Lesotho",
+  "fx": "Lesotho",
+  "want": "Maseru",
+  "got": " Maseru.\nLa capitale de",
+  "ok": true
+ },
+ "Q1014": {
+  "en": "Liberia",
+  "fx": "Liberia",
+  "want": "Monrovia",
+  "got": " Monrovia.\nLa capitale de",
+  "ok": true
+ },
+ "Q1016": {
+  "en": "Libya",
+  "fx": "Libye",
+  "want": "Tripoli (Libye)",
+  "got": " Tripoli.\nLa capitale de la",
+  "ok": true
+ },
+ "Q1019": {
+  "en": "Madagascar",
+  "fx": "Madagascar",
+  "want": "Antananarivo",
+  "got": " Antananarivo.\nLa capitale",
+  "ok": true
+ },
+ "Q1020": {
+  "en": "Malawi",
+  "fx": "Malawi",
+  "want": "Lilongwe",
+  "got": " Lusaka.\nLa capitale de",
+  "ok": false
+ },
+ "Q1025": {
+  "en": "Mauritania",
+  "fx": "Mauritanie",
+  "want": "Nouakchott",
+  "got": " Nouakchott.\nLa capitale",
+  "ok": true
+ },
+ "Q1027": {
+  "en": "Mauritius",
+  "fx": "Maurice",
+  "want": "Port-Louis (Maurice)",
+  "got": " Port Louis.\nLa capitale de la",
+  "ok": false
+ },
+ "Q1028": {
+  "en": "Morocco",
+  "fx": "Maroc",
+  "want": "Rabat",
+  "got": " Rabat.\nLa capitale de la",
+  "ok": true
+ },
+ "Q1029": {
+  "en": "Mozambique",
+  "fx": "Mozambique",
+  "want": "Maputo",
+  "got": " Maputo.\nLa capitale de la",
+  "ok": true
+ },
+ "Q1030": {
+  "en": "Namibia",
+  "fx": "Namibie",
+  "want": "Windhoek",
+  "got": " Windhoek.\nLa capitale de",
+  "ok": true
+ },
+ "Q1032": {
+  "en": "Niger",
+  "fx": "Niger",
+  "want": "Niamey",
+  "got": " Niamey.\nLa capitale de",
+  "ok": true
+ },
+ "Q1033": {
+  "en": "Nigeria",
+  "fx": "Nigeria",
+  "want": "Abuja",
+  "got": " Abuja.\nLa capitale de la",
+  "ok": true
+ },
+ "Q1036": {
+  "en": "Uganda",
+  "fx": "Ouganda",
+  "want": "Kampala",
+  "got": " Kampala.\nLa capitale de la",
+  "ok": true
+ },
+ "Q1037": {
+  "en": "Rwanda",
+  "fx": "Rwanda",
+  "want": "Kigali",
+  "got": " Kigali.\nLa capitale de",
+  "ok": true
+ },
+ "Q1039": {
+  "en": "São Tomé and Príncipe",
+  "fx": "Sao Tomé-et-Principe",
+  "want": "São Tomé (ville)",
+  "got": " Sao Tomé.\nLa capitale de",
+  "ok": false
+ },
+ "Q1041": {
+  "en": "Senegal",
+  "fx": "Sénégal",
+  "want": "Dakar",
+  "got": " Dakar.\nLa capitale de la",
+  "ok": true
+ },
+ "Q1042": {
+  "en": "Seychelles",
+  "fx": "Seychelles",
+  "want": "Victoria (Seychelles)",
+  "got": " Victoria.\nLa capitale de la Ch",
+  "ok": true
+ },
+ "Q1044": {
+  "en": "Sierra Leone",
+  "fx": "Sierra Leone",
+  "want": "Freetown",
+  "got": " Freetown.\nLa capitale de",
+  "ok": true
+ },
+ "Q1045": {
+  "en": "Somalia",
+  "fx": "Somalie",
+  "want": "Mogadiscio",
+  "got": " Addis-Abeba.\nLa capit",
+  "ok": false
+ },
+ "Q1049": {
+  "en": "Sudan",
+  "fx": "Soudan",
+  "want": "Khartoum",
+  "got": " Khartoum.\nLa capitale",
+  "ok": true
+ },
+ "Q1246": {
+  "en": "Kosovo",
+  "fx": "Kosovo",
+  "want": "Pristina",
+  "got": " Pristina.\nLa capitale de",
+  "ok": true
+ }
+}

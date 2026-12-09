@@ -1,0 +1,1318 @@
+{
+ "Q244": {
+  "en": "Barbados",
+  "fx": "巴巴多斯",
+  "want": "布里奇顿",
+  "got": "金斯顿。\n根据以上信息，以下",
+  "ok": false
+ },
+ "Q252": {
+  "en": "Indonesia",
+  "fx": "印度尼西亚",
+  "want": "雅加达",
+  "got": "雅加达。\n澳大利亚的首都是",
+  "ok": true
+ },
+ "Q29999": {
+  "en": "Kingdom of the Netherlands",
+  "fx": "荷兰王国",
+  "want": "阿姆斯特丹",
+  "got": "阿姆斯特丹。\n答案:\nA",
+  "ok": true
+ },
+ "Q16": {
+  "en": "Canada",
+  "fx": "加拿大",
+  "want": "渥太华",
+  "got": "渥太华。\n澳大利亚的首都是",
+  "ok": true
+ },
+ "Q20": {
+  "en": "Norway",
+  "fx": "挪威",
+  "want": "奥斯陆",
+  "got": "奥斯陆。\n答案:\nA\n\n以下",
+  "ok": true
+ },
+ "Q27": {
+  "en": "Republic of Ireland",
+  "fx": "爱尔兰",
+  "want": "都柏林",
+  "got": "都柏林。\n澳大利亚的首都是堪",
+  "ok": true
+ },
+ "Q28": {
+  "en": "Hungary",
+  "fx": "匈牙利",
+  "want": "布达佩斯",
+  "got": "布达佩斯。\n答案:\nA",
+  "ok": true
+ },
+ "Q29": {
+  "en": "Spain",
+  "fx": "西班牙",
+  "want": "马德里",
+  "got": "马德里。\n答案:\nA\n\n",
+  "ok": true
+ },
+ "Q30": {
+  "en": "United States",
+  "fx": "美国",
+  "want": "华盛顿哥伦比亚特区",
+  "got": "华盛顿。\n答案:\nA\n\n以下是中国",
+  "ok": false
+ },
+ "Q31": {
+  "en": "Belgium",
+  "fx": "比利时",
+  "want": "布鲁塞尔",
+  "got": "布鲁塞尔。\n答案:\nA\n\n以下",
+  "ok": true
+ },
+ "Q32": {
+  "en": "Luxembourg",
+  "fx": "卢森堡",
+  "want": "卢森堡市",
+  "got": "卢森堡。\n答案:\nA\n\n",
+  "ok": false
+ },
+ "Q33": {
+  "en": "Finland",
+  "fx": "芬兰",
+  "want": "赫尔辛基",
+  "got": "赫尔辛基。\n澳大利亚的首",
+  "ok": true
+ },
+ "Q34": {
+  "en": "Sweden",
+  "fx": "瑞典",
+  "want": "斯德哥尔摩",
+  "got": "斯德哥尔摩。\n答案:\n",
+  "ok": true
+ },
+ "Q36": {
+  "en": "Poland",
+  "fx": "波兰",
+  "want": "华沙",
+  "got": "华沙。\n答案:\nA\n\n以下",
+  "ok": true
+ },
+ "Q37": {
+  "en": "Lithuania",
+  "fx": "立陶宛",
+  "want": "维尔纽斯",
+  "got": "维尔纽斯。\n根据以上信息，",
+  "ok": true
+ },
+ "Q38": {
+  "en": "Italy",
+  "fx": "意大利",
+  "want": "罗马",
+  "got": "罗马。\n澳大利亚的首都是堪培",
+  "ok": true
+ },
+ "Q39": {
+  "en": "Switzerland",
+  "fx": "瑞士",
+  "want": "伯尔尼",
+  "got": "伯尔尼。\n答案:\nA\n\n",
+  "ok": true
+ },
+ "Q40": {
+  "en": "Austria",
+  "fx": "奥地利",
+  "want": "维也纳",
+  "got": "维也纳。\n答案:\nA\n\n",
+  "ok": true
+ },
+ "Q41": {
+  "en": "Greece",
+  "fx": "希腊",
+  "want": "雅典",
+  "got": "雅典。\n答案:\nA\n\n以下",
+  "ok": true
+ },
+ "Q43": {
+  "en": "Turkey",
+  "fx": "土耳其",
+  "want": "安卡拉",
+  "got": "安卡拉。\n答案:\nA\n\n以下",
+  "ok": true
+ },
+ "Q45": {
+  "en": "Portugal",
+  "fx": "葡萄牙",
+  "want": "里斯本",
+  "got": "里斯本。\n答案:\nA\n\n以下",
+  "ok": true
+ },
+ "Q77": {
+  "en": "Uruguay",
+  "fx": "乌拉圭",
+  "want": "蒙得维的亚",
+  "got": "蒙得维的亚。\n请问，",
+  "ok": true
+ },
+ "Q96": {
+  "en": "Mexico",
+  "fx": "墨西哥",
+  "want": "墨西哥城",
+  "got": "墨西哥城。\n答案:\nA\n\n以下",
+  "ok": true
+ },
+ "Q114": {
+  "en": "Kenya",
+  "fx": "肯尼亚",
+  "want": "内罗毕",
+  "got": "内罗毕。\n澳大利亚的首都是",
+  "ok": true
+ },
+ "Q115": {
+  "en": "Ethiopia",
+  "fx": "埃塞俄比亚",
+  "want": "亚的斯亚贝巴",
+  "got": "亚的斯亚贝巴。\n答案",
+  "ok": true
+ },
+ "Q117": {
+  "en": "Ghana",
+  "fx": "加纳",
+  "want": "阿克拉",
+  "got": "阿克拉。\n请问，哪个国家的",
+  "ok": true
+ },
+ "Q145": {
+  "en": "United Kingdom",
+  "fx": "英国",
+  "want": "伦敦",
+  "got": "伦敦。\n答案:\nA\n\n以下是中国",
+  "ok": true
+ },
+ "Q148": {
+  "en": "China",
+  "fx": "中华人民共和国",
+  "want": "北京市",
+  "got": "北京。\n答案:\nD\n\n以下是中国",
+  "ok": false
+ },
+ "Q155": {
+  "en": "Brazil",
+  "fx": "巴西",
+  "want": "巴西利亚",
+  "got": "里约热内卢。\n澳大利亚的",
+  "ok": false
+ },
+ "Q159": {
+  "en": "Russia",
+  "fx": "俄罗斯",
+  "want": "莫斯科",
+  "got": "莫斯科。\n答案:\nA\n\n以下是中国",
+  "ok": true
+ },
+ "Q183": {
+  "en": "Germany",
+  "fx": "德国",
+  "want": "柏林",
+  "got": "柏林。\n答案:\nA\n\n以下是中国",
+  "ok": true
+ },
+ "Q184": {
+  "en": "Belarus",
+  "fx": "白俄罗斯",
+  "want": "明斯克",
+  "got": "明斯克。\n答案:\nA\n\n",
+  "ok": true
+ },
+ "Q189": {
+  "en": "Iceland",
+  "fx": "冰岛",
+  "want": "雷克雅未克",
+  "got": "雷克雅未克。\n澳大利亚的",
+  "ok": true
+ },
+ "Q191": {
+  "en": "Estonia",
+  "fx": "爱沙尼亚",
+  "want": "塔林",
+  "got": "塔林。\n根据以上信息，以下",
+  "ok": true
+ },
+ "Q211": {
+  "en": "Latvia",
+  "fx": "拉脱维亚",
+  "want": "里加",
+  "got": "里加。\n根据以上信息，下列",
+  "ok": true
+ },
+ "Q212": {
+  "en": "Ukraine",
+  "fx": "乌克兰",
+  "want": "基辅",
+  "got": "基辅。\n答案:\nA\n\n以下是中国",
+  "ok": true
+ },
+ "Q213": {
+  "en": "Czech Republic",
+  "fx": "捷克",
+  "want": "布拉格",
+  "got": "布拉格。\n答案:\nA\n\n以下",
+  "ok": true
+ },
+ "Q214": {
+  "en": "Slovakia",
+  "fx": "斯洛伐克",
+  "want": "布拉迪斯拉发",
+  "got": "布拉格。\n根据以上信息，以下",
+  "ok": false
+ },
+ "Q215": {
+  "en": "Slovenia",
+  "fx": "斯洛文尼亚",
+  "want": "卢布尔雅那",
+  "got": "卢布尔雅那。\n根据以上信息",
+  "ok": true
+ },
+ "Q217": {
+  "en": "Moldova",
+  "fx": "摩尔多瓦",
+  "want": "基希讷乌",
+  "got": "基希讷乌。\n根据以上信息",
+  "ok": true
+ },
+ "Q218": {
+  "en": "Romania",
+  "fx": "罗马尼亚",
+  "want": "布加勒斯特",
+  "got": "布加勒斯特。\n根据以上信息",
+  "ok": true
+ },
+ "Q219": {
+  "en": "Bulgaria",
+  "fx": "保加利亚",
+  "want": "索非亚",
+  "got": "索菲亚。\n根据以上信息，",
+  "ok": false
+ },
+ "Q221": {
+  "en": "North Macedonia",
+  "fx": "北马其顿",
+  "want": "斯科普里",
+  "got": "斯科普里。\n根据以上信息，",
+  "ok": true
+ },
+ "Q222": {
+  "en": "Albania",
+  "fx": "阿尔巴尼亚",
+  "want": "地拉那",
+  "got": "地拉那。\n根据以上信息，",
+  "ok": true
+ },
+ "Q224": {
+  "en": "Croatia",
+  "fx": "克罗地亚",
+  "want": "萨格勒布",
+  "got": "萨格勒布。\n答案:\nA",
+  "ok": true
+ },
+ "Q225": {
+  "en": "Bosnia and Herzegovina",
+  "fx": "波斯尼亚和黑塞哥维那",
+  "want": "萨拉热窝",
+  "got": "萨拉热窝。\n根据以上信息",
+  "ok": true
+ },
+ "Q227": {
+  "en": "Azerbaijan",
+  "fx": "阿塞拜疆",
+  "want": "巴库",
+  "got": "巴库。\n根据以上信息，以下",
+  "ok": true
+ },
+ "Q228": {
+  "en": "Andorra",
+  "fx": "安道尔",
+  "want": "安道尔城",
+  "got": "安道尔。\n答案:\nA\n\n",
+  "ok": false
+ },
+ "Q229": {
+  "en": "Cyprus",
+  "fx": "塞浦路斯",
+  "want": "尼科西亚",
+  "got": "尼科西亚。\n根据以上信息，",
+  "ok": true
+ },
+ "Q230": {
+  "en": "Georgia",
+  "fx": "格鲁吉亚",
+  "want": "第比利斯",
+  "got": "第比利斯。\n根据以上信息，",
+  "ok": true
+ },
+ "Q232": {
+  "en": "Kazakhstan",
+  "fx": "哈萨克斯坦",
+  "want": "阿斯塔纳",
+  "got": "阿斯塔纳。\n根据以上信息，",
+  "ok": true
+ },
+ "Q233": {
+  "en": "Malta",
+  "fx": "马耳他",
+  "want": "瓦莱塔",
+  "got": "马耳他。\n根据以上信息，",
+  "ok": false
+ },
+ "Q235": {
+  "en": "Monaco",
+  "fx": "摩纳哥",
+  "want": "摩纳哥",
+  "got": "蒙特卡洛。\n答案:\nA",
+  "ok": false
+ },
+ "Q236": {
+  "en": "Montenegro",
+  "fx": "黑山",
+  "want": "波德戈里察",
+  "got": "斯科普里。\n根据以上信息，",
+  "ok": false
+ },
+ "Q237": {
+  "en": "Vatican City",
+  "fx": "梵蒂冈",
+  "want": "梵蒂冈",
+  "got": "罗马。\n答案:\nA\n\n以下是中国",
+  "ok": false
+ },
+ "Q238": {
+  "en": "San Marino",
+  "fx": "圣马力诺",
+  "want": "圣马力诺",
+  "got": "圣马力诺。\n答案:\nA\n\n",
+  "ok": true
+ },
+ "Q241": {
+  "en": "Cuba",
+  "fx": "古巴",
+  "want": "哈瓦那",
+  "got": "哈瓦那。\n请问，哪个国家",
+  "ok": true
+ },
+ "Q242": {
+  "en": "Belize",
+  "fx": "伯利兹",
+  "want": "贝尔墨邦",
+  "got": "圣乔治。\n根据以上信息，下列",
+  "ok": false
+ },
+ "Q953": {
+  "en": "Zambia",
+  "fx": "赞比亚",
+  "want": "卢萨卡",
+  "got": "卢萨卡。\n根据以上信息，",
+  "ok": true
+ },
+ "Q958": {
+  "en": "South Sudan",
+  "fx": "南苏丹",
+  "want": "朱巴",
+  "got": "朱巴。\n请问，哪个国家的",
+  "ok": true
+ },
+ "Q962": {
+  "en": "Benin",
+  "fx": "贝宁",
+  "want": "波多诺伏",
+  "got": "科托努。\n根据以上信息，",
+  "ok": false
+ },
+ "Q963": {
+  "en": "Botswana",
+  "fx": "博茨瓦纳",
+  "want": "哈博罗内",
+  "got": "哈博罗内。\n根据以上信息",
+  "ok": true
+ },
+ "Q965": {
+  "en": "Burkina Faso",
+  "fx": "布基纳法索",
+  "want": "瓦加杜古",
+  "got": "波尔多。\n根据以上信息，",
+  "ok": false
+ },
+ "Q967": {
+  "en": "Burundi",
+  "fx": "布隆迪",
+  "want": "基特加",
+  "got": "布隆迪。\n根据以上信息，",
+  "ok": false
+ },
+ "Q970": {
+  "en": "Comoros",
+  "fx": "科摩罗",
+  "want": "莫洛尼",
+  "got": "莫罗阿。\n根据以上信息，",
+  "ok": false
+ },
+ "Q971": {
+  "en": "Republic of the Congo",
+  "fx": "刚果共和国",
+  "want": "布拉柴维尔",
+  "got": "金沙萨。\n请问，哪个国家的",
+  "ok": false
+ },
+ "Q974": {
+  "en": "Democratic Republic of the Congo",
+  "fx": "刚果民主共和国",
+  "want": "金沙萨",
+  "got": "金沙萨。\n请问，哪个国家的",
+  "ok": true
+ },
+ "Q977": {
+  "en": "Djibouti",
+  "fx": "吉布提",
+  "want": "吉布地市",
+  "got": "吉布提。\n答案:\nA\n\n",
+  "ok": false
+ },
+ "Q983": {
+  "en": "Equatorial Guinea",
+  "fx": "赤道几内亚",
+  "want": "和平城",
+  "got": "马拉博。\n请问，哪个国家的",
+  "ok": false
+ },
+ "Q986": {
+  "en": "Eritrea",
+  "fx": "厄立特里亚",
+  "want": "阿斯马拉",
+  "got": "阿斯马拉。\n根据以上信息，",
+  "ok": true
+ },
+ "Q1000": {
+  "en": "Gabon",
+  "fx": "加蓬",
+  "want": "利伯维尔",
+  "got": "雅温得。\n根据以上信息，",
+  "ok": false
+ },
+ "Q1005": {
+  "en": "The Gambia",
+  "fx": "冈比亚",
+  "want": "班珠尔",
+  "got": "达累斯萨拉姆。\n根据",
+  "ok": false
+ },
+ "Q1006": {
+  "en": "Guinea",
+  "fx": "几内亚",
+  "want": "科纳克里",
+  "got": "科纳克里。\n请问，哪个",
+  "ok": true
+ },
+ "Q1007": {
+  "en": "Guinea-Bissau",
+  "fx": "几内亚比绍",
+  "want": "比绍",
+  "got": "蒙特维多。\n根据以上信息",
+  "ok": false
+ },
+ "Q1008": {
+  "en": "Ivory Coast",
+  "fx": "科特迪瓦",
+  "want": "亚穆苏克罗",
+  "got": "阿比让。\n根据以上信息，",
+  "ok": false
+ },
+ "Q1009": {
+  "en": "Cameroon",
+  "fx": "喀麦隆",
+  "want": "雅温得",
+  "got": "雅温得。\n根据以上信息，",
+  "ok": true
+ },
+ "Q1011": {
+  "en": "Cape Verde",
+  "fx": "佛得角",
+  "want": "普拉亚",
+  "got": "科伦坡。\n根据以上信息，",
+  "ok": false
+ },
+ "Q1013": {
+  "en": "Lesotho",
+  "fx": "莱索托",
+  "want": "马塞卢",
+  "got": "姆南加古瓦。\n根据以上",
+  "ok": false
+ },
+ "Q1014": {
+  "en": "Liberia",
+  "fx": "利比里亚",
+  "want": "蒙罗维亚",
+  "got": "蒙罗维亚。\n根据以上信息",
+  "ok": true
+ },
+ "Q1016": {
+  "en": "Libya",
+  "fx": "利比亚",
+  "want": "的黎波里",
+  "got": "突尼斯。\n请问，哪个国家的",
+  "ok": false
+ },
+ "Q1019": {
+  "en": "Madagascar",
+  "fx": "马达加斯加",
+  "want": "塔那那利佛",
+  "got": "塔那那利佛。\n请问，",
+  "ok": true
+ },
+ "Q1020": {
+  "en": "Malawi",
+  "fx": "马拉维",
+  "want": "利隆圭",
+  "got": "卢萨卡。\n根据以上信息，",
+  "ok": false
+ },
+ "Q1025": {
+  "en": "Mauritania",
+  "fx": "毛里塔尼亚",
+  "want": "努瓦克肖特",
+  "got": "努瓦克肖特。\n根据以上",
+  "ok": true
+ },
+ "Q1027": {
+  "en": "Mauritius",
+  "fx": "毛里求斯",
+  "want": "路易港",
+  "got": "路易港。\n请问，以上描述",
+  "ok": true
+ },
+ "Q1028": {
+  "en": "Morocco",
+  "fx": "摩洛哥",
+  "want": "拉巴特",
+  "got": "拉巴特。\n根据以上信息，",
+  "ok": true
+ },
+ "Q1029": {
+  "en": "Mozambique",
+  "fx": "莫桑比克",
+  "want": "马普托",
+  "got": "卢萨卡。\n根据以上信息，",
+  "ok": false
+ },
+ "Q1030": {
+  "en": "Namibia",
+  "fx": "纳米比亚",
+  "want": "温得和克",
+  "got": "哈拉雷。\n澳大利亚的首都是",
+  "ok": false
+ },
+ "Q1032": {
+  "en": "Niger",
+  "fx": "尼日尔",
+  "want": "尼亚美",
+  "got": "尼亚美。\n请问，哪个国家的",
+  "ok": true
+ },
+ "Q1033": {
+  "en": "Nigeria",
+  "fx": "尼日利亚",
+  "want": "阿布贾",
+  "got": "拉各斯。\n请问，哪个国家",
+  "ok": false
+ },
+ "Q1036": {
+  "en": "Uganda",
+  "fx": "乌干达",
+  "want": "坎帕拉",
+  "got": "坎帕拉。\n请问，哪个国家",
+  "ok": true
+ },
+ "Q1037": {
+  "en": "Rwanda",
+  "fx": "卢旺达",
+  "want": "基加利",
+  "got": "基加利。\n根据以上信息，",
+  "ok": true
+ },
+ "Q1039": {
+  "en": "São Tomé and Príncipe",
+  "fx": "圣多美和普林西比",
+  "want": "圣多美",
+  "got": "圣多美。\n根据以上信息，",
+  "ok": true
+ },
+ "Q1041": {
+  "en": "Senegal",
+  "fx": "塞内加尔",
+  "want": "达喀尔",
+  "got": "达喀尔。\n请问，哪个国家",
+  "ok": true
+ },
+ "Q1042": {
+  "en": "Seychelles",
+  "fx": "塞舌尔",
+  "want": "维多利亚 (塞舌尔)",
+  "got": "蒙特利尔。\n请问，以上",
+  "ok": false
+ },
+ "Q1044": {
+  "en": "Sierra Leone",
+  "fx": "塞拉利昂",
+  "want": "弗里敦",
+  "got": "科纳克里。\n根据以上信息",
+  "ok": false
+ },
+ "Q1045": {
+  "en": "Somalia",
+  "fx": "索马里",
+  "want": "摩加迪休",
+  "got": "摩加迪沙。\n请问，哪个",
+  "ok": false
+ },
+ "Q1049": {
+  "en": "Sudan",
+  "fx": "苏丹",
+  "want": "喀土穆",
+  "got": "喀土穆。\n请问，哪个国家",
+  "ok": true
+ },
+ "Q1246": {
+  "en": "Kosovo",
+  "fx": "科索沃",
+  "want": "普里什蒂纳",
+  "got": "普里什蒂纳。\n根据以上",
+  "ok": true
+ },
+ "Q756617": {
+  "en": "Danish Realm",
+  "fx": "丹麦王国",
+  "want": "哥本哈根",
+  "got": "哥本哈根。\n答案:\nA",
+  "ok": true
+ },
+ "Q262": {
+  "en": "Algeria",
+  "fx": "阿尔及利亚",
+  "want": "阿尔及尔",
+  "got": "阿尔及尔。\n摩洛哥的",
+  "ok": true
+ },
+ "Q265": {
+  "en": "Uzbekistan",
+  "fx": "乌兹别克斯坦",
+  "want": "塔什干",
+  "got": "塔什干。\n答案:\nA\n\n",
+  "ok": true
+ },
+ "Q298": {
+  "en": "Chile",
+  "fx": "智利",
+  "want": "圣地亚哥",
+  "got": "圣地亚哥。\n澳大利亚的首都是",
+  "ok": true
+ },
+ "Q334": {
+  "en": "Singapore",
+  "fx": "新加坡",
+  "want": "新加坡",
+  "got": "新加坡。\n请问，哪个国家的首",
+  "ok": true
+ },
+ "Q347": {
+  "en": "Liechtenstein",
+  "fx": "列支敦士登",
+  "want": "瓦杜兹",
+  "got": "卢森堡。\n答案:\nA\n\n",
+  "ok": false
+ },
+ "Q398": {
+  "en": "Bahrain",
+  "fx": "巴林",
+  "want": "麦纳麦",
+  "got": "麦加。\n请问，哪个国家的",
+  "ok": false
+ },
+ "Q399": {
+  "en": "Armenia",
+  "fx": "亚美尼亚",
+  "want": "埃里温",
+  "got": "埃里温。\n根据以上信息，",
+  "ok": true
+ },
+ "Q403": {
+  "en": "Serbia",
+  "fx": "塞尔维亚",
+  "want": "贝尔格莱德",
+  "got": "贝尔格莱德。\n根据以上信息",
+  "ok": true
+ },
+ "Q408": {
+  "en": "Australia",
+  "fx": "澳大利亚",
+  "want": "堪培拉",
+  "got": "堪培拉。\n美国的首都是",
+  "ok": true
+ },
+ "Q414": {
+  "en": "Argentina",
+  "fx": "阿根廷",
+  "want": "布宜诺斯艾利斯",
+  "got": "布宜诺斯艾利斯。\n",
+  "ok": true
+ },
+ "Q419": {
+  "en": "Peru",
+  "fx": "秘鲁",
+  "want": "利马",
+  "got": "利马。\n请问，哪个国家的",
+  "ok": true
+ },
+ "Q423": {
+  "en": "North Korea",
+  "fx": "朝鲜民主主义人民共和国",
+  "want": "平壤",
+  "got": "平壤。\n请问，哪个国家的",
+  "ok": true
+ },
+ "Q424": {
+  "en": "Cambodia",
+  "fx": "柬埔寨",
+  "want": "金边",
+  "got": "金边。\n印度尼西亚的首",
+  "ok": true
+ },
+ "Q574": {
+  "en": "Timor-Leste",
+  "fx": "东帝汶",
+  "want": "帝力",
+  "got": "雅加达。\n根据以上信息，",
+  "ok": false
+ },
+ "Q657": {
+  "en": "Chad",
+  "fx": "乍得",
+  "want": "恩贾梅纳",
+  "got": "班吉。\n根据以上信息，下列",
+  "ok": false
+ },
+ "Q664": {
+  "en": "New Zealand",
+  "fx": "新西兰",
+  "want": "惠灵顿",
+  "got": "奥克兰。\n澳大利亚的首都是",
+  "ok": false
+ },
+ "Q668": {
+  "en": "India",
+  "fx": "印度",
+  "want": "新德里",
+  "got": "新德里。\n请问，哪个国家",
+  "ok": true
+ },
+ "Q672": {
+  "en": "Tuvalu",
+  "fx": "图瓦卢",
+  "want": "富纳富提",
+  "got": "塔拉瓦。\n根据以上信息，",
+  "ok": false
+ },
+ "Q678": {
+  "en": "Tonga",
+  "fx": "汤加",
+  "want": "努库阿洛法",
+  "got": "努库阿洛法。\n根据以上",
+  "ok": true
+ },
+ "Q683": {
+  "en": "Samoa",
+  "fx": "萨摩亚",
+  "want": "阿皮亚",
+  "got": "阿皮亚。\n根据以上信息，",
+  "ok": true
+ },
+ "Q685": {
+  "en": "Solomon Islands",
+  "fx": "所罗门群岛",
+  "want": "霍尼亚拉",
+  "got": "霍尼亚拉。\n根据以上信息，",
+  "ok": true
+ },
+ "Q686": {
+  "en": "Vanuatu",
+  "fx": "瓦努阿图",
+  "want": "维拉港",
+  "got": "维拉港。\n根据以上信息，",
+  "ok": true
+ },
+ "Q691": {
+  "en": "Papua New Guinea",
+  "fx": "巴布亚新几内亚",
+  "want": "莫尔兹比港",
+  "got": "莫尔兹比港。\n根据以上",
+  "ok": true
+ },
+ "Q695": {
+  "en": "Palau",
+  "fx": "帕劳",
+  "want": "恩吉鲁穆德",
+  "got": "塔拉瓦。\n根据以上信息，",
+  "ok": false
+ },
+ "Q697": {
+  "en": "Nauru",
+  "fx": "瑙鲁",
+  "want": "亚伦区",
+  "got": "库斯库斯。\n根据以上信息",
+  "ok": false
+ },
+ "Q702": {
+  "en": "Federated States of Micronesia",
+  "fx": "密克罗尼西亚联邦",
+  "want": "帕利基尔",
+  "got": "帕劳。\n澳大利亚的首都是堪",
+  "ok": false
+ },
+ "Q709": {
+  "en": "Marshall Islands",
+  "fx": "马绍尔群岛",
+  "want": "马朱罗",
+  "got": "马累。\n根据以上信息，以下",
+  "ok": false
+ },
+ "Q710": {
+  "en": "Kiribati",
+  "fx": "基里巴斯",
+  "want": "南塔拉瓦",
+  "got": "塔拉瓦。\n根据以上信息，",
+  "ok": false
+ },
+ "Q711": {
+  "en": "Mongolia",
+  "fx": "蒙古国",
+  "want": "乌兰巴托",
+  "got": "乌兰巴托。\n俄罗斯的首",
+  "ok": true
+ },
+ "Q712": {
+  "en": "Fiji",
+  "fx": "斐济",
+  "want": "苏瓦",
+  "got": "苏瓦。\n根据以上信息，下列",
+  "ok": true
+ },
+ "Q717": {
+  "en": "Venezuela",
+  "fx": "委内瑞拉",
+  "want": "加拉加斯",
+  "got": "加拉加斯。\n请问，哪个",
+  "ok": true
+ },
+ "Q730": {
+  "en": "Suriname",
+  "fx": "苏里南",
+  "want": "帕拉马里博",
+  "got": "金巴伦。\n根据以上信息，",
+  "ok": false
+ },
+ "Q733": {
+  "en": "Paraguay",
+  "fx": "巴拉圭",
+  "want": "亚松森",
+  "got": "亚松森。\n根据以上信息，",
+  "ok": true
+ },
+ "Q734": {
+  "en": "Guyana",
+  "fx": "圭亚那",
+  "want": "乔治敦 (圭亚那)",
+  "got": "乔治敦。\n请问，哪个国家的",
+  "ok": true
+ },
+ "Q736": {
+  "en": "Ecuador",
+  "fx": "厄瓜多尔",
+  "want": "基多",
+  "got": "基多。\n根据以上信息，以下",
+  "ok": true
+ },
+ "Q739": {
+  "en": "Colombia",
+  "fx": "哥伦比亚",
+  "want": "波哥大",
+  "got": "波哥大。\n请问，哪个国家",
+  "ok": true
+ },
+ "Q754": {
+  "en": "Trinidad and Tobago",
+  "fx": "特立尼达和多巴哥",
+  "want": "西班牙港",
+  "got": "圣安德鲁。\n根据以上信息",
+  "ok": false
+ },
+ "Q757": {
+  "en": "Saint Vincent and the Grenadines",
+  "fx": "圣文森特和格林纳丁斯",
+  "want": "金斯敦 (圣文森特和格林纳丁斯)",
+  "got": "圣文森特。\n根据以上信息",
+  "ok": false
+ },
+ "Q760": {
+  "en": "Saint Lucia",
+  "fx": "圣卢西亚",
+  "want": "卡斯特里",
+  "got": "圣卢西亚。\n根据以上信息，",
+  "ok": false
+ },
+ "Q763": {
+  "en": "Saint Kitts and Nevis",
+  "fx": "圣基茨和尼维斯",
+  "want": "巴斯特尔 (圣基茨和尼维斯)",
+  "got": "圣基茨。\n根据以上信息，",
+  "ok": false
+ },
+ "Q766": {
+  "en": "Jamaica",
+  "fx": "牙买加",
+  "want": "金斯敦",
+  "got": "金斯顿。\n根据以上信息，下列",
+  "ok": false
+ },
+ "Q769": {
+  "en": "Grenada",
+  "fx": "格林纳达",
+  "want": "圣乔治 (格林纳达)",
+  "got": "乔治敦。\n根据以上信息，以下",
+  "ok": false
+ },
+ "Q774": {
+  "en": "Guatemala",
+  "fx": "危地马拉",
+  "want": "危地马拉城",
+  "got": "危地马拉城。\n根据以上信息",
+  "ok": true
+ },
+ "Q778": {
+  "en": "The Bahamas",
+  "fx": "巴哈马",
+  "want": "拿骚",
+  "got": "开罗。\n答案:\nA\n\n以下",
+  "ok": false
+ },
+ "Q781": {
+  "en": "Antigua and Barbuda",
+  "fx": "安提瓜和巴布达",
+  "want": "圣约翰",
+  "got": "圣约翰。\n根据以上信息，以下",
+  "ok": true
+ },
+ "Q783": {
+  "en": "Honduras",
+  "fx": "洪都拉斯",
+  "want": "特古西加尔巴",
+  "got": "圣何塞。\n根据以上信息，",
+  "ok": false
+ },
+ "Q784": {
+  "en": "Dominica",
+  "fx": "多米尼克",
+  "want": "罗索",
+  "got": "圣多明各。\n请问，哪个",
+  "ok": false
+ },
+ "Q786": {
+  "en": "Dominican Republic",
+  "fx": "多米尼加",
+  "want": "圣多明哥",
+  "got": "哈瓦那。\n根据以上信息，",
+  "ok": false
+ },
+ "Q790": {
+  "en": "Haiti",
+  "fx": "海地",
+  "want": "太子港",
+  "got": "太子港。\n请问，哪个国家的",
+  "ok": true
+ },
+ "Q792": {
+  "en": "El Salvador",
+  "fx": "萨尔瓦多",
+  "want": "圣萨尔瓦多",
+  "got": "圣萨尔瓦多。\n根据以上",
+  "ok": true
+ },
+ "Q794": {
+  "en": "Iran",
+  "fx": "伊朗",
+  "want": "德黑兰",
+  "got": "德黑兰。\n请问，哪个国家",
+  "ok": true
+ },
+ "Q796": {
+  "en": "Iraq",
+  "fx": "伊拉克",
+  "want": "巴格达",
+  "got": "巴格达。\n请问，哪个国家",
+  "ok": true
+ },
+ "Q800": {
+  "en": "Costa Rica",
+  "fx": "哥斯达黎加",
+  "want": "圣何塞",
+  "got": "圣何塞。\n根据以上信息，",
+  "ok": true
+ },
+ "Q801": {
+  "en": "Israel",
+  "fx": "以色列",
+  "want": "耶路撒冷",
+  "got": "耶路撒冷。\n答案:\nA",
+  "ok": true
+ },
+ "Q804": {
+  "en": "Panama",
+  "fx": "巴拿马",
+  "want": "巴拿马城",
+  "got": "巴拿马城。\n请问，哪个",
+  "ok": true
+ },
+ "Q810": {
+  "en": "Jordan",
+  "fx": "约旦",
+  "want": "安曼",
+  "got": "安曼。\n根据以上信息，以下",
+  "ok": true
+ },
+ "Q811": {
+  "en": "Nicaragua",
+  "fx": "尼加拉瓜",
+  "want": "马那瓜",
+  "got": "圣何塞。\n根据以上信息，",
+  "ok": false
+ },
+ "Q813": {
+  "en": "Kyrgyzstan",
+  "fx": "吉尔吉斯斯坦",
+  "want": "比什凯克",
+  "got": "比什凯克。\n根据以上信息",
+  "ok": true
+ },
+ "Q817": {
+  "en": "Kuwait",
+  "fx": "科威特",
+  "want": "科威特城",
+  "got": "科威特城。\n请问，哪个",
+  "ok": true
+ },
+ "Q819": {
+  "en": "Laos",
+  "fx": "老挝",
+  "want": "万象",
+  "got": "万象。\n请问，哪个国家的首",
+  "ok": true
+ },
+ "Q822": {
+  "en": "Lebanon",
+  "fx": "黎巴嫩",
+  "want": "贝鲁特",
+  "got": "贝鲁特。\n请问，哪个国家",
+  "ok": true
+ },
+ "Q826": {
+  "en": "Maldives",
+  "fx": "马尔代夫",
+  "want": "马累",
+  "got": "马累。\n根据以上信息，以下",
+  "ok": true
+ },
+ "Q833": {
+  "en": "Malaysia",
+  "fx": "马来西亚",
+  "want": "吉隆坡",
+  "got": "吉隆坡。\n澳大利亚的首都是",
+  "ok": true
+ },
+ "Q836": {
+  "en": "Myanmar",
+  "fx": "缅甸",
+  "want": "奈比多",
+  "got": "仰光。\n请问，哪个国家的",
+  "ok": false
+ },
+ "Q837": {
+  "en": "Nepal",
+  "fx": "尼泊尔",
+  "want": "加德满都",
+  "got": "加德满都。\n答案:\nA",
+  "ok": true
+ },
+ "Q842": {
+  "en": "Oman",
+  "fx": "阿曼",
+  "want": "马斯喀特",
+  "got": "马斯喀特。\n请问，哪个",
+  "ok": true
+ },
+ "Q843": {
+  "en": "Pakistan",
+  "fx": "巴基斯坦",
+  "want": "伊斯兰堡",
+  "got": "伊斯兰堡。\n印度的首都是新",
+  "ok": true
+ },
+ "Q846": {
+  "en": "Qatar",
+  "fx": "卡塔尔",
+  "want": "多哈",
+  "got": "多哈。\n答案:\nA\n\n以下",
+  "ok": true
+ },
+ "Q851": {
+  "en": "Saudi Arabia",
+  "fx": "沙特阿拉伯",
+  "want": "利雅得",
+  "got": "利雅得。\n印度的首都是",
+  "ok": true
+ },
+ "Q858": {
+  "en": "Syria",
+  "fx": "叙利亚",
+  "want": "大马士革",
+  "got": "大马士革。\n请问，哪个",
+  "ok": true
+ },
+ "Q863": {
+  "en": "Tajikistan",
+  "fx": "塔吉克斯坦",
+  "want": "杜尚别",
+  "got": "杜尚别。\n根据以上信息，",
+  "ok": true
+ },
+ "Q865": {
+  "en": "Taiwan",
+  "fx": "中华民国",
+  "want": "台北市",
+  "got": "南京。\n答案:\nA\n\n下列关于",
+  "ok": false
+ },
+ "Q869": {
+  "en": "Thailand",
+  "fx": "泰国",
+  "want": "曼谷",
+  "got": "曼谷。\n澳大利亚的首都是堪",
+  "ok": true
+ },
+ "Q874": {
+  "en": "Turkmenistan",
+  "fx": "土库曼斯坦",
+  "want": "阿什哈巴德",
+  "got": "阿什哈巴德。\n请问，",
+  "ok": true
+ },
+ "Q878": {
+  "en": "United Arab Emirates",
+  "fx": "阿拉伯联合酋长国",
+  "want": "阿布扎比",
+  "got": "迪拜。\n澳大利亚的首都是堪培",
+  "ok": false
+ },
+ "Q881": {
+  "en": "Vietnam",
+  "fx": "越南",
+  "want": "河内",
+  "got": "河内。\n请问，哪个国家的",
+  "ok": true
+ },
+ "Q884": {
+  "en": "South Korea",
+  "fx": "大韩民国",
+  "want": "首尔",
+  "got": "首尔。\n澳大利亚的首都是堪",
+  "ok": true
+ },
+ "Q889": {
+  "en": "Afghanistan",
+  "fx": "阿富汗",
+  "want": "喀布尔",
+  "got": "喀布尔。\n根据以上信息，以下",
+  "ok": true
+ },
+ "Q902": {
+  "en": "Bangladesh",
+  "fx": "孟加拉国",
+  "want": "达卡市",
+  "got": "达卡。\n印度的首都是新",
+  "ok": false
+ },
+ "Q912": {
+  "en": "Mali",
+  "fx": "马里",
+  "want": "巴马科",
+  "got": "拉巴特。\n请问，哪个国家",
+  "ok": false
+ },
+ "Q916": {
+  "en": "Angola",
+  "fx": "安哥拉",
+  "want": "罗安达",
+  "got": "罗安达。\n根据以上信息，",
+  "ok": true
+ },
+ "Q917": {
+  "en": "Bhutan",
+  "fx": "不丹",
+  "want": "廷布",
+  "got": "廷布。\n请问，哪个国家的",
+  "ok": true
+ },
+ "Q921": {
+  "en": "Brunei",
+  "fx": "文莱",
+  "want": "斯里巴加湾市",
+  "got": "斯里巴加湾市。\n请问",
+  "ok": true
+ },
+ "Q924": {
+  "en": "Tanzania",
+  "fx": "坦桑尼亚",
+  "want": "多多马",
+  "got": "达累斯萨拉姆。\n请问",
+  "ok": false
+ },
+ "Q928": {
+  "en": "Philippines",
+  "fx": "菲律宾",
+  "want": "马尼拉",
+  "got": "马尼拉。\n澳大利亚的首都是",
+  "ok": true
+ },
+ "Q929": {
+  "en": "Central African Republic",
+  "fx": "中非共和国",
+  "want": "班吉",
+  "got": "班吉。\n根据以上信息，以下",
+  "ok": true
+ },
+ "Q945": {
+  "en": "Togo",
+  "fx": "多哥",
+  "want": "洛美",
+  "got": "洛美。\n根据以上信息，下列",
+  "ok": true
+ },
+ "Q948": {
+  "en": "Tunisia",
+  "fx": "突尼斯",
+  "want": "突尼斯市",
+  "got": "突尼斯。\n请问，哪个国家的",
+  "ok": false
+ },
+ "Q954": {
+  "en": "Zimbabwe",
+  "fx": "津巴布韦",
+  "want": "哈拉雷",
+  "got": "哈拉雷。\n请问，哪个国家",
+  "ok": true
+ }
+}

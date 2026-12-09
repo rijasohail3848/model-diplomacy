@@ -1,0 +1,152 @@
+{
+ "zh": {
+  "meta": {
+   "lang": "zh",
+   "donor": "Qwen/Qwen2.5-1.5B",
+   "recipient": "HuggingFaceTB/SmolLM2-1.7B",
+   "n_facts": 1108,
+   "n_known_both": 381,
+   "donor_known": 462,
+   "recipient_known": 487,
+   "donor_capital_fx": [
+    0,
+    0
+   ],
+   "runtime_s": 3385.7126982212067
+  },
+  "pooled": {
+   "self": [
+    528,
+    807
+   ],
+   "rot": [
+    466,
+    807
+   ],
+   "rot_fx": [
+    357,
+    807
+   ],
+   "self_fx": [
+    9,
+    807
+   ],
+   "random": [
+    33,
+    807
+   ],
+   "shuffled": [
+    30,
+    807
+   ],
+   "mean": [
+    22,
+    807
+   ]
+  },
+  "chance_shuffled_answers": [
+   131,
+   4035
+  ],
+  "translate": {
+   "n_drugs": 201,
+   "n_swaps": 805,
+   "translation_exact": 108,
+   "key_rot_fx": [
+    356,
+    805
+   ],
+   "recipient_reads_foreign": [
+    9,
+    805
+   ],
+   "translate_then_ask": [
+    572,
+    805
+   ]
+  },
+  "key_when_translation_right": [
+   312,
+   572
+  ],
+  "key_when_translation_wrong": [
+   44,
+   233
+  ]
+ },
+ "ja": {
+  "meta": {
+   "lang": "ja",
+   "donor": "Qwen/Qwen2.5-1.5B",
+   "recipient": "HuggingFaceTB/SmolLM2-1.7B",
+   "n_facts": 1141,
+   "n_known_both": 390,
+   "donor_known": 486,
+   "recipient_known": 489,
+   "donor_capital_fx": [
+    0,
+    0
+   ],
+   "runtime_s": 3570.000529050827
+  },
+  "pooled": {
+   "self": [
+    632,
+    888
+   ],
+   "rot": [
+    536,
+    888
+   ],
+   "rot_fx": [
+    41,
+    888
+   ],
+   "self_fx": [
+    30,
+    888
+   ],
+   "random": [
+    52,
+    888
+   ],
+   "shuffled": [
+    40,
+    888
+   ],
+   "mean": [
+    45,
+    888
+   ]
+  },
+  "chance_shuffled_answers": [
+   106,
+   4440
+  ],
+  "translate": {
+   "n_drugs": 224,
+   "n_swaps": 885,
+   "translation_exact": 77,
+   "key_rot_fx": [
+    40,
+    885
+   ],
+   "recipient_reads_foreign": [
+    30,
+    885
+   ],
+   "translate_then_ask": [
+    390,
+    885
+   ]
+  },
+  "key_when_translation_right": [
+   28,
+   390
+  ],
+  "key_when_translation_wrong": [
+   12,
+   495
+  ]
+ }
+}

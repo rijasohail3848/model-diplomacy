@@ -1,0 +1,7352 @@
+[
+ {
+  "rel": "capital",
+  "subj_id": "Q244",
+  "en": "Barbados",
+  "ans_id": "Q36168",
+  "answers": [
+   "Bridgetown"
+  ],
+  "fx": "بربادوس",
+  "answer_fx": "بريدج تاون"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q252",
+  "en": "Indonesia",
+  "ans_id": "Q3630",
+  "answers": [
+   "Jakarta",
+   "Jakarta Province",
+   "Jakarta Specific Region",
+   "Jakarta, Indonesia",
+   "Specific Capital Region of Jakarta",
+   "Specific Region of Jakarta"
+  ],
+  "fx": "إندونيسيا",
+  "answer_fx": "جاكرتا"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q252",
+  "en": "Indonesia",
+  "ans_id": "Q9240",
+  "answers": [
+   "Bahasa",
+   "Indonesian",
+   "Indonesian language",
+   "bahasa Indonesia"
+  ],
+  "fx": "إندونيسيا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q29999",
+  "en": "Kingdom of the Netherlands",
+  "ans_id": "Q727",
+  "answers": [
+   "A'dam",
+   "Amsterdam",
+   "Amsterdam, NL",
+   "Amsterdam, Netherlands",
+   "Amsterdam, North Holland",
+   "Mokum"
+  ],
+  "fx": "مملكة هولندا",
+  "answer_fx": "أمستردام"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q29999",
+  "en": "Kingdom of the Netherlands",
+  "ans_id": "Q7411",
+  "answers": [
+   "Dutch",
+   "Dutch language",
+   "Netherlandic",
+   "Netherlandic language",
+   "Netherlandish",
+   "Netherlandish language"
+  ],
+  "fx": "مملكة هولندا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q756617",
+  "en": "Danish Realm",
+  "ans_id": "Q1748",
+  "answers": [
+   "Copenhagen",
+   "Copenhagen, Denmark",
+   "Hafn",
+   "Kbh.",
+   "Kobenhavn",
+   "Kopenhagen",
+   "Köbenhavn"
+  ],
+  "fx": "مملكة الدنمارك",
+  "answer_fx": "كوبنهاغن"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q262",
+  "en": "Algeria",
+  "ans_id": "Q3561",
+  "answers": [
+   "Algiers"
+  ],
+  "fx": "الجزائر",
+  "answer_fx": "الجزائر (مدينة)"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q265",
+  "en": "Uzbekistan",
+  "ans_id": "Q269",
+  "answers": [
+   "Binkath",
+   "Chach",
+   "Choch",
+   "Shash",
+   "Shosh",
+   "Tashkand",
+   "Tashkent",
+   "Toshkent"
+  ],
+  "fx": "أوزبكستان",
+  "answer_fx": "طشقند"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q265",
+  "en": "Uzbekistan",
+  "ans_id": "Q9264",
+  "answers": [
+   "Uzbek",
+   "Uzbek language"
+  ],
+  "fx": "أوزبكستان"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q298",
+  "en": "Chile",
+  "ans_id": "Q2887",
+  "answers": [
+   "Greater Santiago",
+   "Santiago",
+   "Santiago, Chile"
+  ],
+  "fx": "تشيلي",
+  "answer_fx": "سانتياغو"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q298",
+  "en": "Chile",
+  "ans_id": "Q1321",
+  "answers": [
+   "Castilian",
+   "Castilian language",
+   "Spanish",
+   "Spanish language"
+  ],
+  "fx": "تشيلي"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q334",
+  "en": "Singapore",
+  "ans_id": "Q334",
+  "answers": [
+   "Garden City",
+   "Lion City",
+   "Republic of Singapore",
+   "S'pore",
+   "Singapore",
+   "Singapore City"
+  ],
+  "fx": "سنغافورة",
+  "answer_fx": "سنغافورة"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q347",
+  "en": "Liechtenstein",
+  "ans_id": "Q1844",
+  "answers": [
+   "Vaduz",
+   "Vaduz, Liechtenstein"
+  ],
+  "fx": "ليختنشتاين",
+  "answer_fx": "فادوتس"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q347",
+  "en": "Liechtenstein",
+  "ans_id": "Q188",
+  "answers": [
+   "German",
+   "German language"
+  ],
+  "fx": "ليختنشتاين"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q398",
+  "en": "Bahrain",
+  "ans_id": "Q3882",
+  "answers": [
+   "Manama",
+   "al-Manāmah"
+  ],
+  "fx": "البحرين",
+  "answer_fx": "المنامة"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q398",
+  "en": "Bahrain",
+  "ans_id": "Q13955",
+  "answers": [
+   "Arabian",
+   "Arabian language",
+   "Arabic",
+   "Arabic language"
+  ],
+  "fx": "البحرين"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q399",
+  "en": "Armenia",
+  "ans_id": "Q1953",
+  "answers": [
+   "Erivan",
+   "Iravan",
+   "Irevan",
+   "Ravan",
+   "Revan",
+   "The Pink City",
+   "Yerevan"
+  ],
+  "fx": "أرمينيا",
+  "answer_fx": "يريفان"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q399",
+  "en": "Armenia",
+  "ans_id": "Q8785",
+  "answers": [
+   "Armenian",
+   "Armenian language",
+   "Hayeren",
+   "armenian"
+  ],
+  "fx": "أرمينيا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q403",
+  "en": "Serbia",
+  "ans_id": "Q3711",
+  "answers": [
+   "Belgrade",
+   "Belgrade, Serbia",
+   "City of Belgrade"
+  ],
+  "fx": "صربيا",
+  "answer_fx": "بلغراد"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q403",
+  "en": "Serbia",
+  "ans_id": "Q9299",
+  "answers": [
+   "Serbian",
+   "Serbian language",
+   "Srpski"
+  ],
+  "fx": "صربيا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q408",
+  "en": "Australia",
+  "ans_id": "Q3114",
+  "answers": [
+   "Canberra",
+   "Canberra, Australia",
+   "Canberra, Australian Capital Territory"
+  ],
+  "fx": "أستراليا",
+  "answer_fx": "كانبرا"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q408",
+  "en": "Australia",
+  "ans_id": "Q1860",
+  "answers": [
+   "English",
+   "English (language)",
+   "English language"
+  ],
+  "fx": "أستراليا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q414",
+  "en": "Argentina",
+  "ans_id": "Q1486",
+  "answers": [
+   "Buenos Aires",
+   "Ciudad Autonoma de Buenos Aires",
+   "Ciudad de Buenos Aires"
+  ],
+  "fx": "الأرجنتين",
+  "answer_fx": "بوينس آيرس"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q414",
+  "en": "Argentina",
+  "ans_id": "Q1321",
+  "answers": [
+   "Castilian",
+   "Castilian language",
+   "Spanish",
+   "Spanish language"
+  ],
+  "fx": "الأرجنتين"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q419",
+  "en": "Peru",
+  "ans_id": "Q2868",
+  "answers": [
+   "City of the Kings",
+   "Lima"
+  ],
+  "fx": "بيرو",
+  "answer_fx": "ليما"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q423",
+  "en": "North Korea",
+  "ans_id": "Q18808",
+  "answers": [
+   "Capital of Revolution",
+   "Pyeongyang",
+   "Pyongyang",
+   "P’yŏng-yang",
+   "Ryugyong"
+  ],
+  "fx": "كوريا الشمالية",
+  "answer_fx": "بيونغيانغ"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q424",
+  "en": "Cambodia",
+  "ans_id": "Q1850",
+  "answers": [
+   "Phnom Penh"
+  ],
+  "fx": "كمبوديا",
+  "answer_fx": "بنوم بنه"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q424",
+  "en": "Cambodia",
+  "ans_id": "Q9205",
+  "answers": [
+   "Cambodian language",
+   "Central Khmer",
+   "Khmer",
+   "Khmer language"
+  ],
+  "fx": "كمبوديا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q574",
+  "en": "Timor-Leste",
+  "ans_id": "Q9310",
+  "answers": [
+   "City of Dili",
+   "Dili"
+  ],
+  "fx": "تيمور الشرقية",
+  "answer_fx": "ديلي"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q657",
+  "en": "Chad",
+  "ans_id": "Q3659",
+  "answers": [
+   "N'Djamena",
+   "N'Djaména",
+   "NDjamena"
+  ],
+  "fx": "تشاد",
+  "answer_fx": "انجمينا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q664",
+  "en": "New Zealand",
+  "ans_id": "Q23661",
+  "answers": [
+   "Port Nicholson",
+   "Port Nick",
+   "Pōneke",
+   "Te Whanga-nui-a-Tara",
+   "Te Whanganui-a-Tara",
+   "Wellington",
+   "Wellington metropolitan area",
+   "Wellington, NZ",
+   "Wellington, New Zealand"
+  ],
+  "fx": "نيوزيلندا",
+  "answer_fx": "ويلينغتون"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q668",
+  "en": "India",
+  "ans_id": "Q987",
+  "answers": [
+   "NDMC area",
+   "Nai Dilli",
+   "Nayi Dilli",
+   "New Delhi",
+   "New Delhi Municipal Council Area"
+  ],
+  "fx": "الهند",
+  "answer_fx": "نيو دلهي"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q672",
+  "en": "Tuvalu",
+  "ans_id": "Q34126",
+  "answers": [
+   "Funafuti",
+   "Funafuti Island"
+  ],
+  "fx": "توفالو",
+  "answer_fx": "فونافوتي"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q678",
+  "en": "Tonga",
+  "ans_id": "Q38834",
+  "answers": [
+   "Nuku'alofa",
+   "Nukuʻalofa"
+  ],
+  "fx": "تونغا",
+  "answer_fx": "نوكو ألوفا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q683",
+  "en": "Samoa",
+  "ans_id": "Q36260",
+  "answers": [
+   "Apia"
+  ],
+  "fx": "ساموا",
+  "answer_fx": "أبيا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q685",
+  "en": "Solomon Islands",
+  "ans_id": "Q40921",
+  "answers": [
+   "Honiara"
+  ],
+  "fx": "جزر سليمان",
+  "answer_fx": "هونيارا"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q685",
+  "en": "Solomon Islands",
+  "ans_id": "Q1860",
+  "answers": [
+   "English",
+   "English (language)",
+   "English language"
+  ],
+  "fx": "جزر سليمان"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q686",
+  "en": "Vanuatu",
+  "ans_id": "Q37806",
+  "answers": [
+   "Port Vila"
+  ],
+  "fx": "فانواتو",
+  "answer_fx": "بورت فيلا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q691",
+  "en": "Papua New Guinea",
+  "ans_id": "Q36526",
+  "answers": [
+   "Port Moresby"
+  ],
+  "fx": "بابوا غينيا الجديدة",
+  "answer_fx": "بورت مورسبي"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q695",
+  "en": "Palau",
+  "ans_id": "Q515229",
+  "answers": [
+   "Ngerulmud"
+  ],
+  "fx": "بالاو",
+  "answer_fx": "نغيرولمود"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q697",
+  "en": "Nauru",
+  "ans_id": "Q31026",
+  "answers": [
+   "Makwa",
+   "Moqua",
+   "Yaren",
+   "Yaren District"
+  ],
+  "fx": "ناورو",
+  "answer_fx": "ضاحية يارين"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q702",
+  "en": "Federated States of Micronesia",
+  "ans_id": "Q42751",
+  "answers": [
+   "Palikir"
+  ],
+  "fx": "ولايات ميكرونيسيا المتحدة",
+  "answer_fx": "باليكير"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q702",
+  "en": "Federated States of Micronesia",
+  "ans_id": "Q1860",
+  "answers": [
+   "English",
+   "English (language)",
+   "English language"
+  ],
+  "fx": "ولايات ميكرونيسيا المتحدة"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q709",
+  "en": "Marshall Islands",
+  "ans_id": "Q12919",
+  "answers": [
+   "Majuro",
+   "Majuro, Marshall Islands",
+   "Mājro"
+  ],
+  "fx": "جزر مارشال",
+  "answer_fx": "ماجورو"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q710",
+  "en": "Kiribati",
+  "ans_id": "Q131233",
+  "answers": [
+   "South Tarawa"
+  ],
+  "fx": "كيريباتي",
+  "answer_fx": "جنوب تاراوا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q711",
+  "en": "Mongolia",
+  "ans_id": "Q23430",
+  "answers": [
+   "East Hüree",
+   "Hüree",
+   "Ih Huree",
+   "Ikh Khüree",
+   "Khan of Urga",
+   "Khüree",
+   "Kulun",
+   "Niislel Hüree",
+   "Ulaanbaatar",
+   "Wulan Batuo",
+   "Örgöö"
+  ],
+  "fx": "منغوليا",
+  "answer_fx": "أولان باتور"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q711",
+  "en": "Mongolia",
+  "ans_id": "Q9246",
+  "answers": [
+   "Khalka",
+   "Mongol",
+   "Mongolian",
+   "Mongolian language"
+  ],
+  "fx": "منغوليا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q712",
+  "en": "Fiji",
+  "ans_id": "Q38807",
+  "answers": [
+   "Suva"
+  ],
+  "fx": "فيجي",
+  "answer_fx": "سوفا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q717",
+  "en": "Venezuela",
+  "ans_id": "Q1533",
+  "answers": [
+   "Caracas",
+   "Carracas",
+   "Santiago de León de Caracas"
+  ],
+  "fx": "فنزويلا",
+  "answer_fx": "كراكاس"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q730",
+  "en": "Suriname",
+  "ans_id": "Q3001",
+  "answers": [
+   "Paramaribo",
+   "Parbo"
+  ],
+  "fx": "سورينام",
+  "answer_fx": "باراماريبو"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q730",
+  "en": "Suriname",
+  "ans_id": "Q7411",
+  "answers": [
+   "Dutch",
+   "Dutch language",
+   "Netherlandic",
+   "Netherlandic language",
+   "Netherlandish",
+   "Netherlandish language"
+  ],
+  "fx": "سورينام"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q733",
+  "en": "Paraguay",
+  "ans_id": "Q2933",
+  "answers": [
+   "Assumption",
+   "Asuncion",
+   "Asunción"
+  ],
+  "fx": "باراغواي",
+  "answer_fx": "أسونسيون"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q734",
+  "en": "Guyana",
+  "ans_id": "Q10717",
+  "answers": [
+   "Garden City of the Caribbean",
+   "Georgetown",
+   "Georgetown, British Guiana",
+   "Georgetown, Guyana"
+  ],
+  "fx": "غيانا",
+  "answer_fx": "جورج تاون"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q734",
+  "en": "Guyana",
+  "ans_id": "Q1860",
+  "answers": [
+   "English",
+   "English (language)",
+   "English language"
+  ],
+  "fx": "غيانا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q736",
+  "en": "Ecuador",
+  "ans_id": "Q2900",
+  "answers": [
+   "Kitu",
+   "Quito",
+   "Quito, Ecuador"
+  ],
+  "fx": "الإكوادور",
+  "answer_fx": "كيتو"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q16",
+  "en": "Canada",
+  "ans_id": "Q1930",
+  "answers": [
+   "City of Ottawa",
+   "Ottawa",
+   "Ottawa, ON",
+   "Ottawa, Ontario"
+  ],
+  "fx": "كندا",
+  "answer_fx": "أوتاوا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q17",
+  "en": "Japan",
+  "ans_id": "Q1490",
+  "answers": [
+   "Jedo",
+   "Tokei",
+   "Tokio",
+   "Tokyo",
+   "Tokyo (Japan)",
+   "Tokyo Metropolis",
+   "Tokyo Metropolitan prefecture",
+   "Tokyo Prefecture",
+   "Tokyo, Japan",
+   "Tokyo-to",
+   "Tôkyô",
+   "Tôkyô-to",
+   "Tōkyō-to",
+   "Yedo"
+  ],
+  "fx": "اليابان",
+  "answer_fx": "طوكيو"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q17",
+  "en": "Japan",
+  "ans_id": "Q5287",
+  "answers": [
+   "Japanese",
+   "Japanese language",
+   "Japanesic"
+  ],
+  "fx": "اليابان"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q20",
+  "en": "Norway",
+  "ans_id": "Q585",
+  "answers": [
+   "NOOSL",
+   "Oslo",
+   "Oslo, Norway"
+  ],
+  "fx": "النرويج",
+  "answer_fx": "أوسلو"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q27",
+  "en": "Republic of Ireland",
+  "ans_id": "Q1761",
+  "answers": [
+   "City of Dublin",
+   "Dublin",
+   "Dublin city",
+   "Dublin, Ireland"
+  ],
+  "fx": "جمهورية أيرلندا",
+  "answer_fx": "دبلن"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q28",
+  "en": "Hungary",
+  "ans_id": "Q1781",
+  "answers": [
+   "Alt-Ofen",
+   "Buda",
+   "Buda Pest",
+   "Buda-Pest",
+   "Buda-Pesth",
+   "Budapest",
+   "Budapest, Hungary",
+   "Budapesta",
+   "Budapeszt",
+   "Budapešť",
+   "Budim",
+   "Budon",
+   "Budín",
+   "Ofen",
+   "Pest",
+   "Pešta",
+   "Pešť"
+  ],
+  "fx": "المجر",
+  "answer_fx": "بودابست"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q28",
+  "en": "Hungary",
+  "ans_id": "Q9067",
+  "answers": [
+   "Hungarian",
+   "Hungarian language",
+   "Magyar",
+   "Magyar language",
+   "Modern Hungarian",
+   "Modern Hungarian language"
+  ],
+  "fx": "المجر"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q29",
+  "en": "Spain",
+  "ans_id": "Q2807",
+  "answers": [
+   "Madrid"
+  ],
+  "fx": "إسبانيا",
+  "answer_fx": "مدريد"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q29",
+  "en": "Spain",
+  "ans_id": "Q1321",
+  "answers": [
+   "Castilian",
+   "Castilian language",
+   "Spanish",
+   "Spanish language"
+  ],
+  "fx": "إسبانيا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q30",
+  "en": "United States",
+  "ans_id": "Q61",
+  "answers": [
+   "City of Washington, D.C.",
+   "D.C.",
+   "D.C. Washington",
+   "District of Columbia",
+   "Federal City (D.C.)",
+   "Nation's Capital (D.C.)",
+   "The District",
+   "Washington City, D.C.",
+   "Washington, D.C.",
+   "Washington, District of Columbia"
+  ],
+  "fx": "الولايات المتحدة",
+  "answer_fx": "واشنطن العاصمة"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q31",
+  "en": "Belgium",
+  "ans_id": "Q239",
+  "answers": [
+   "Brussels",
+   "Brussels (municipality)",
+   "Brussels City",
+   "City of Brussels"
+  ],
+  "fx": "بلجيكا",
+  "answer_fx": "مدينة بروكسل"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q32",
+  "en": "Luxembourg",
+  "ans_id": "Q1842",
+  "answers": [
+   "City of Luxembourg",
+   "Luxembourg",
+   "Luxembourg City",
+   "Luxemburg"
+  ],
+  "fx": "لوكسمبورغ",
+  "answer_fx": "لوكسمبورغ (مدينة)"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q33",
+  "en": "Finland",
+  "ans_id": "Q1757",
+  "answers": [
+   "Helsingia",
+   "Helsingin kaupunki",
+   "Helsinki",
+   "Hesa",
+   "Stadi"
+  ],
+  "fx": "فنلندا",
+  "answer_fx": "هلسنكي"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q34",
+  "en": "Sweden",
+  "ans_id": "Q1754",
+  "answers": [
+   "STHLM",
+   "Sthlm",
+   "Stockholm"
+  ],
+  "fx": "السويد",
+  "answer_fx": "ستوكهولم"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q34",
+  "en": "Sweden",
+  "ans_id": "Q9027",
+  "answers": [
+   "Svenska",
+   "Swedish",
+   "Swedish language",
+   "swed1254"
+  ],
+  "fx": "السويد"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q36",
+  "en": "Poland",
+  "ans_id": "Q270",
+  "answers": [
+   "Warsaw"
+  ],
+  "fx": "بولندا",
+  "answer_fx": "وارسو"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q36",
+  "en": "Poland",
+  "ans_id": "Q809",
+  "answers": [
+   "Polish",
+   "Polish language"
+  ],
+  "fx": "بولندا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q37",
+  "en": "Lithuania",
+  "ans_id": "Q216",
+  "answers": [
+   "Vilnia",
+   "Vilnius",
+   "Vilno",
+   "Vilnyus",
+   "Vilnė",
+   "Viĺnia",
+   "Viļņa"
+  ],
+  "fx": "ليتوانيا",
+  "answer_fx": "فيلنيوس"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q37",
+  "en": "Lithuania",
+  "ans_id": "Q9083",
+  "answers": [
+   "Lietuvių",
+   "Lithuanian",
+   "Lithuanian language"
+  ],
+  "fx": "ليتوانيا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q38",
+  "en": "Italy",
+  "ans_id": "Q220",
+  "answers": [
+   "Capital of the World",
+   "City of Marble",
+   "City of Seven Hills",
+   "Eternal City",
+   "Rome",
+   "Rome, Italy",
+   "The Capital of the World",
+   "The City of Marble",
+   "The Eternal City"
+  ],
+  "fx": "إيطاليا",
+  "answer_fx": "روما"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q38",
+  "en": "Italy",
+  "ans_id": "Q652",
+  "answers": [
+   "Italian",
+   "Italian language",
+   "Italiana"
+  ],
+  "fx": "إيطاليا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q39",
+  "en": "Switzerland",
+  "ans_id": "Q70",
+  "answers": [
+   "Bern",
+   "Berna",
+   "Berne",
+   "city of Bern"
+  ],
+  "fx": "سويسرا",
+  "answer_fx": "برن"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q40",
+  "en": "Austria",
+  "ans_id": "Q1741",
+  "answers": [
+   "Vienna",
+   "Vienna, Austria"
+  ],
+  "fx": "النمسا",
+  "answer_fx": "فيينا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q41",
+  "en": "Greece",
+  "ans_id": "Q1524",
+  "answers": [
+   "Athenae",
+   "Athens",
+   "Athens city"
+  ],
+  "fx": "اليونان",
+  "answer_fx": "أثينا"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q41",
+  "en": "Greece",
+  "ans_id": "Q9129",
+  "answers": [
+   "Greek",
+   "Greek language"
+  ],
+  "fx": "اليونان"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q43",
+  "en": "Turkey",
+  "ans_id": "Q3640",
+  "answers": [
+   "Ankara"
+  ],
+  "fx": "تركيا",
+  "answer_fx": "أنقرة"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q43",
+  "en": "Turkey",
+  "ans_id": "Q256",
+  "answers": [
+   "Anatolian Turkish",
+   "Istanbul Turkish",
+   "Turkish",
+   "Turkish language",
+   "Turkish of Turkey",
+   "Türkçe"
+  ],
+  "fx": "تركيا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q45",
+  "en": "Portugal",
+  "ans_id": "Q597",
+  "answers": [
+   "Lisbon"
+  ],
+  "fx": "البرتغال",
+  "answer_fx": "لشبونة"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q45",
+  "en": "Portugal",
+  "ans_id": "Q5146",
+  "answers": [
+   "Portuguese",
+   "Portuguese language"
+  ],
+  "fx": "البرتغال"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q77",
+  "en": "Uruguay",
+  "ans_id": "Q1335",
+  "answers": [
+   "Montevideo",
+   "Montevideo, Uruguay"
+  ],
+  "fx": "أوروغواي",
+  "answer_fx": "مونتيفيديو"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q79",
+  "en": "Egypt",
+  "ans_id": "Q85",
+  "answers": [
+   "Cairo",
+   "Cairo, Egypt",
+   "Qahira"
+  ],
+  "fx": "مصر",
+  "answer_fx": "القاهرة"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q79",
+  "en": "Egypt",
+  "ans_id": "Q13955",
+  "answers": [
+   "Arabian",
+   "Arabian language",
+   "Arabic",
+   "Arabic language"
+  ],
+  "fx": "مصر"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q96",
+  "en": "Mexico",
+  "ans_id": "Q1489",
+  "answers": [
+   "City of Mexico",
+   "Mexico",
+   "Mexico City",
+   "Mexico City, Mexico",
+   "Mexico D.F."
+  ],
+  "fx": "المكسيك",
+  "answer_fx": "مدينة مكسيكو"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q114",
+  "en": "Kenya",
+  "ans_id": "Q3870",
+  "answers": [
+   "Kenya capital",
+   "Kenya capital city",
+   "Kenya's capital",
+   "Kenyan capital",
+   "Nairobi",
+   "Nairobi, Kenya"
+  ],
+  "fx": "كينيا",
+  "answer_fx": "نيروبي"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q115",
+  "en": "Ethiopia",
+  "ans_id": "Q3624",
+  "answers": [
+   "Addis Ababa",
+   "Addis Abäba",
+   "Finfinne"
+  ],
+  "fx": "إثيوبيا",
+  "answer_fx": "أديس أبابا"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q115",
+  "en": "Ethiopia",
+  "ans_id": "Q28244",
+  "answers": [
+   "Amharic"
+  ],
+  "fx": "إثيوبيا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q117",
+  "en": "Ghana",
+  "ans_id": "Q3761",
+  "answers": [
+   "Accra",
+   "Akra"
+  ],
+  "fx": "غانا",
+  "answer_fx": "أكرا"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q117",
+  "en": "Ghana",
+  "ans_id": "Q1860",
+  "answers": [
+   "English",
+   "English (language)",
+   "English language"
+  ],
+  "fx": "غانا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q142",
+  "en": "France",
+  "ans_id": "Q90",
+  "answers": [
+   "City of Light",
+   "City of Love",
+   "Lutetia",
+   "Paris"
+  ],
+  "fx": "فرنسا",
+  "answer_fx": "باريس"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q142",
+  "en": "France",
+  "ans_id": "Q150",
+  "answers": [
+   "French",
+   "French language"
+  ],
+  "fx": "فرنسا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q145",
+  "en": "United Kingdom",
+  "ans_id": "Q84",
+  "answers": [
+   "Augusta",
+   "Big Smoke",
+   "Kaerlud",
+   "Karelundein",
+   "Llan Dian",
+   "Llyn Dain",
+   "Lon.",
+   "Lond.",
+   "Londini",
+   "Londiniensium",
+   "Londinio",
+   "Londinion",
+   "Londinium",
+   "London",
+   "London U.K.",
+   "London UK",
+   "London, England",
+   "London, UK",
+   "London, United Kingdom",
+   "Loniniensi",
+   "Loñ.",
+   "Lunden",
+   "Lundenburgh",
+   "Lundenburh",
+   "Lundenwic",
+   "Trinovantum",
+   "the Big Smoke"
+  ],
+  "fx": "المملكة المتحدة",
+  "answer_fx": "لندن"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q145",
+  "en": "United Kingdom",
+  "ans_id": "Q1860",
+  "answers": [
+   "English",
+   "English (language)",
+   "English language"
+  ],
+  "fx": "المملكة المتحدة"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q148",
+  "en": "China",
+  "ans_id": "Q956",
+  "answers": [
+   "Beeijing",
+   "Bei Jing Shi",
+   "Beijing",
+   "Beijing Shi",
+   "Beiping",
+   "Bākgīng",
+   "Chi-ch'eng",
+   "Chi-cheng",
+   "Chi-ch’êng",
+   "Chung-tu",
+   "Chungtu",
+   "Jicheng",
+   "Khanbalik",
+   "Khanbaliq",
+   "Pak-kiann",
+   "Pe-king",
+   "Pei-ching",
+   "Pei-p'ing",
+   "Pei-ping",
+   "Peip'ing",
+   "Peiping",
+   "Pekin",
+   "Peking Shi",
+   "Poh-cin",
+   "Shun-t'ien",
+   "Shun-tien",
+   "Shuntian",
+   "Shuntian Fu",
+   "Shuntianfu",
+   "Yan-ching",
+   "Yanjing",
+   "Yanking",
+   "Zhongdu"
+  ],
+  "fx": "الصين",
+  "answer_fx": "بكين"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q148",
+  "en": "China",
+  "ans_id": "Q24841726",
+  "answers": [
+   "Chinese (China)",
+   "Mandarin",
+   "Putonghua"
+  ],
+  "fx": "الصين"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q155",
+  "en": "Brazil",
+  "ans_id": "Q2844",
+  "answers": [
+   "Brasília"
+  ],
+  "fx": "البرازيل",
+  "answer_fx": "برازيليا"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q155",
+  "en": "Brazil",
+  "ans_id": "Q5146",
+  "answers": [
+   "Portuguese",
+   "Portuguese language"
+  ],
+  "fx": "البرازيل"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q159",
+  "en": "Russia",
+  "ans_id": "Q649",
+  "answers": [
+   "City of Moscow",
+   "Moscow",
+   "Moscow, Russia",
+   "Moscow, Russian Federation",
+   "Moscow, Russian SFSR",
+   "Moscow, Soviet Union",
+   "Moscow, USSR",
+   "Moskovĭ",
+   "Moskva Federal City, Russia",
+   "Moskva, Rossiya",
+   "Moskva, Russia",
+   "Moskve",
+   "Moskvi",
+   "Moskvë",
+   "Mosky",
+   "Москва"
+  ],
+  "fx": "روسيا",
+  "answer_fx": "موسكو"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q159",
+  "en": "Russia",
+  "ans_id": "Q7737",
+  "answers": [
+   "Russian",
+   "Russian language",
+   "Russkiy",
+   "Russkiy yazyk"
+  ],
+  "fx": "روسيا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q183",
+  "en": "Germany",
+  "ans_id": "Q64",
+  "answers": [
+   "Berlin",
+   "Berlin, Germany",
+   "DE-BE"
+  ],
+  "fx": "ألمانيا",
+  "answer_fx": "برلين"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q183",
+  "en": "Germany",
+  "ans_id": "Q188",
+  "answers": [
+   "German",
+   "German language"
+  ],
+  "fx": "ألمانيا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q184",
+  "en": "Belarus",
+  "ans_id": "Q2280",
+  "answers": [
+   "Mensk",
+   "Miensk",
+   "Minsk",
+   "Minskas",
+   "Mińsk",
+   "Менск",
+   "Минск",
+   "Мінск"
+  ],
+  "fx": "بيلاروس",
+  "answer_fx": "مينسك"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q189",
+  "en": "Iceland",
+  "ans_id": "Q1764",
+  "answers": [
+   "Reykjavik",
+   "Reykjavikurborg",
+   "Reykjavík",
+   "Reykjavíkurborg"
+  ],
+  "fx": "آيسلندا",
+  "answer_fx": "ريكيافيك"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q189",
+  "en": "Iceland",
+  "ans_id": "Q294",
+  "answers": [
+   "Icelandic",
+   "Icelandic language",
+   "Iſlandic tongue",
+   "Íslenska"
+  ],
+  "fx": "آيسلندا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q191",
+  "en": "Estonia",
+  "ans_id": "Q1770",
+  "answers": [
+   "Kolywan",
+   "Lindanäs",
+   "Lyndanisse",
+   "Reuel",
+   "Revel",
+   "Rewel",
+   "Tallinn",
+   "Tallinn, Estonia"
+  ],
+  "fx": "إستونيا",
+  "answer_fx": "تالين"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q191",
+  "en": "Estonia",
+  "ans_id": "Q9072",
+  "answers": [
+   "Estonian",
+   "Estonian language",
+   "North Estonian",
+   "North Estonian language",
+   "Northern Estonian",
+   "Northern Estonian language"
+  ],
+  "fx": "إستونيا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q211",
+  "en": "Latvia",
+  "ans_id": "Q1773",
+  "answers": [
+   "Riga",
+   "Rige",
+   "Riia",
+   "Rija",
+   "Rīgõ"
+  ],
+  "fx": "لاتفيا",
+  "answer_fx": "ريغا"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q211",
+  "en": "Latvia",
+  "ans_id": "Q9078",
+  "answers": [
+   "Latvian",
+   "Latvian language",
+   "Latviešu",
+   "Lettish",
+   "Lettish language"
+  ],
+  "fx": "لاتفيا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q212",
+  "en": "Ukraine",
+  "ans_id": "Q1899",
+  "answers": [
+   "Kief",
+   "Kieff",
+   "Kiew",
+   "Kiof",
+   "Kioff",
+   "Kiou",
+   "Kiovia",
+   "Kiow",
+   "Kiowia",
+   "Kiyev",
+   "Kyiv",
+   "Kyiw",
+   "Kyjiw",
+   "Kyïv",
+   "Kyїv"
+  ],
+  "fx": "أوكرانيا",
+  "answer_fx": "كييف"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q212",
+  "en": "Ukraine",
+  "ans_id": "Q8798",
+  "answers": [
+   "Ukrainian",
+   "Ukrainian language",
+   "Ukrainska"
+  ],
+  "fx": "أوكرانيا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q213",
+  "en": "Czech Republic",
+  "ans_id": "Q1085",
+  "answers": [
+   "City of Prague",
+   "Hlavní město Praha",
+   "Prague"
+  ],
+  "fx": "جمهورية التشيك",
+  "answer_fx": "براغ"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q213",
+  "en": "Czech Republic",
+  "ans_id": "Q9056",
+  "answers": [
+   "Bohemian",
+   "Bohemian language",
+   "Czech",
+   "Czech language",
+   "Český",
+   "Čeština"
+  ],
+  "fx": "جمهورية التشيك"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q214",
+  "en": "Slovakia",
+  "ans_id": "Q1780",
+  "answers": [
+   "Bratislava"
+  ],
+  "fx": "سلوفاكيا",
+  "answer_fx": "براتيسلافا"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q214",
+  "en": "Slovakia",
+  "ans_id": "Q9058",
+  "answers": [
+   "Slovak",
+   "Slovak language",
+   "Slovakian",
+   "Slovakian language"
+  ],
+  "fx": "سلوفاكيا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q215",
+  "en": "Slovenia",
+  "ans_id": "Q437",
+  "answers": [
+   "Labacum",
+   "Ljubljana",
+   "Ljubljana, Slovenia",
+   "Lublana"
+  ],
+  "fx": "سلوفينيا",
+  "answer_fx": "ليوبليانا"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q215",
+  "en": "Slovenia",
+  "ans_id": "Q9063",
+  "answers": [
+   "Slovene",
+   "Slovene language",
+   "Slovenian",
+   "Slovenian language",
+   "Slovenski",
+   "Slovenščina"
+  ],
+  "fx": "سلوفينيا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q217",
+  "en": "Moldova",
+  "ans_id": "Q21197",
+  "answers": [
+   "Chisinau",
+   "Chisnau",
+   "Chişinău",
+   "Chișinău",
+   "Keshenev",
+   "Keshinov",
+   "Khisinau",
+   "Kischinew",
+   "Kischiniov",
+   "Kiscinev",
+   "Kishinef",
+   "Kishinev",
+   "Kishinëv",
+   "Kiszyniów",
+   "Kişinev",
+   "Kišinìv",
+   "Kyshyniv"
+  ],
+  "fx": "مولدوفا",
+  "answer_fx": "كيشيناو"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q217",
+  "en": "Moldova",
+  "ans_id": "Q7913",
+  "answers": [
+   "Daco-Romanian",
+   "Daco-Romanian language",
+   "Moldovan",
+   "Moldovan language",
+   "Romanian",
+   "Romanian language",
+   "Românește",
+   "Română",
+   "Roumanian",
+   "Roumanian language",
+   "Rumanian",
+   "Rumanian language"
+  ],
+  "fx": "مولدوفا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q218",
+  "en": "Romania",
+  "ans_id": "Q19660",
+  "answers": [
+   "Bucharest",
+   "Bucharest, Romania",
+   "Bucuresti",
+   "Bucureşti",
+   "București",
+   "Little Paris",
+   "Paris of the East"
+  ],
+  "fx": "رومانيا",
+  "answer_fx": "بوخارست"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q218",
+  "en": "Romania",
+  "ans_id": "Q7913",
+  "answers": [
+   "Daco-Romanian",
+   "Daco-Romanian language",
+   "Moldovan",
+   "Moldovan language",
+   "Romanian",
+   "Romanian language",
+   "Românește",
+   "Română",
+   "Roumanian",
+   "Roumanian language",
+   "Rumanian",
+   "Rumanian language"
+  ],
+  "fx": "رومانيا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q219",
+  "en": "Bulgaria",
+  "ans_id": "Q472",
+  "answers": [
+   "Serdica",
+   "Sofia",
+   "Sofija",
+   "Sredets",
+   "Sredez"
+  ],
+  "fx": "بلغاريا",
+  "answer_fx": "صوفيا"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q219",
+  "en": "Bulgaria",
+  "ans_id": "Q7918",
+  "answers": [
+   "Bulgarian",
+   "Bulgarian language",
+   "Bŭlgarski"
+  ],
+  "fx": "بلغاريا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q221",
+  "en": "North Macedonia",
+  "ans_id": "Q384",
+  "answers": [
+   "Escópia",
+   "Shkup",
+   "Shkupi",
+   "Skopje",
+   "Skoplje",
+   "Üsküb"
+  ],
+  "fx": "مقدونيا الشمالية",
+  "answer_fx": "إسكوبية"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q222",
+  "en": "Albania",
+  "ans_id": "Q19689",
+  "answers": [
+   "Tirana"
+  ],
+  "fx": "ألبانيا",
+  "answer_fx": "تيرانا"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q222",
+  "en": "Albania",
+  "ans_id": "Q8748",
+  "answers": [
+   "Albanian",
+   "Albanian language",
+   "Shqip"
+  ],
+  "fx": "ألبانيا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q224",
+  "en": "Croatia",
+  "ans_id": "Q1435",
+  "answers": [
+   "Zagreb"
+  ],
+  "fx": "كرواتيا",
+  "answer_fx": "زغرب"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q224",
+  "en": "Croatia",
+  "ans_id": "Q6654",
+  "answers": [
+   "Croatian",
+   "Croatian language",
+   "Hrvatski"
+  ],
+  "fx": "كرواتيا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q225",
+  "en": "Bosnia and Herzegovina",
+  "ans_id": "Q11194",
+  "answers": [
+   "Bosna-Serai",
+   "City of Sarajevo",
+   "Sarajevo"
+  ],
+  "fx": "البوسنة والهرسك",
+  "answer_fx": "سراييفو"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q227",
+  "en": "Azerbaijan",
+  "ans_id": "Q9248",
+  "answers": [
+   "Baki",
+   "Baku",
+   "Baky",
+   "City of Winds"
+  ],
+  "fx": "أذربيجان",
+  "answer_fx": "باكو"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q228",
+  "en": "Andorra",
+  "ans_id": "Q1863",
+  "answers": [
+   "Andorra la Vella"
+  ],
+  "fx": "أندورا",
+  "answer_fx": "أندورا لا فيلا"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q228",
+  "en": "Andorra",
+  "ans_id": "Q7026",
+  "answers": [
+   "Algherese",
+   "Alguerès",
+   "Alguerés",
+   "Catalan",
+   "Catalan language",
+   "Catalan-Valencian-Balearic",
+   "Català",
+   "East Iberian",
+   "Valencian",
+   "Valencià"
+  ],
+  "fx": "أندورا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q229",
+  "en": "Cyprus",
+  "ans_id": "Q3856",
+  "answers": [
+   "Ledra",
+   "Ledrae",
+   "Ledroi",
+   "Ledron",
+   "Lefkosa",
+   "Lefkosia",
+   "Leucopolis",
+   "Leucosia",
+   "Leucotheon",
+   "Leukoi Theoi",
+   "Leuteon",
+   "Nicosia",
+   "Nicosie"
+  ],
+  "fx": "قبرص",
+  "answer_fx": "نيقوسيا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q230",
+  "en": "Georgia",
+  "ans_id": "Q994",
+  "answers": [
+   "Tbilisi",
+   "Tbilisi, Georgia",
+   "Tbilissi",
+   "Tiflis",
+   "Tpilisi",
+   "Tpilissi"
+  ],
+  "fx": "جورجيا",
+  "answer_fx": "تبليسي"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q230",
+  "en": "Georgia",
+  "ans_id": "Q8108",
+  "answers": [
+   "Georgian",
+   "Georgian language",
+   "Georgic",
+   "Gruzinski",
+   "Kartuli",
+   "Kartuli ena",
+   "Kharthuli + Imeruli"
+  ],
+  "fx": "جورجيا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q232",
+  "en": "Kazakhstan",
+  "ans_id": "Q1520",
+  "answers": [
+   "Akmola",
+   "Akmolinsk",
+   "Aqmola",
+   "Astana",
+   "Nur-Sultan",
+   "Tselinograd"
+  ],
+  "fx": "كازاخستان",
+  "answer_fx": "آستانا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q233",
+  "en": "Malta",
+  "ans_id": "Q23800",
+  "answers": [
+   "Capital of Malta",
+   "Citta Umilissima",
+   "Città Umilissima",
+   "Il-Belt Valletta",
+   "La Valleta",
+   "Valletta"
+  ],
+  "fx": "مالطا",
+  "answer_fx": "فاليتا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q235",
+  "en": "Monaco",
+  "ans_id": "Q235",
+  "answers": [
+   "Fort-Hercule",
+   "Monaco",
+   "Mùnegu",
+   "Principality and Diocese of Monaco",
+   "Principality of Monaco",
+   "Principato di Monaco",
+   "Principatu de Mu̍negu",
+   "Principauté de Monaco",
+   "Prinçipatu de Mùnegu"
+  ],
+  "fx": "موناكو",
+  "answer_fx": "موناكو"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q235",
+  "en": "Monaco",
+  "ans_id": "Q150",
+  "answers": [
+   "French",
+   "French language"
+  ],
+  "fx": "موناكو"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q236",
+  "en": "Montenegro",
+  "ans_id": "Q23564",
+  "answers": [
+   "Burguriçe",
+   "Capital of Montenegro",
+   "Podgorica"
+  ],
+  "fx": "الجبل الأسود",
+  "answer_fx": "بودغوريتسا"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q236",
+  "en": "Montenegro",
+  "ans_id": "Q8821",
+  "answers": [
+   "Crnogorski",
+   "Montenegrin",
+   "Montenegrin language"
+  ],
+  "fx": "الجبل الأسود"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q237",
+  "en": "Vatican City",
+  "ans_id": "Q237",
+  "answers": [
+   "Città del Vaticano",
+   "Holy See",
+   "Papal State",
+   "State of Vatican City",
+   "Stato della Città del Vaticano",
+   "Status Civitatis Vaticanae",
+   "The Vatican",
+   "Vatican",
+   "Vatican City",
+   "Vatican City State"
+  ],
+  "fx": "الفاتيكان",
+  "answer_fx": "الفاتيكان"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q238",
+  "en": "San Marino",
+  "ans_id": "Q1848",
+  "answers": [
+   "City of San Marino",
+   "San Marino"
+  ],
+  "fx": "سان مارينو",
+  "answer_fx": "مدينة سان مارينو"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q238",
+  "en": "San Marino",
+  "ans_id": "Q652",
+  "answers": [
+   "Italian",
+   "Italian language",
+   "Italiana"
+  ],
+  "fx": "سان مارينو"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q241",
+  "en": "Cuba",
+  "ans_id": "Q1563",
+  "answers": [
+   "Habana",
+   "Havana",
+   "Havana, Cuba",
+   "La Habana"
+  ],
+  "fx": "كوبا",
+  "answer_fx": "هافانا"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q241",
+  "en": "Cuba",
+  "ans_id": "Q1321",
+  "answers": [
+   "Castilian",
+   "Castilian language",
+   "Spanish",
+   "Spanish language"
+  ],
+  "fx": "كوبا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q242",
+  "en": "Belize",
+  "ans_id": "Q3043",
+  "answers": [
+   "Belmopan",
+   "City of Promise",
+   "The Garden City",
+   "The Planned City"
+  ],
+  "fx": "بليز",
+  "answer_fx": "بلموبان"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q242",
+  "en": "Belize",
+  "ans_id": "Q1860",
+  "answers": [
+   "English",
+   "English (language)",
+   "English language"
+  ],
+  "fx": "بليز"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q953",
+  "en": "Zambia",
+  "ans_id": "Q3881",
+  "answers": [
+   "Lusaka"
+  ],
+  "fx": "زامبيا",
+  "answer_fx": "لوساكا"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q953",
+  "en": "Zambia",
+  "ans_id": "Q1860",
+  "answers": [
+   "English",
+   "English (language)",
+   "English language"
+  ],
+  "fx": "زامبيا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q958",
+  "en": "South Sudan",
+  "ans_id": "Q1947",
+  "answers": [
+   "Juba"
+  ],
+  "fx": "جنوب السودان",
+  "answer_fx": "جوبا"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q958",
+  "en": "South Sudan",
+  "ans_id": "Q1860",
+  "answers": [
+   "English",
+   "English (language)",
+   "English language"
+  ],
+  "fx": "جنوب السودان"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q962",
+  "en": "Benin",
+  "ans_id": "Q3799",
+  "answers": [
+   "Ajashe",
+   "Hogbonu",
+   "Porto-Novo"
+  ],
+  "fx": "بنين",
+  "answer_fx": "بورتو نوفو"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q962",
+  "en": "Benin",
+  "ans_id": "Q150",
+  "answers": [
+   "French",
+   "French language"
+  ],
+  "fx": "بنين"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q963",
+  "en": "Botswana",
+  "ans_id": "Q3919",
+  "answers": [
+   "Gaberones",
+   "Gaborone",
+   "Gabs",
+   "Motse-Mshate"
+  ],
+  "fx": "بوتسوانا",
+  "answer_fx": "غابورون"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q963",
+  "en": "Botswana",
+  "ans_id": "Q1860",
+  "answers": [
+   "English",
+   "English (language)",
+   "English language"
+  ],
+  "fx": "بوتسوانا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q965",
+  "en": "Burkina Faso",
+  "ans_id": "Q3777",
+  "answers": [
+   "Kumbee-Tenga",
+   "Ouaga",
+   "Ouagadougou",
+   "Wagadugu"
+  ],
+  "fx": "بوركينا فاسو",
+  "answer_fx": "واغادوغو"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q967",
+  "en": "Burundi",
+  "ans_id": "Q167551",
+  "answers": [
+   "Gitega",
+   "Kitega"
+  ],
+  "fx": "بوروندي",
+  "answer_fx": "غيتيغا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q970",
+  "en": "Comoros",
+  "ans_id": "Q3901",
+  "answers": [
+   "Moroni",
+   "Moroni, Comoros"
+  ],
+  "fx": "جزر القمر",
+  "answer_fx": "موروني"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q912",
+  "en": "Mali",
+  "ans_id": "Q3703",
+  "answers": [
+   "Bamako"
+  ],
+  "fx": "مالي",
+  "answer_fx": "باماكو"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q916",
+  "en": "Angola",
+  "ans_id": "Q3897",
+  "answers": [
+   "Loanda",
+   "Loanda, Angola",
+   "Luanda",
+   "Luanda, Angola",
+   "Saint Paul of Loanda",
+   "Saint Paul of Luanda",
+   "Sao Paulo de Loanda",
+   "Sao Paulo, Angola",
+   "St Paul of Loanda",
+   "St Paul of Luanda",
+   "St. Paul of Loanda",
+   "St. Paul of Luanda",
+   "São Paulo da Assunção de Loanda",
+   "São Paulo de Loanda",
+   "São Paulo, Angola"
+  ],
+  "fx": "أنغولا",
+  "answer_fx": "لواندا"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q916",
+  "en": "Angola",
+  "ans_id": "Q5146",
+  "answers": [
+   "Portuguese",
+   "Portuguese language"
+  ],
+  "fx": "أنغولا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q917",
+  "en": "Bhutan",
+  "ans_id": "Q9270",
+  "answers": [
+   "Thimphu",
+   "Thimpu",
+   "ཐིམ་ཕུ་"
+  ],
+  "fx": "بوتان",
+  "answer_fx": "تيمفو"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q917",
+  "en": "Bhutan",
+  "ans_id": "Q33081",
+  "answers": [
+   "Dzongkha",
+   "Dzongkha language",
+   "Ngalopkha language"
+  ],
+  "fx": "بوتان"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q921",
+  "en": "Brunei",
+  "ans_id": "Q9279",
+  "answers": [
+   "Bandar",
+   "Bandar Brunei",
+   "Bandar Seri Begawan",
+   "Brunei Town",
+   "Seri Begawan"
+  ],
+  "fx": "بروناي",
+  "answer_fx": "بندر سري بكاوان"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q924",
+  "en": "Tanzania",
+  "ans_id": "Q3866",
+  "answers": [
+   "Dodoma",
+   "Dodoma City"
+  ],
+  "fx": "تنزانيا",
+  "answer_fx": "دودوما"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q928",
+  "en": "Philippines",
+  "ans_id": "Q1461",
+  "answers": [
+   "City of Manila",
+   "Manila",
+   "Pearl of the Orient",
+   "Queen City of the Pacific and others"
+  ],
+  "fx": "الفلبين",
+  "answer_fx": "مانيلا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q929",
+  "en": "Central African Republic",
+  "ans_id": "Q3832",
+  "answers": [
+   "Bangui"
+  ],
+  "fx": "جمهورية إفريقيا الوسطى",
+  "answer_fx": "بنغي"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q945",
+  "en": "Togo",
+  "ans_id": "Q3792",
+  "answers": [
+   "Lome",
+   "Lome, Togo",
+   "Lomé",
+   "Lomé, Togo"
+  ],
+  "fx": "توغو",
+  "answer_fx": "لومي"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q945",
+  "en": "Togo",
+  "ans_id": "Q150",
+  "answers": [
+   "French",
+   "French language"
+  ],
+  "fx": "توغو"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q948",
+  "en": "Tunisia",
+  "ans_id": "Q3572",
+  "answers": [
+   "Tunis"
+  ],
+  "fx": "تونس",
+  "answer_fx": "تونس (مدينة)"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q948",
+  "en": "Tunisia",
+  "ans_id": "Q13955",
+  "answers": [
+   "Arabian",
+   "Arabian language",
+   "Arabic",
+   "Arabic language"
+  ],
+  "fx": "تونس"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q954",
+  "en": "Zimbabwe",
+  "ans_id": "Q3921",
+  "answers": [
+   "Fort Salisbury",
+   "Harare",
+   "Salisbury, Rhodesia",
+   "Salisbury, Zimbabwe"
+  ],
+  "fx": "زيمبابوي",
+  "answer_fx": "هراري"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q219060",
+  "en": "Palestine",
+  "ans_id": "Q13955",
+  "answers": [
+   "Arabian",
+   "Arabian language",
+   "Arabic",
+   "Arabic language"
+  ],
+  "fx": "دولة فلسطين"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q971",
+  "en": "Republic of the Congo",
+  "ans_id": "Q3844",
+  "answers": [
+   "Brazzaville"
+  ],
+  "fx": "جمهورية الكونغو",
+  "answer_fx": "برازافيل"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q971",
+  "en": "Republic of the Congo",
+  "ans_id": "Q150",
+  "answers": [
+   "French",
+   "French language"
+  ],
+  "fx": "جمهورية الكونغو"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q974",
+  "en": "Democratic Republic of the Congo",
+  "ans_id": "Q3838",
+  "answers": [
+   "Kinshasa",
+   "Leopoldstad"
+  ],
+  "fx": "جمهورية الكونغو الديمقراطية",
+  "answer_fx": "كينشاسا"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q974",
+  "en": "Democratic Republic of the Congo",
+  "ans_id": "Q150",
+  "answers": [
+   "French",
+   "French language"
+  ],
+  "fx": "جمهورية الكونغو الديمقراطية"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q977",
+  "en": "Djibouti",
+  "ans_id": "Q3604",
+  "answers": [
+   "Djibouti",
+   "Djibouti (city)",
+   "Djibouti City"
+  ],
+  "fx": "جيبوتي",
+  "answer_fx": "جيبوتي (مدينة)"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q983",
+  "en": "Equatorial Guinea",
+  "ans_id": "Q1140136",
+  "answers": [
+   "Ciudad de la Paz",
+   "Oyala"
+  ],
+  "fx": "غينيا الاستوائية",
+  "answer_fx": "سيوداد دي لا باز"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q986",
+  "en": "Eritrea",
+  "ans_id": "Q3642",
+  "answers": [
+   "Asmara",
+   "Asmera"
+  ],
+  "fx": "إرتريا",
+  "answer_fx": "أسمرة"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q1000",
+  "en": "Gabon",
+  "ans_id": "Q3825",
+  "answers": [
+   "Libreville",
+   "Libreville, Gabon"
+  ],
+  "fx": "الغابون",
+  "answer_fx": "ليبرفيل"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q1000",
+  "en": "Gabon",
+  "ans_id": "Q150",
+  "answers": [
+   "French",
+   "French language"
+  ],
+  "fx": "الغابون"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q1005",
+  "en": "The Gambia",
+  "ans_id": "Q3726",
+  "answers": [
+   "Banjul",
+   "Bathurst",
+   "City of Banjul"
+  ],
+  "fx": "غامبيا",
+  "answer_fx": "بانجول"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q1005",
+  "en": "The Gambia",
+  "ans_id": "Q1860",
+  "answers": [
+   "English",
+   "English (language)",
+   "English language"
+  ],
+  "fx": "غامبيا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q1006",
+  "en": "Guinea",
+  "ans_id": "Q3733",
+  "answers": [
+   "Conakry"
+  ],
+  "fx": "غينيا",
+  "answer_fx": "كوناكري"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q1007",
+  "en": "Guinea-Bissau",
+  "ans_id": "Q3739",
+  "answers": [
+   "Bissau"
+  ],
+  "fx": "غينيا بيساو",
+  "answer_fx": "بيساو"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q1007",
+  "en": "Guinea-Bissau",
+  "ans_id": "Q5146",
+  "answers": [
+   "Portuguese",
+   "Portuguese language"
+  ],
+  "fx": "غينيا بيساو"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q1008",
+  "en": "Ivory Coast",
+  "ans_id": "Q3768",
+  "answers": [
+   "Yamoussoukro"
+  ],
+  "fx": "ساحل العاج",
+  "answer_fx": "ياموسوكرو"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q1008",
+  "en": "Ivory Coast",
+  "ans_id": "Q150",
+  "answers": [
+   "French",
+   "French language"
+  ],
+  "fx": "ساحل العاج"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q1009",
+  "en": "Cameroon",
+  "ans_id": "Q3808",
+  "answers": [
+   "Ongola",
+   "Yaounde",
+   "Yaounde, Cameroon",
+   "Yaoundé",
+   "Yaoundé, Cameroon"
+  ],
+  "fx": "الكاميرون",
+  "answer_fx": "ياوندي"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q1011",
+  "en": "Cape Verde",
+  "ans_id": "Q3751",
+  "answers": [
+   "Praia"
+  ],
+  "fx": "الرأس الأخضر",
+  "answer_fx": "برايا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q1013",
+  "en": "Lesotho",
+  "ans_id": "Q3909",
+  "answers": [
+   "Maseru"
+  ],
+  "fx": "ليسوتو",
+  "answer_fx": "ماسيرو"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q1014",
+  "en": "Liberia",
+  "ans_id": "Q3748",
+  "answers": [
+   "Monrovia"
+  ],
+  "fx": "ليبيريا",
+  "answer_fx": "مونروفيا"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q1014",
+  "en": "Liberia",
+  "ans_id": "Q1860",
+  "answers": [
+   "English",
+   "English (language)",
+   "English language"
+  ],
+  "fx": "ليبيريا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q1016",
+  "en": "Libya",
+  "ans_id": "Q3579",
+  "answers": [
+   "Tarabulus",
+   "Tripoli",
+   "Tripoli, Libya"
+  ],
+  "fx": "ليبيا",
+  "answer_fx": "طرابلس"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q1016",
+  "en": "Libya",
+  "ans_id": "Q13955",
+  "answers": [
+   "Arabian",
+   "Arabian language",
+   "Arabic",
+   "Arabic language"
+  ],
+  "fx": "ليبيا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q1019",
+  "en": "Madagascar",
+  "ans_id": "Q3915",
+  "answers": [
+   "Analamanga",
+   "Antananarivo",
+   "Iarivo",
+   "Tananarive"
+  ],
+  "fx": "مدغشقر",
+  "answer_fx": "أنتاناناريفو"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q1020",
+  "en": "Malawi",
+  "ans_id": "Q3876",
+  "answers": [
+   "Lilongwe"
+  ],
+  "fx": "ملاوي",
+  "answer_fx": "ليلونغوي"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q1025",
+  "en": "Mauritania",
+  "ans_id": "Q3688",
+  "answers": [
+   "Capital of Mauritania",
+   "Nawakshut",
+   "Nawākshūṭ",
+   "Nouakchot",
+   "Nouakchott",
+   "Nouakchott, Mauritania",
+   "Noukchott",
+   "Nuwākshūṭ"
+  ],
+  "fx": "موريتانيا",
+  "answer_fx": "نواكشوط"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q1027",
+  "en": "Mauritius",
+  "ans_id": "Q3929",
+  "answers": [
+   "Polwi",
+   "Porlwi",
+   "Port Louis",
+   "Port-Louis"
+  ],
+  "fx": "موريشيوس",
+  "answer_fx": "بورت لويس"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q1028",
+  "en": "Morocco",
+  "ans_id": "Q3551",
+  "answers": [
+   "Rabat",
+   "Rabbat"
+  ],
+  "fx": "المغرب",
+  "answer_fx": "الرباط"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q1029",
+  "en": "Mozambique",
+  "ans_id": "Q3889",
+  "answers": [
+   "Cam Phumo",
+   "Lourenço Marques",
+   "Maputo"
+  ],
+  "fx": "موزمبيق",
+  "answer_fx": "مابوتو"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q1029",
+  "en": "Mozambique",
+  "ans_id": "Q5146",
+  "answers": [
+   "Portuguese",
+   "Portuguese language"
+  ],
+  "fx": "موزمبيق"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q1030",
+  "en": "Namibia",
+  "ans_id": "Q3935",
+  "answers": [
+   "Otjomuise",
+   "Windhoek",
+   "Windhuk",
+   "Windhök",
+   "ǀAi-ǁGams"
+  ],
+  "fx": "ناميبيا",
+  "answer_fx": "ويندهوك"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q1030",
+  "en": "Namibia",
+  "ans_id": "Q1860",
+  "answers": [
+   "English",
+   "English (language)",
+   "English language"
+  ],
+  "fx": "ناميبيا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q1032",
+  "en": "Niger",
+  "ans_id": "Q3674",
+  "answers": [
+   "Niamey",
+   "Niamey Urban Community"
+  ],
+  "fx": "النيجر",
+  "answer_fx": "نيامي"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q1032",
+  "en": "Niger",
+  "ans_id": "Q56475",
+  "answers": [
+   "Hausa",
+   "Hausa language"
+  ],
+  "fx": "النيجر"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q1033",
+  "en": "Nigeria",
+  "ans_id": "Q3787",
+  "answers": [
+   "Abuja"
+  ],
+  "fx": "نيجيريا",
+  "answer_fx": "أبوجا"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q1033",
+  "en": "Nigeria",
+  "ans_id": "Q1860",
+  "answers": [
+   "English",
+   "English (language)",
+   "English language"
+  ],
+  "fx": "نيجيريا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q1036",
+  "en": "Uganda",
+  "ans_id": "Q3894",
+  "answers": [
+   "Kampala"
+  ],
+  "fx": "أوغندا",
+  "answer_fx": "كامبالا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q1037",
+  "en": "Rwanda",
+  "ans_id": "Q3859",
+  "answers": [
+   "City of Kigali",
+   "Kigali",
+   "Kigali City"
+  ],
+  "fx": "رواندا",
+  "answer_fx": "كيغالي"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q1039",
+  "en": "São Tomé and Príncipe",
+  "ans_id": "Q3932",
+  "answers": [
+   "São Tomé"
+  ],
+  "fx": "ساو تومي وبرينسيب",
+  "answer_fx": "ساو تومي"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q1039",
+  "en": "São Tomé and Príncipe",
+  "ans_id": "Q5146",
+  "answers": [
+   "Portuguese",
+   "Portuguese language"
+  ],
+  "fx": "ساو تومي وبرينسيب"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q1041",
+  "en": "Senegal",
+  "ans_id": "Q3718",
+  "answers": [
+   "Dakar"
+  ],
+  "fx": "السنغال",
+  "answer_fx": "دكار"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q1042",
+  "en": "Seychelles",
+  "ans_id": "Q3940",
+  "answers": [
+   "Port Victoria",
+   "Victoria",
+   "Victoria, Seychelles"
+  ],
+  "fx": "سيشل",
+  "answer_fx": "فكتوريا (سيشل)"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q1044",
+  "en": "Sierra Leone",
+  "ans_id": "Q3780",
+  "answers": [
+   "Freetown"
+  ],
+  "fx": "سيراليون",
+  "answer_fx": "فريتاون"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q1045",
+  "en": "Somalia",
+  "ans_id": "Q2449",
+  "answers": [
+   "Hamar",
+   "Maqadīshū",
+   "Mogadishu",
+   "Mogadishu, Somalia",
+   "The Seat of the Shah",
+   "Xamar"
+  ],
+  "fx": "الصومال",
+  "answer_fx": "مقديشو"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q1049",
+  "en": "Sudan",
+  "ans_id": "Q1963",
+  "answers": [
+   "Khartoum",
+   "Khartum"
+  ],
+  "fx": "السودان",
+  "answer_fx": "الخرطوم"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q1246",
+  "en": "Kosovo",
+  "ans_id": "Q25270",
+  "answers": [
+   "Prishtina",
+   "Prishtinë",
+   "Pristina",
+   "Priştina",
+   "Priština"
+  ],
+  "fx": "كوسوفو",
+  "answer_fx": "برشتينا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q739",
+  "en": "Colombia",
+  "ans_id": "Q2841",
+  "answers": [
+   "Bogota, Colombia",
+   "Bogotá",
+   "Bogotá, D.C.",
+   "Santafé de Bogotá"
+  ],
+  "fx": "كولومبيا",
+  "answer_fx": "بوغوتا"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q739",
+  "en": "Colombia",
+  "ans_id": "Q1321",
+  "answers": [
+   "Castilian",
+   "Castilian language",
+   "Spanish",
+   "Spanish language"
+  ],
+  "fx": "كولومبيا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q754",
+  "en": "Trinidad and Tobago",
+  "ans_id": "Q39178",
+  "answers": [
+   "Cumucurapo",
+   "Port of Spain",
+   "Port-of-Spain",
+   "Puerto España"
+  ],
+  "fx": "ترينيداد وتوباغو",
+  "answer_fx": "بورت أوف سبين"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q754",
+  "en": "Trinidad and Tobago",
+  "ans_id": "Q1860",
+  "answers": [
+   "English",
+   "English (language)",
+   "English language"
+  ],
+  "fx": "ترينيداد وتوباغو"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q757",
+  "en": "Saint Vincent and the Grenadines",
+  "ans_id": "Q41474",
+  "answers": [
+   "Kingstown"
+  ],
+  "fx": "سانت فنسنت وجزر غرينادين",
+  "answer_fx": "كينغستاون"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q757",
+  "en": "Saint Vincent and the Grenadines",
+  "ans_id": "Q1860",
+  "answers": [
+   "English",
+   "English (language)",
+   "English language"
+  ],
+  "fx": "سانت فنسنت وجزر غرينادين"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q760",
+  "en": "Saint Lucia",
+  "ans_id": "Q41699",
+  "answers": [
+   "Castries"
+  ],
+  "fx": "سانت لوسيا",
+  "answer_fx": "كاستريس"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q760",
+  "en": "Saint Lucia",
+  "ans_id": "Q1860",
+  "answers": [
+   "English",
+   "English (language)",
+   "English language"
+  ],
+  "fx": "سانت لوسيا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q763",
+  "en": "Saint Kitts and Nevis",
+  "ans_id": "Q41295",
+  "answers": [
+   "Basseterre"
+  ],
+  "fx": "سانت كيتس ونيفيس",
+  "answer_fx": "باستير"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q763",
+  "en": "Saint Kitts and Nevis",
+  "ans_id": "Q1860",
+  "answers": [
+   "English",
+   "English (language)",
+   "English language"
+  ],
+  "fx": "سانت كيتس ونيفيس"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q766",
+  "en": "Jamaica",
+  "ans_id": "Q34692",
+  "answers": [
+   "Kingston",
+   "Kingston, Jamaica",
+   "Kingston, Surrey"
+  ],
+  "fx": "جامايكا",
+  "answer_fx": "كينغستون"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q769",
+  "en": "Grenada",
+  "ans_id": "Q41547",
+  "answers": [
+   "Saint George's",
+   "Saint George's, Grenada",
+   "Saint Georges",
+   "Saint Georges, Granada",
+   "St Georges, Granada",
+   "St. George's",
+   "St. George's, Grenada"
+  ],
+  "fx": "غرينادا",
+  "answer_fx": "سانت جورجز"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q774",
+  "en": "Guatemala",
+  "ans_id": "Q1555",
+  "answers": [
+   "City of Guatemala",
+   "Guate",
+   "Guatemala",
+   "Guatemala (Guatemala)",
+   "Guatemala City",
+   "New Guatemala of Assumption",
+   "Nueva Guatemala de la Asunción"
+  ],
+  "fx": "غواتيمالا",
+  "answer_fx": "غواتيمالا (مدينة)"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q774",
+  "en": "Guatemala",
+  "ans_id": "Q1321",
+  "answers": [
+   "Castilian",
+   "Castilian language",
+   "Spanish",
+   "Spanish language"
+  ],
+  "fx": "غواتيمالا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q778",
+  "en": "The Bahamas",
+  "ans_id": "Q2467",
+  "answers": [
+   "City of Nassau",
+   "Nassau",
+   "Nassau, Bahamas"
+  ],
+  "fx": "جزر البهاما",
+  "answer_fx": "ناساو"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q778",
+  "en": "The Bahamas",
+  "ans_id": "Q1860",
+  "answers": [
+   "English",
+   "English (language)",
+   "English language"
+  ],
+  "fx": "جزر البهاما"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q781",
+  "en": "Antigua and Barbuda",
+  "ans_id": "Q36262",
+  "answers": [
+   "Saint John's, Antigua and Barbuda",
+   "St John's",
+   "St. John's",
+   "St. John's City",
+   "St. John's, Antigua and Barbuda"
+  ],
+  "fx": "أنتيغوا وباربودا",
+  "answer_fx": "سانت جونز (أنتيغوا وبربودا)"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q783",
+  "en": "Honduras",
+  "ans_id": "Q3238",
+  "answers": [
+   "Tegucigalpa"
+  ],
+  "fx": "هندوراس",
+  "answer_fx": "تيغوسيغالبا"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q783",
+  "en": "Honduras",
+  "ans_id": "Q1321",
+  "answers": [
+   "Castilian",
+   "Castilian language",
+   "Spanish",
+   "Spanish language"
+  ],
+  "fx": "هندوراس"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q784",
+  "en": "Dominica",
+  "ans_id": "Q36281",
+  "answers": [
+   "Roseau"
+  ],
+  "fx": "دومينيكا",
+  "answer_fx": "روسو (دومينيكا)"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q784",
+  "en": "Dominica",
+  "ans_id": "Q1860",
+  "answers": [
+   "English",
+   "English (language)",
+   "English language"
+  ],
+  "fx": "دومينيكا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q786",
+  "en": "Dominican Republic",
+  "ans_id": "Q34820",
+  "answers": [
+   "San Domingo",
+   "Santo Domingo",
+   "Santo Domingo de Guzman",
+   "Santo Domingo, Dominican Republic"
+  ],
+  "fx": "جمهورية الدومينيكان",
+  "answer_fx": "سانتو دومينغو"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q786",
+  "en": "Dominican Republic",
+  "ans_id": "Q1321",
+  "answers": [
+   "Castilian",
+   "Castilian language",
+   "Spanish",
+   "Spanish language"
+  ],
+  "fx": "جمهورية الدومينيكان"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q790",
+  "en": "Haiti",
+  "ans_id": "Q34261",
+  "answers": [
+   "Port-au-Prince"
+  ],
+  "fx": "هايتي",
+  "answer_fx": "بورت أو برانس"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q792",
+  "en": "El Salvador",
+  "ans_id": "Q3110",
+  "answers": [
+   "San Salvador"
+  ],
+  "fx": "السلفادور",
+  "answer_fx": "سان سلفادور"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q792",
+  "en": "El Salvador",
+  "ans_id": "Q1321",
+  "answers": [
+   "Castilian",
+   "Castilian language",
+   "Spanish",
+   "Spanish language"
+  ],
+  "fx": "السلفادور"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q794",
+  "en": "Iran",
+  "ans_id": "Q3616",
+  "answers": [
+   "Tehran",
+   "Ṭihrán"
+  ],
+  "fx": "إيران",
+  "answer_fx": "طهران"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q794",
+  "en": "Iran",
+  "ans_id": "Q9168",
+  "answers": [
+   "Farsi",
+   "Farsi language",
+   "Farsic-Caucasian Tat",
+   "Farsic–Caucasian Tat",
+   "Persian",
+   "Persian language"
+  ],
+  "fx": "إيران"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q796",
+  "en": "Iraq",
+  "ans_id": "Q1530",
+  "answers": [
+   "Bagdat",
+   "Baghdad",
+   "Baghdād"
+  ],
+  "fx": "العراق",
+  "answer_fx": "بغداد"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q800",
+  "en": "Costa Rica",
+  "ans_id": "Q3070",
+  "answers": [
+   "San José",
+   "San José, Costa Rica"
+  ],
+  "fx": "كوستاريكا",
+  "answer_fx": "سان خوسيه (كوستاريكا)"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q800",
+  "en": "Costa Rica",
+  "ans_id": "Q1321",
+  "answers": [
+   "Castilian",
+   "Castilian language",
+   "Spanish",
+   "Spanish language"
+  ],
+  "fx": "كوستاريكا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q801",
+  "en": "Israel",
+  "ans_id": "Q1218",
+  "answers": [
+   "Aelia Capitolina",
+   "J'lem",
+   "Jerusalem",
+   "Mint of Aelia Capitolina"
+  ],
+  "fx": "إسرائيل",
+  "answer_fx": "القدس"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q801",
+  "en": "Israel",
+  "ans_id": "Q9288",
+  "answers": [
+   "Hebrew",
+   "Hebrew language",
+   "Ivrit",
+   "Iwrit"
+  ],
+  "fx": "إسرائيل"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q804",
+  "en": "Panama",
+  "ans_id": "Q3306",
+  "answers": [
+   "Ciudad de Panama",
+   "Ciudad de Panamá",
+   "Panama",
+   "Panama City",
+   "Panamá"
+  ],
+  "fx": "بنما",
+  "answer_fx": "بنما (مدينة)"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q804",
+  "en": "Panama",
+  "ans_id": "Q1321",
+  "answers": [
+   "Castilian",
+   "Castilian language",
+   "Spanish",
+   "Spanish language"
+  ],
+  "fx": "بنما"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q805",
+  "en": "Yemen",
+  "ans_id": "Q13955",
+  "answers": [
+   "Arabian",
+   "Arabian language",
+   "Arabic",
+   "Arabic language"
+  ],
+  "fx": "اليمن"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q810",
+  "en": "Jordan",
+  "ans_id": "Q3805",
+  "answers": [
+   "Aman",
+   "Amman",
+   "Amman, Jordan",
+   "Ammon",
+   "Mint of Philadelphia",
+   "Philadelphia",
+   "ʿAmmān"
+  ],
+  "fx": "الأردن",
+  "answer_fx": "عمان (مدينة)"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q810",
+  "en": "Jordan",
+  "ans_id": "Q13955",
+  "answers": [
+   "Arabian",
+   "Arabian language",
+   "Arabic",
+   "Arabic language"
+  ],
+  "fx": "الأردن"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q811",
+  "en": "Nicaragua",
+  "ans_id": "Q131546626",
+  "answers": [
+   "City of Managua",
+   "City of Managua (City)",
+   "Managua",
+   "Managua (City)",
+   "Managua City",
+   "Santiago de Managua"
+  ],
+  "fx": "نيكاراغوا",
+  "answer_fx": "ماناغوا"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q811",
+  "en": "Nicaragua",
+  "ans_id": "Q1321",
+  "answers": [
+   "Castilian",
+   "Castilian language",
+   "Spanish",
+   "Spanish language"
+  ],
+  "fx": "نيكاراغوا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q813",
+  "en": "Kyrgyzstan",
+  "ans_id": "Q9361",
+  "answers": [
+   "Bishkek",
+   "Pishpek"
+  ],
+  "fx": "قرغيزستان",
+  "answer_fx": "بيشكك"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q813",
+  "en": "Kyrgyzstan",
+  "ans_id": "Q9255",
+  "answers": [
+   "Kirghiz",
+   "Kirghiz language",
+   "Kirgiz",
+   "Kirgiz language",
+   "Kyrgyz",
+   "Kyrgyz language"
+  ],
+  "fx": "قرغيزستان"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q817",
+  "en": "Kuwait",
+  "ans_id": "Q35178",
+  "answers": [
+   "Al Kuwait",
+   "Kuwait",
+   "Kuwait City",
+   "al-Kuwait"
+  ],
+  "fx": "الكويت",
+  "answer_fx": "مدينة الكويت"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q817",
+  "en": "Kuwait",
+  "ans_id": "Q13955",
+  "answers": [
+   "Arabian",
+   "Arabian language",
+   "Arabic",
+   "Arabic language"
+  ],
+  "fx": "الكويت"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q819",
+  "en": "Laos",
+  "ans_id": "Q9326",
+  "answers": [
+   "Bientani",
+   "Nakhon Viangchan",
+   "Viang chan",
+   "Viangchan",
+   "Vien Chang",
+   "Vienchan",
+   "Vieng-Cæn",
+   "Viengchan",
+   "Vientane",
+   "Vientiane",
+   "Vieṅ Čan",
+   "Vieṅg-Čăn",
+   "Vyentyan",
+   "Wei-t'ien",
+   "Wiangcan",
+   "Wīangčhan",
+   "urban Vientiane"
+  ],
+  "fx": "لاوس",
+  "answer_fx": "فيينتيان"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q819",
+  "en": "Laos",
+  "ans_id": "Q9211",
+  "answers": [
+   "Lao language",
+   "Laotian",
+   "Laotian language"
+  ],
+  "fx": "لاوس"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q822",
+  "en": "Lebanon",
+  "ans_id": "Q3820",
+  "answers": [
+   "Beirut",
+   "Beyrout"
+  ],
+  "fx": "لبنان",
+  "answer_fx": "بيروت"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q822",
+  "en": "Lebanon",
+  "ans_id": "Q13955",
+  "answers": [
+   "Arabian",
+   "Arabian language",
+   "Arabic",
+   "Arabic language"
+  ],
+  "fx": "لبنان"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q826",
+  "en": "Maldives",
+  "ans_id": "Q9347",
+  "answers": [
+   "Malé",
+   "Malé City"
+  ],
+  "fx": "المالديف",
+  "answer_fx": "ماليه"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q826",
+  "en": "Maldives",
+  "ans_id": "Q32656",
+  "answers": [
+   "Dhivehi",
+   "Dhivehi language",
+   "Divehi",
+   "Maldivian",
+   "Maldivian language"
+  ],
+  "fx": "المالديف"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q833",
+  "en": "Malaysia",
+  "ans_id": "Q1865",
+  "answers": [
+   "Federal Territory of Kuala Lumpur",
+   "K.L.",
+   "Kuala Lumpur"
+  ],
+  "fx": "ماليزيا",
+  "answer_fx": "كوالالمبور"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q833",
+  "en": "Malaysia",
+  "ans_id": "Q9237",
+  "answers": [
+   "Malay",
+   "Malay language",
+   "Malay macrolanguage",
+   "Malay-Indonesian",
+   "Malay–Indonesian"
+  ],
+  "fx": "ماليزيا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q836",
+  "en": "Myanmar",
+  "ans_id": "Q37400",
+  "answers": [
+   "Nay Pyi Taw",
+   "Naypyidaw",
+   "Naypyitaw"
+  ],
+  "fx": "ميانمار",
+  "answer_fx": "نايبيداو"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q836",
+  "en": "Myanmar",
+  "ans_id": "Q9228",
+  "answers": [
+   "Burmese",
+   "Burmese language",
+   "Myanmar language"
+  ],
+  "fx": "ميانمار"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q837",
+  "en": "Nepal",
+  "ans_id": "Q3037",
+  "answers": [
+   "Cadmendu",
+   "Catmandir",
+   "Catmeduour",
+   "City of Temples",
+   "Kadmendu",
+   "Kantipur",
+   "Kasthamandap",
+   "Kathmandu",
+   "Kathmandu Metropolitan City",
+   "Kathmandu Valley",
+   "Katmandir",
+   "Katmandou",
+   "Katmandu",
+   "Khatmandu",
+   "Káthmándú",
+   "Yambu"
+  ],
+  "fx": "نيبال",
+  "answer_fx": "كتمندو"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q837",
+  "en": "Nepal",
+  "ans_id": "Q33823",
+  "answers": [
+   "Gorkhali",
+   "Nepal",
+   "Nepalese",
+   "Nepali",
+   "Nepali language"
+  ],
+  "fx": "نيبال"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q842",
+  "en": "Oman",
+  "ans_id": "Q3826",
+  "answers": [
+   "Maskat",
+   "Muscat",
+   "Muskat"
+  ],
+  "fx": "سلطنة عمان",
+  "answer_fx": "مسقط"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q842",
+  "en": "Oman",
+  "ans_id": "Q13955",
+  "answers": [
+   "Arabian",
+   "Arabian language",
+   "Arabic",
+   "Arabic language"
+  ],
+  "fx": "سلطنة عمان"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q843",
+  "en": "Pakistan",
+  "ans_id": "Q1362",
+  "answers": [
+   "Islamabad"
+  ],
+  "fx": "باكستان",
+  "answer_fx": "إسلام آباد"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q846",
+  "en": "Qatar",
+  "ans_id": "Q3861",
+  "answers": [
+   "Doha"
+  ],
+  "fx": "قطر",
+  "answer_fx": "الدوحة"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q846",
+  "en": "Qatar",
+  "ans_id": "Q13955",
+  "answers": [
+   "Arabian",
+   "Arabian language",
+   "Arabic",
+   "Arabic language"
+  ],
+  "fx": "قطر"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q851",
+  "en": "Saudi Arabia",
+  "ans_id": "Q3692",
+  "answers": [
+   "Al Riyadh",
+   "Al-Riyadh",
+   "AlRiyadh",
+   "Ar-Riyadh",
+   "Reyadh",
+   "Riyadh"
+  ],
+  "fx": "السعودية",
+  "answer_fx": "الرياض"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q851",
+  "en": "Saudi Arabia",
+  "ans_id": "Q13955",
+  "answers": [
+   "Arabian",
+   "Arabian language",
+   "Arabic",
+   "Arabic language"
+  ],
+  "fx": "السعودية"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q858",
+  "en": "Syria",
+  "ans_id": "Q3766",
+  "answers": [
+   "Damascus",
+   "Jasmine city",
+   "Mint of Damascus",
+   "Sham city"
+  ],
+  "fx": "سوريا",
+  "answer_fx": "دمشق"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q858",
+  "en": "Syria",
+  "ans_id": "Q13955",
+  "answers": [
+   "Arabian",
+   "Arabian language",
+   "Arabic",
+   "Arabic language"
+  ],
+  "fx": "سوريا"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q863",
+  "en": "Tajikistan",
+  "ans_id": "Q9365",
+  "answers": [
+   "Dushanbe",
+   "Dyushambe",
+   "Stalinabad"
+  ],
+  "fx": "طاجيكستان",
+  "answer_fx": "دوشنبة"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q863",
+  "en": "Tajikistan",
+  "ans_id": "Q9260",
+  "answers": [
+   "Tadjik",
+   "Tadjik language",
+   "Tadzhik",
+   "Tadzhik language",
+   "Tajik",
+   "Tajik Persian",
+   "Tajik language",
+   "Tajiki",
+   "Tajiki Persian",
+   "Tajiki language"
+  ],
+  "fx": "طاجيكستان"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q865",
+  "en": "Taiwan",
+  "ans_id": "Q1867",
+  "answers": [
+   "City of Taipei",
+   "Tai Pei",
+   "Taibei",
+   "Taihoku",
+   "Taipak",
+   "Taipei",
+   "Taipei City",
+   "Tanshoui",
+   "The City of Azaleas",
+   "Thoipet",
+   "Thòi-pet",
+   "Tâi-pak"
+  ],
+  "fx": "تايوان",
+  "answer_fx": "تايبيه"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q869",
+  "en": "Thailand",
+  "ans_id": "Q1861",
+  "answers": [
+   "Bangkok",
+   "Bangkok, Thailand",
+   "Krung Thep",
+   "Krungthepmahanakhon Amonrattanakosin Mahintharayutthaya Mahadilokphop Noppharatratchathaniburirom Udomratchaniwetmahasathan Amonphimanawatansathit Sakkathattiyawitsanukamprasit",
+   "Sia-Yut'hia"
+  ],
+  "fx": "تايلاند",
+  "answer_fx": "بانكوك"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q869",
+  "en": "Thailand",
+  "ans_id": "Q9217",
+  "answers": [
+   "Central Thai",
+   "Siamese",
+   "Siamese language",
+   "Thai",
+   "Thai language"
+  ],
+  "fx": "تايلاند"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q874",
+  "en": "Turkmenistan",
+  "ans_id": "Q23438",
+  "answers": [
+   "'Ishqabad",
+   "Ak-Gaudan",
+   "Aschchabad",
+   "Ashabad",
+   "Ashgabat",
+   "Ashkabad",
+   "Ashkabat",
+   "Ashqabad",
+   "Askabad",
+   "Askhabad",
+   "Ishqabad",
+   "Ishqabat",
+   "Konjikala",
+   "`Ishqabad",
+   "`Ishqábád"
+  ],
+  "fx": "تركمانستان",
+  "answer_fx": "عشق آباد"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q874",
+  "en": "Turkmenistan",
+  "ans_id": "Q9267",
+  "answers": [
+   "Turkmen",
+   "Turkmen language"
+  ],
+  "fx": "تركمانستان"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q878",
+  "en": "United Arab Emirates",
+  "ans_id": "Q1519",
+  "answers": [
+   "Abu Dhabi",
+   "Abudhabi",
+   "Abū Dhabi"
+  ],
+  "fx": "الإمارات العربية المتحدة",
+  "answer_fx": "أبو ظبي"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q878",
+  "en": "United Arab Emirates",
+  "ans_id": "Q13955",
+  "answers": [
+   "Arabian",
+   "Arabian language",
+   "Arabic",
+   "Arabic language"
+  ],
+  "fx": "الإمارات العربية المتحدة"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q881",
+  "en": "Vietnam",
+  "ans_id": "Q1858",
+  "answers": [
+   "Dong Do",
+   "Ha Noi",
+   "Hanoi",
+   "Hà Nội",
+   "Thang Long",
+   "Tonkin",
+   "Đại La"
+  ],
+  "fx": "فيتنام",
+  "answer_fx": "هانوي"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q881",
+  "en": "Vietnam",
+  "ans_id": "Q9199",
+  "answers": [
+   "Vietnamese",
+   "Vietnamese language",
+   "tiếng Việt"
+  ],
+  "fx": "فيتنام"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q884",
+  "en": "South Korea",
+  "ans_id": "Q8684",
+  "answers": [
+   "Gyeongseong",
+   "Hanseong",
+   "Hanyang",
+   "Keijou",
+   "Keijō",
+   "Namgyeong",
+   "Seoul",
+   "Seoul Special City",
+   "Sŏul T'ŭkpyŏlsi",
+   "Wiryeseong"
+  ],
+  "fx": "كوريا الجنوبية",
+  "answer_fx": "سول"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q889",
+  "en": "Afghanistan",
+  "ans_id": "Q5838",
+  "answers": [
+   "Cabool",
+   "Cabul",
+   "Caubul",
+   "Kabol",
+   "Kaboul",
+   "Kabul"
+  ],
+  "fx": "أفغانستان",
+  "answer_fx": "كابل"
+ },
+ {
+  "rel": "capital",
+  "subj_id": "Q902",
+  "en": "Bangladesh",
+  "ans_id": "Q1354",
+  "answers": [
+   "Dacca",
+   "Dhaka",
+   "Dhaka City"
+  ],
+  "fx": "بنغلاديش",
+  "answer_fx": "دكا"
+ },
+ {
+  "rel": "language",
+  "subj_id": "Q902",
+  "en": "Bangladesh",
+  "ans_id": "Q9610",
+  "answers": [
+   "Bangla",
+   "Bangla language",
+   "Bengali",
+   "Bengali language"
+  ],
+  "fx": "بنغلاديش"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q16665897",
+  "en": "Metropolis of Lyon",
+  "ans_id": "Q142",
+  "answers": [
+   "France",
+   "French Republic"
+  ],
+  "fx": "منطقة ليون الحضرية"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q340",
+  "en": "Montreal",
+  "ans_id": "Q16",
+  "answers": [
+   "Canada"
+  ],
+  "fx": "مونتريال"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1490",
+  "en": "Tokyo",
+  "ans_id": "Q17",
+  "answers": [
+   "Iapan",
+   "Iapon",
+   "Japan",
+   "Land of Rising Sun",
+   "Land of the Rising Sun",
+   "Nihon-koku",
+   "Nippon-koku",
+   "State of Japan"
+  ],
+  "fx": "طوكيو"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q35765",
+  "en": "Osaka",
+  "ans_id": "Q17",
+  "answers": [
+   "Iapan",
+   "Iapon",
+   "Japan",
+   "Land of Rising Sun",
+   "Land of the Rising Sun",
+   "Nihon-koku",
+   "Nippon-koku",
+   "State of Japan"
+  ],
+  "fx": "أوساكا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q60",
+  "en": "New York City",
+  "ans_id": "Q30",
+  "answers": [
+   "'Murica",
+   "Merica",
+   "Murica",
+   "U. S.",
+   "U. S. A.",
+   "U.S. of America",
+   "US of A",
+   "US of America",
+   "United States",
+   "United States of America",
+   "the States",
+   "the U.S.",
+   "the U.S. of A",
+   "the U.S. of America",
+   "the U.S.A.",
+   "the US",
+   "the US of A",
+   "the US of America",
+   "the USA",
+   "the United States",
+   "the United States of America"
+  ],
+  "fx": "نيويورك"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1297",
+  "en": "Chicago",
+  "ans_id": "Q30",
+  "answers": [
+   "'Murica",
+   "Merica",
+   "Murica",
+   "U. S.",
+   "U. S. A.",
+   "U.S. of America",
+   "US of A",
+   "US of America",
+   "United States",
+   "United States of America",
+   "the States",
+   "the U.S.",
+   "the U.S. of A",
+   "the U.S. of America",
+   "the U.S.A.",
+   "the US",
+   "the US of A",
+   "the US of America",
+   "the USA",
+   "the United States",
+   "the United States of America"
+  ],
+  "fx": "شيكاغو"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1757",
+  "en": "Helsinki",
+  "ans_id": "Q33",
+  "answers": [
+   "Finland",
+   "Finnia",
+   "Land of Thousand Lakes",
+   "Republic of Finland",
+   "Republiken Finland",
+   "Suomen tasavalta"
+  ],
+  "fx": "هلسنكي"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q270",
+  "en": "Warsaw",
+  "ans_id": "Q36",
+  "answers": [
+   "Poland",
+   "Republic of Poland"
+  ],
+  "fx": "وارسو"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q220",
+  "en": "Rome",
+  "ans_id": "Q38",
+  "answers": [
+   "Italian Republic",
+   "Italy",
+   "Republic of Italy"
+  ],
+  "fx": "روما"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q490",
+  "en": "Milan",
+  "ans_id": "Q38",
+  "answers": [
+   "Italian Republic",
+   "Italy",
+   "Republic of Italy"
+  ],
+  "fx": "ميلانو"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1741",
+  "en": "Vienna",
+  "ans_id": "Q40",
+  "answers": [
+   "Austria",
+   "Republic of Austria"
+  ],
+  "fx": "فيينا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1524",
+  "en": "Athens",
+  "ans_id": "Q41",
+  "answers": [
+   "Greece",
+   "Greek Republic",
+   "Hellas, Greece",
+   "Hellenic Republic"
+  ],
+  "fx": "أثينا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1335",
+  "en": "Montevideo",
+  "ans_id": "Q77",
+  "answers": [
+   "Eastern Republic of Uruguay",
+   "Oriental Republic of Uruguay",
+   "Uruguay"
+  ],
+  "fx": "مونتيفيديو"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q85",
+  "en": "Cairo",
+  "ans_id": "Q79",
+  "answers": [
+   "Arab Rep. Egypt",
+   "Arab Republic of Egypt",
+   "Egypt",
+   "Misr",
+   "Rep. Egypt",
+   "Republic of Egypt"
+  ],
+  "fx": "القاهرة"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1489",
+  "en": "Mexico City",
+  "ans_id": "Q96",
+  "answers": [
+   "Mexican Republic",
+   "Mexican United States",
+   "Mexico",
+   "US of M",
+   "United Mexican States",
+   "United States of Mexico"
+  ],
+  "fx": "مدينة مكسيكو"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q9022",
+  "en": "Guadalajara",
+  "ans_id": "Q96",
+  "answers": [
+   "Mexican Republic",
+   "Mexican United States",
+   "Mexico",
+   "US of M",
+   "United Mexican States",
+   "United States of Mexico"
+  ],
+  "fx": "غوادالاخارا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q147402",
+  "en": "Zapopan",
+  "ans_id": "Q96",
+  "answers": [
+   "Mexican Republic",
+   "Mexican United States",
+   "Mexico",
+   "US of M",
+   "United Mexican States",
+   "United States of Mexico"
+  ],
+  "fx": "سابوبان"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1798559",
+  "en": "Tonalá, Jalisco",
+  "ans_id": "Q96",
+  "answers": [
+   "Mexican Republic",
+   "Mexican United States",
+   "Mexico",
+   "US of M",
+   "United Mexican States",
+   "United States of Mexico"
+  ],
+  "fx": "تونالا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q90",
+  "en": "Paris",
+  "ans_id": "Q142",
+  "answers": [
+   "France",
+   "French Republic"
+  ],
+  "fx": "باريس"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q84",
+  "en": "London",
+  "ans_id": "Q145",
+  "answers": [
+   "Great Britain",
+   "Great Britain and Northern Ireland",
+   "United Kingdom",
+   "United Kingdom of Great Britain and Northern Ireland",
+   "the UK",
+   "the United Kingdom",
+   "the United Kingdom of Great Britain and Northern Ireland"
+  ],
+  "fx": "لندن"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q2256",
+  "en": "Birmingham",
+  "ans_id": "Q145",
+  "answers": [
+   "Great Britain",
+   "Great Britain and Northern Ireland",
+   "United Kingdom",
+   "United Kingdom of Great Britain and Northern Ireland",
+   "the UK",
+   "the United Kingdom",
+   "the United Kingdom of Great Britain and Northern Ireland"
+  ],
+  "fx": "برمنغهام"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q956",
+  "en": "Beijing",
+  "ans_id": "Q148",
+  "answers": [
+   "China",
+   "China PR",
+   "Communist China",
+   "P.R.C.",
+   "PR China",
+   "People's Republic of China",
+   "Red China",
+   "The PRC",
+   "the People's Republic of China"
+  ],
+  "fx": "بكين"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q8646",
+  "en": "Hong Kong",
+  "ans_id": "Q148",
+  "answers": [
+   "China",
+   "China PR",
+   "Communist China",
+   "P.R.C.",
+   "PR China",
+   "People's Republic of China",
+   "Red China",
+   "The PRC",
+   "the People's Republic of China"
+  ],
+  "fx": "هونغ كونغ"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q8686",
+  "en": "Shanghai",
+  "ans_id": "Q148",
+  "answers": [
+   "China",
+   "China PR",
+   "Communist China",
+   "P.R.C.",
+   "PR China",
+   "People's Republic of China",
+   "Red China",
+   "The PRC",
+   "the People's Republic of China"
+  ],
+  "fx": "شانغهاي"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q15174",
+  "en": "Shenzhen",
+  "ans_id": "Q148",
+  "answers": [
+   "China",
+   "China PR",
+   "Communist China",
+   "P.R.C.",
+   "PR China",
+   "People's Republic of China",
+   "Red China",
+   "The PRC",
+   "the People's Republic of China"
+  ],
+  "fx": "شنجن"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q16572",
+  "en": "Guangzhou",
+  "ans_id": "Q148",
+  "answers": [
+   "China",
+   "China PR",
+   "Communist China",
+   "P.R.C.",
+   "PR China",
+   "People's Republic of China",
+   "Red China",
+   "The PRC",
+   "the People's Republic of China"
+  ],
+  "fx": "غوانغجو"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1207108",
+  "en": "Gongzhuling",
+  "ans_id": "Q148",
+  "answers": [
+   "China",
+   "China PR",
+   "Communist China",
+   "P.R.C.",
+   "PR China",
+   "People's Republic of China",
+   "Red China",
+   "The PRC",
+   "the People's Republic of China"
+  ],
+  "fx": "غونغزولينغ"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q656",
+  "en": "Saint Petersburg",
+  "ans_id": "Q159",
+  "answers": [
+   "Russia",
+   "Russian Federation"
+  ],
+  "fx": "سانت بطرسبرغ"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q908",
+  "en": "Rostov-on-Don",
+  "ans_id": "Q159",
+  "answers": [
+   "Russia",
+   "Russian Federation"
+  ],
+  "fx": "روستوف على نهر الدون"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q915",
+  "en": "Perm, Russia",
+  "ans_id": "Q159",
+  "answers": [
+   "Russia",
+   "Russian Federation"
+  ],
+  "fx": "بيرم"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3646",
+  "en": "Krasnodar",
+  "ans_id": "Q159",
+  "answers": [
+   "Russia",
+   "Russian Federation"
+  ],
+  "fx": "كراسنودار"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q64",
+  "en": "Berlin",
+  "ans_id": "Q183",
+  "answers": [
+   "Federal Republic of Germany",
+   "Germany"
+  ],
+  "fx": "برلين"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q365",
+  "en": "Cologne",
+  "ans_id": "Q183",
+  "answers": [
+   "Federal Republic of Germany",
+   "Germany"
+  ],
+  "fx": "كولونيا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1055",
+  "en": "Hamburg",
+  "ans_id": "Q183",
+  "answers": [
+   "Federal Republic of Germany",
+   "Germany"
+  ],
+  "fx": "هامبورغ"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1726",
+  "en": "Munich",
+  "ans_id": "Q183",
+  "answers": [
+   "Federal Republic of Germany",
+   "Germany"
+  ],
+  "fx": "ميونخ"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1794",
+  "en": "Frankfurt",
+  "ans_id": "Q183",
+  "answers": [
+   "Federal Republic of Germany",
+   "Germany"
+  ],
+  "fx": "فرانكفورت"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q472",
+  "en": "Sofia",
+  "ans_id": "Q219",
+  "answers": [
+   "Bulgaria",
+   "Bulgarian Republic",
+   "Republic of Bulgaria"
+  ],
+  "fx": "صوفيا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3630",
+  "en": "Jakarta",
+  "ans_id": "Q252",
+  "answers": [
+   "Indonesia",
+   "Republic of Indonesia"
+  ],
+  "fx": "جاكرتا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q34647",
+  "en": "Johannesburg",
+  "ans_id": "Q258",
+  "answers": [
+   "R.S.A.",
+   "Republic of South Africa",
+   "South Africa"
+  ],
+  "fx": "جوهانسبرغ"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q2887",
+  "en": "Santiago",
+  "ans_id": "Q298",
+  "answers": [
+   "Chile",
+   "Republic of Chile"
+  ],
+  "fx": "سانتياغو"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q334",
+  "en": "Singapore",
+  "ans_id": "Q334",
+  "answers": [
+   "Garden City",
+   "Lion City",
+   "Republic of Singapore",
+   "S'pore",
+   "Singapore",
+   "Singapore City"
+  ],
+  "fx": "سنغافورة"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3130",
+  "en": "Sydney",
+  "ans_id": "Q408",
+  "answers": [
+   "'Straya",
+   "Aussieland",
+   "Australia",
+   "Commonwealth of Australia",
+   "Down Under",
+   "New Holland",
+   "New Hollandia",
+   "Nova Hollandia",
+   "Stralia",
+   "Straya",
+   "Stria",
+   "The Commonwealth of Australia"
+  ],
+  "fx": "سيدني"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3141",
+  "en": "Melbourne",
+  "ans_id": "Q408",
+  "answers": [
+   "'Straya",
+   "Aussieland",
+   "Australia",
+   "Commonwealth of Australia",
+   "Down Under",
+   "New Holland",
+   "New Hollandia",
+   "Nova Hollandia",
+   "Stralia",
+   "Straya",
+   "Stria",
+   "The Commonwealth of Australia"
+  ],
+  "fx": "ملبورن"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q37100",
+  "en": "Auckland",
+  "ans_id": "Q664",
+  "answers": [
+   "Aotearoa New Zealand",
+   "Dominion of New Zealand",
+   "New Zealand"
+  ],
+  "fx": "أوكلاند"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1156",
+  "en": "Mumbai",
+  "ans_id": "Q668",
+  "answers": [
+   "Al Hind",
+   "Bharat Ganarajya",
+   "Bharata",
+   "Bharatvarsh",
+   "Hindoostan",
+   "Hindustan",
+   "India",
+   "Indostan",
+   "Republic of India",
+   "Tenjiku",
+   "Tianzhu"
+  ],
+  "fx": "مومباي"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1348",
+  "en": "Kolkata",
+  "ans_id": "Q668",
+  "answers": [
+   "Al Hind",
+   "Bharat Ganarajya",
+   "Bharata",
+   "Bharatvarsh",
+   "Hindoostan",
+   "Hindustan",
+   "India",
+   "Indostan",
+   "Republic of India",
+   "Tenjiku",
+   "Tianzhu"
+  ],
+  "fx": "كلكتا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1353",
+  "en": "Delhi",
+  "ans_id": "Q668",
+  "answers": [
+   "Al Hind",
+   "Bharat Ganarajya",
+   "Bharata",
+   "Bharatvarsh",
+   "Hindoostan",
+   "Hindustan",
+   "India",
+   "Indostan",
+   "Republic of India",
+   "Tenjiku",
+   "Tianzhu"
+  ],
+  "fx": "دلهي"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1355",
+  "en": "Bengaluru",
+  "ans_id": "Q668",
+  "answers": [
+   "Al Hind",
+   "Bharat Ganarajya",
+   "Bharata",
+   "Bharatvarsh",
+   "Hindoostan",
+   "Hindustan",
+   "India",
+   "Indostan",
+   "Republic of India",
+   "Tenjiku",
+   "Tianzhu"
+  ],
+  "fx": "بنغالور"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q48403",
+  "en": "Amritsar",
+  "ans_id": "Q668",
+  "answers": [
+   "Al Hind",
+   "Bharat Ganarajya",
+   "Bharata",
+   "Bharatvarsh",
+   "Hindoostan",
+   "Hindustan",
+   "India",
+   "Indostan",
+   "Republic of India",
+   "Tenjiku",
+   "Tianzhu"
+  ],
+  "fx": "أمرتسر"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q200016",
+  "en": "Visakhapatnam",
+  "ans_id": "Q668",
+  "answers": [
+   "Al Hind",
+   "Bharat Ganarajya",
+   "Bharata",
+   "Bharatvarsh",
+   "Hindoostan",
+   "Hindustan",
+   "India",
+   "Indostan",
+   "Republic of India",
+   "Tenjiku",
+   "Tianzhu"
+  ],
+  "fx": "فيساخاباتنام"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q200123",
+  "en": "Ludhiana",
+  "ans_id": "Q668",
+  "answers": [
+   "Al Hind",
+   "Bharat Ganarajya",
+   "Bharata",
+   "Bharatvarsh",
+   "Hindoostan",
+   "Hindustan",
+   "India",
+   "Indostan",
+   "Republic of India",
+   "Tenjiku",
+   "Tianzhu"
+  ],
+  "fx": "لوديانا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1491",
+  "en": "La Paz",
+  "ans_id": "Q750",
+  "answers": [
+   "Bolivia",
+   "Bolivia (Plurinational State of)",
+   "Plurinational State of Bolivia",
+   "Republic of Bolivia"
+  ],
+  "fx": "لاباز"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q170688",
+  "en": "Santa Cruz de la Sierra",
+  "ans_id": "Q750",
+  "answers": [
+   "Bolivia",
+   "Bolivia (Plurinational State of)",
+   "Plurinational State of Bolivia",
+   "Republic of Bolivia"
+  ],
+  "fx": "سانتا كروز دي لا سييرا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3616",
+  "en": "Tehran",
+  "ans_id": "Q794",
+  "answers": [
+   "Iran",
+   "Islamic Rep. Iran",
+   "Islamic Republic of Iran"
+  ],
+  "fx": "طهران"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q42053",
+  "en": "Isfahan",
+  "ans_id": "Q794",
+  "answers": [
+   "Iran",
+   "Islamic Rep. Iran",
+   "Islamic Republic of Iran"
+  ],
+  "fx": "أصفهان"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1865",
+  "en": "Kuala Lumpur",
+  "ans_id": "Q833",
+  "answers": [
+   "Federation of Malaysia",
+   "Malaysia",
+   "Malaysia Federation"
+  ],
+  "fx": "كوالالمبور"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q8660",
+  "en": "Karachi",
+  "ans_id": "Q843",
+  "answers": [
+   "Hồi Quốc",
+   "Islamic Republic of Pakistan",
+   "Pakistan",
+   "Republic of Pakistan",
+   "Tây Hồi"
+  ],
+  "fx": "كراتشي"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q612",
+  "en": "Dubai",
+  "ans_id": "Q878",
+  "answers": [
+   "Emirates",
+   "U.A.E.",
+   "United Arab Emirates",
+   "the Emirates",
+   "the U.A.E.",
+   "the UAE",
+   "the United Arab Emirates"
+  ],
+  "fx": "دبي"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1519",
+  "en": "Abu Dhabi",
+  "ans_id": "Q878",
+  "answers": [
+   "Emirates",
+   "U.A.E.",
+   "United Arab Emirates",
+   "the Emirates",
+   "the U.A.E.",
+   "the UAE",
+   "the United Arab Emirates"
+  ],
+  "fx": "أبو ظبي"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q8684",
+  "en": "Seoul",
+  "ans_id": "Q884",
+  "answers": [
+   "Choson",
+   "Daehan Minguk",
+   "Daehanminguk",
+   "Hanguk",
+   "Korea (South)",
+   "Korea Republic",
+   "Rep. Korea",
+   "Republic of Korea",
+   "S. Korea",
+   "Silla",
+   "South Korea"
+  ],
+  "fx": "سول"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q16520",
+  "en": "Busan",
+  "ans_id": "Q884",
+  "answers": [
+   "Choson",
+   "Daehan Minguk",
+   "Daehanminguk",
+   "Hanguk",
+   "Korea (South)",
+   "Korea Republic",
+   "Rep. Korea",
+   "Republic of Korea",
+   "S. Korea",
+   "Silla",
+   "South Korea"
+  ],
+  "fx": "بوسان"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1354",
+  "en": "Dhaka",
+  "ans_id": "Q902",
+  "answers": [
+   "Bangla Desh",
+   "Bangladesh",
+   "Country of Bengal",
+   "Land of Bengal",
+   "People's Republic of Bangladesh"
+  ],
+  "fx": "دكا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1461",
+  "en": "Manila",
+  "ans_id": "Q928",
+  "answers": [
+   "Philippine Islands",
+   "Philippines",
+   "Republic of the Philippines",
+   "The Philippines"
+  ],
+  "fx": "مانيلا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1643",
+  "en": "Taguig",
+  "ans_id": "Q928",
+  "answers": [
+   "Philippine Islands",
+   "Philippines",
+   "Republic of the Philippines",
+   "The Philippines"
+  ],
+  "fx": "تاغويغ"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q43595",
+  "en": "Cotonou",
+  "ans_id": "Q962",
+  "answers": [
+   "Benin",
+   "Republic of Benin"
+  ],
+  "fx": "كوتونو"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q36168",
+  "en": "Bridgetown",
+  "ans_id": "Q244",
+  "answers": [
+   "Barbadoes",
+   "Barbados"
+  ],
+  "fx": "بريدج تاون"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q727",
+  "en": "Amsterdam",
+  "ans_id": "Q29999",
+  "answers": [
+   "Kingdom of Netherlands",
+   "Kingdom of the Netherlands",
+   "Nederlanden",
+   "Netherlands",
+   "the Netherlands"
+  ],
+  "fx": "أمستردام"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1748",
+  "en": "Copenhagen",
+  "ans_id": "Q756617",
+  "answers": [
+   "Danish Commonwealth",
+   "Danish Realm",
+   "Danmarkar Ríki",
+   "Danmarkip Naalagaaffik",
+   "Danmarks Rige",
+   "Denmark",
+   "Kingdom of Denmark",
+   "Kongeriget Danmark",
+   "Kongsríki Danmarkar",
+   "Kunngeqarfik Danmarki",
+   "Realm of Denmark"
+  ],
+  "fx": "كوبنهاغن"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3561",
+  "en": "Algiers",
+  "ans_id": "Q262",
+  "answers": [
+   "Algeria",
+   "Djazaïr",
+   "Dzayer",
+   "People's Democratic Republic of Algeria"
+  ],
+  "fx": "الجزائر"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q269",
+  "en": "Tashkent",
+  "ans_id": "Q265",
+  "answers": [
+   "Republic of Uzbekistan",
+   "Uzbekistan"
+  ],
+  "fx": "طشقند"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1844",
+  "en": "Vaduz",
+  "ans_id": "Q347",
+  "answers": [
+   "Liechtenstein",
+   "Principality of Liechtenstein"
+  ],
+  "fx": "فادوتس"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3882",
+  "en": "Manama",
+  "ans_id": "Q398",
+  "answers": [
+   "Bahrain",
+   "Bahrein Islands",
+   "Dawlat al-Bahrain",
+   "ISO 3166-1:BH",
+   "Kingdom of Bahrain",
+   "Mamlakat al-Baḥrayn"
+  ],
+  "fx": "المنامة"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1953",
+  "en": "Yerevan",
+  "ans_id": "Q399",
+  "answers": [
+   "Armenia",
+   "Hayastani Hanrapetut’yun",
+   "Republic of Armenia",
+   "Հայաստան"
+  ],
+  "fx": "يريفان"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3711",
+  "en": "Belgrade",
+  "ans_id": "Q403",
+  "answers": [
+   "Republic of Serbia",
+   "Serbia"
+  ],
+  "fx": "بلغراد"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3114",
+  "en": "Canberra",
+  "ans_id": "Q408",
+  "answers": [
+   "'Straya",
+   "Aussieland",
+   "Australia",
+   "Commonwealth of Australia",
+   "Down Under",
+   "New Holland",
+   "New Hollandia",
+   "Nova Hollandia",
+   "Stralia",
+   "Straya",
+   "Stria",
+   "The Commonwealth of Australia"
+  ],
+  "fx": "كانبرا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1486",
+  "en": "Buenos Aires",
+  "ans_id": "Q414",
+  "answers": [
+   "Argentina",
+   "Argentine Republic",
+   "Republic of Argentina",
+   "Republica Argentina"
+  ],
+  "fx": "بوينس آيرس"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q2868",
+  "en": "Lima",
+  "ans_id": "Q419",
+  "answers": [
+   "Peru",
+   "Republic of Peru",
+   "Republica del Peru"
+  ],
+  "fx": "ليما"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q18808",
+  "en": "Pyongyang",
+  "ans_id": "Q423",
+  "answers": [
+   "DPR Korea",
+   "DPRK",
+   "Democratic People's Republic of Korea",
+   "N. Korea",
+   "North Korea"
+  ],
+  "fx": "بيونغيانغ"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1850",
+  "en": "Phnom Penh",
+  "ans_id": "Q424",
+  "answers": [
+   "Cambodia",
+   "Camboya",
+   "Campuchia",
+   "Kambodzha",
+   "Kamboja",
+   "Kampuchea",
+   "Kingdom of Cambodia"
+  ],
+  "fx": "بنوم بنه"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q9310",
+  "en": "Dili",
+  "ans_id": "Q574",
+  "answers": [
+   "Democratic Republic of Timor-Leste",
+   "East Timor",
+   "Timor-Leste"
+  ],
+  "fx": "ديلي"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3659",
+  "en": "N'Djamena",
+  "ans_id": "Q657",
+  "answers": [
+   "Chad",
+   "Republic of Chad"
+  ],
+  "fx": "انجمينا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q23661",
+  "en": "Wellington",
+  "ans_id": "Q664",
+  "answers": [
+   "Aotearoa New Zealand",
+   "Dominion of New Zealand",
+   "New Zealand"
+  ],
+  "fx": "ويلينغتون"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q987",
+  "en": "New Delhi",
+  "ans_id": "Q668",
+  "answers": [
+   "Al Hind",
+   "Bharat Ganarajya",
+   "Bharata",
+   "Bharatvarsh",
+   "Hindoostan",
+   "Hindustan",
+   "India",
+   "Indostan",
+   "Republic of India",
+   "Tenjiku",
+   "Tianzhu"
+  ],
+  "fx": "نيو دلهي"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q34126",
+  "en": "Funafuti",
+  "ans_id": "Q672",
+  "answers": [
+   "Ellice Islands",
+   "Tuvalu"
+  ],
+  "fx": "فونافوتي"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q38834",
+  "en": "Nukuʻalofa",
+  "ans_id": "Q678",
+  "answers": [
+   "Friendly Islands",
+   "Kingdom of Tonga",
+   "Tonga",
+   "Tonga Islands"
+  ],
+  "fx": "نوكو ألوفا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q36260",
+  "en": "Apia",
+  "ans_id": "Q683",
+  "answers": [
+   "Independent State of Samoa",
+   "Samoa",
+   "Western Samoa"
+  ],
+  "fx": "أبيا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q40921",
+  "en": "Honiara",
+  "ans_id": "Q685",
+  "answers": [
+   "Solomon Islands",
+   "the Solomon Islands"
+  ],
+  "fx": "هونيارا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q37806",
+  "en": "Port Vila",
+  "ans_id": "Q686",
+  "answers": [
+   "Republic of Vanuatu",
+   "Vanuatu"
+  ],
+  "fx": "بورت فيلا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q36526",
+  "en": "Port Moresby",
+  "ans_id": "Q691",
+  "answers": [
+   "Independent State of Papua New Guinea",
+   "Papua New Guinea"
+  ],
+  "fx": "بورت مورسبي"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q515229",
+  "en": "Ngerulmud",
+  "ans_id": "Q695",
+  "answers": [
+   "Belau",
+   "Palau",
+   "Peeloo",
+   "Pelew",
+   "Pelew islands",
+   "Pellew",
+   "Republic of Belau",
+   "Republic of Palau"
+  ],
+  "fx": "نغيرولمود"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q31026",
+  "en": "Yaren",
+  "ans_id": "Q697",
+  "answers": [
+   "Naoero",
+   "Nauru",
+   "Pleasant Island",
+   "Republic of Naoero",
+   "Republic of Nauru"
+  ],
+  "fx": "ضاحية يارين"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q42751",
+  "en": "Palikir",
+  "ans_id": "Q702",
+  "answers": [
+   "Fed. Sts. Micronesia",
+   "Fed. Sts. of Micronesia",
+   "Federated States of Micronesia",
+   "Federated States of Micronesia, FSM",
+   "Micronesia"
+  ],
+  "fx": "باليكير"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q12919",
+  "en": "Majuro",
+  "ans_id": "Q709",
+  "answers": [
+   "Marshall Islands",
+   "Republic of the Marshall Islands"
+  ],
+  "fx": "ماجورو"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q131233",
+  "en": "South Tarawa",
+  "ans_id": "Q710",
+  "answers": [
+   "Kiribati",
+   "Republic of Kiribati"
+  ],
+  "fx": "جنوب تاراوا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q23430",
+  "en": "Ulaanbaatar",
+  "ans_id": "Q711",
+  "answers": [
+   "Mongol State",
+   "Mongolia",
+   "State of Mongolia"
+  ],
+  "fx": "أولان باتور"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q38807",
+  "en": "Suva",
+  "ans_id": "Q712",
+  "answers": [
+   "Fiji",
+   "Fijī",
+   "Fijī Gaṇarājya",
+   "Matanitu Tugalala o Viti",
+   "Republic of Fiji",
+   "Republic of the Fiji Islands",
+   "Viti"
+  ],
+  "fx": "سوفا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1533",
+  "en": "Caracas",
+  "ans_id": "Q717",
+  "answers": [
+   "BR Venezuela",
+   "Bolivarian Republic of Venezuela",
+   "Republic of Venezuela",
+   "Venezuela"
+  ],
+  "fx": "كراكاس"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3001",
+  "en": "Paramaribo",
+  "ans_id": "Q730",
+  "answers": [
+   "Dutch Guiana",
+   "Republic of Surinam",
+   "Republic of Suriname",
+   "Surinam",
+   "Suriname",
+   "Surrinam"
+  ],
+  "fx": "باراماريبو"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q2933",
+  "en": "Asunción",
+  "ans_id": "Q733",
+  "answers": [
+   "Heart of South America",
+   "Paraguay",
+   "Republic of Paraguay"
+  ],
+  "fx": "أسونسيون"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q10717",
+  "en": "Georgetown, Guyana",
+  "ans_id": "Q734",
+  "answers": [
+   "Co-operative Republic of Guyana",
+   "Guyana",
+   "Republic of Guyana"
+  ],
+  "fx": "جورج تاون"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q2900",
+  "en": "Quito",
+  "ans_id": "Q736",
+  "answers": [
+   "Ecuador",
+   "Republic of Ecuador",
+   "Republic of Equator",
+   "Republic of the Equator",
+   "The Ecuadorian State"
+  ],
+  "fx": "كيتو"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1930",
+  "en": "Ottawa",
+  "ans_id": "Q16",
+  "answers": [
+   "Canada"
+  ],
+  "fx": "أوتاوا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q585",
+  "en": "Oslo",
+  "ans_id": "Q20",
+  "answers": [
+   "Kingdom of Norway",
+   "Norway"
+  ],
+  "fx": "أوسلو"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1761",
+  "en": "Dublin",
+  "ans_id": "Q27",
+  "answers": [
+   "Ireland",
+   "Irish Republic",
+   "Republic of Ireland",
+   "Southern Ireland"
+  ],
+  "fx": "دبلن"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1781",
+  "en": "Budapest",
+  "ans_id": "Q28",
+  "answers": [
+   "Hungary"
+  ],
+  "fx": "بودابست"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q2807",
+  "en": "Madrid",
+  "ans_id": "Q29",
+  "answers": [
+   "Kingdom of Spain",
+   "Spain"
+  ],
+  "fx": "مدريد"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q61",
+  "en": "Washington, D.C.",
+  "ans_id": "Q30",
+  "answers": [
+   "'Murica",
+   "Merica",
+   "Murica",
+   "U. S.",
+   "U. S. A.",
+   "U.S. of America",
+   "US of A",
+   "US of America",
+   "United States",
+   "United States of America",
+   "the States",
+   "the U.S.",
+   "the U.S. of A",
+   "the U.S. of America",
+   "the U.S.A.",
+   "the US",
+   "the US of A",
+   "the US of America",
+   "the USA",
+   "the United States",
+   "the United States of America"
+  ],
+  "fx": "واشنطن العاصمة"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q239",
+  "en": "City of Brussels",
+  "ans_id": "Q31",
+  "answers": [
+   "Belgium",
+   "Kingdom of Belgium"
+  ],
+  "fx": "مدينة بروكسل"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1842",
+  "en": "Luxembourg City",
+  "ans_id": "Q32",
+  "answers": [
+   "Grand Duchy of Luxembourg",
+   "Luxembourg"
+  ],
+  "fx": "لوكسمبورغ"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1754",
+  "en": "Stockholm",
+  "ans_id": "Q34",
+  "answers": [
+   "Kingdom of Sweden",
+   "Sweden",
+   "Swedish Kingdom"
+  ],
+  "fx": "ستوكهولم"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q216",
+  "en": "Vilnius",
+  "ans_id": "Q37",
+  "answers": [
+   "Lithuania",
+   "Republic of Lithuania"
+  ],
+  "fx": "فيلنيوس"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q70",
+  "en": "Bern",
+  "ans_id": "Q39",
+  "answers": [
+   "Confoederatio Helvetica",
+   "Swiss",
+   "Swiss Confederation",
+   "Switzerland"
+  ],
+  "fx": "برن"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3640",
+  "en": "Ankara",
+  "ans_id": "Q43",
+  "answers": [
+   "Republic of Turkey",
+   "Republic of Türkiye",
+   "Turkey"
+  ],
+  "fx": "أنقرة"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q597",
+  "en": "Lisbon",
+  "ans_id": "Q45",
+  "answers": [
+   "Portugal",
+   "Portuguese Republic"
+  ],
+  "fx": "لشبونة"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3870",
+  "en": "Nairobi",
+  "ans_id": "Q114",
+  "answers": [
+   "Kenya",
+   "Republic of Kenya"
+  ],
+  "fx": "نيروبي"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3624",
+  "en": "Addis Ababa",
+  "ans_id": "Q115",
+  "answers": [
+   "Ethiopia",
+   "Federal Democratic Republic of Ethiopia"
+  ],
+  "fx": "أديس أبابا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3761",
+  "en": "Accra",
+  "ans_id": "Q117",
+  "answers": [
+   "Ghana"
+  ],
+  "fx": "أكرا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q2844",
+  "en": "Brasília",
+  "ans_id": "Q155",
+  "answers": [
+   "Brazil",
+   "Federative Republic of Brazil"
+  ],
+  "fx": "برازيليا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q649",
+  "en": "Moscow",
+  "ans_id": "Q159",
+  "answers": [
+   "Russia",
+   "Russian Federation"
+  ],
+  "fx": "موسكو"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q2280",
+  "en": "Minsk",
+  "ans_id": "Q184",
+  "answers": [
+   "Belarus",
+   "Belorussia",
+   "Bielaruś",
+   "Bielorussia",
+   "Byeloruss",
+   "Byelorussia",
+   "Republic of Belarus",
+   "Respublika Belarus'",
+   "Respublika Bielaruś",
+   "White Russia",
+   "White Ruthenia"
+  ],
+  "fx": "مينسك"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1764",
+  "en": "Reykjavík",
+  "ans_id": "Q189",
+  "answers": [
+   "Iceland",
+   "Icelandic republic",
+   "Isl.",
+   "Republic of Iceland",
+   "Ysland"
+  ],
+  "fx": "ريكيافيك"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1770",
+  "en": "Tallinn",
+  "ans_id": "Q191",
+  "answers": [
+   "Eesti Vabariik",
+   "Estland",
+   "Estonia",
+   "Republic of Estonia"
+  ],
+  "fx": "تالين"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1773",
+  "en": "Riga",
+  "ans_id": "Q211",
+  "answers": [
+   "Latveja",
+   "Latvejas Republika",
+   "Latvia",
+   "Latvian Republic",
+   "Latvija",
+   "Latvijas Republika",
+   "Leţmо̄",
+   "Leţmо̄ Vabāmо̄",
+   "Republic of Latvia"
+  ],
+  "fx": "ريغا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1899",
+  "en": "Kyiv",
+  "ans_id": "Q212",
+  "answers": [
+   "Ukr.",
+   "Ukraine",
+   "Ukrainia",
+   "Ukraïna"
+  ],
+  "fx": "كييف"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1085",
+  "en": "Prague",
+  "ans_id": "Q213",
+  "answers": [
+   "Czech Republic",
+   "Czechia",
+   "the Czech Republic"
+  ],
+  "fx": "براغ"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1780",
+  "en": "Bratislava",
+  "ans_id": "Q214",
+  "answers": [
+   "Slovak Republic",
+   "Slovakia"
+  ],
+  "fx": "براتيسلافا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q437",
+  "en": "Ljubljana",
+  "ans_id": "Q215",
+  "answers": [
+   "Republic of Slovenia",
+   "Slovenia",
+   "Slovenija"
+  ],
+  "fx": "ليوبليانا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q21197",
+  "en": "Chișinău",
+  "ans_id": "Q217",
+  "answers": [
+   "Moldova",
+   "Republic of Moldova"
+  ],
+  "fx": "كيشيناو"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q19660",
+  "en": "Bucharest",
+  "ans_id": "Q218",
+  "answers": [
+   "Romania",
+   "Roumania",
+   "Rumania"
+  ],
+  "fx": "بوخارست"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q384",
+  "en": "Skopje",
+  "ans_id": "Q221",
+  "answers": [
+   "FYR Macedonia",
+   "Former Yugoslav Republic of Macedonia",
+   "Macedonia",
+   "Makedonia",
+   "North Macedonia",
+   "Republic of Macedonia",
+   "Republic of North Macedonia"
+  ],
+  "fx": "إسكوبية"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q19689",
+  "en": "Tirana",
+  "ans_id": "Q222",
+  "answers": [
+   "Albania",
+   "People's Republic of Albania",
+   "People's Socialist Republic of Albania",
+   "Republic of Albania",
+   "Republika Popullore Socialiste e Shqiperise",
+   "Republika Popullore e Shqiperise",
+   "Shqipërisë"
+  ],
+  "fx": "تيرانا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1435",
+  "en": "Zagreb",
+  "ans_id": "Q224",
+  "answers": [
+   "Croatia",
+   "Republic of Croatia"
+  ],
+  "fx": "زغرب"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q11194",
+  "en": "Sarajevo",
+  "ans_id": "Q225",
+  "answers": [
+   "Bosnia & Herzegovina",
+   "Bosnia and Hercegovina",
+   "Bosnia and Herzegovina",
+   "Bosnia-Herzegovina"
+  ],
+  "fx": "سراييفو"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q9248",
+  "en": "Baku",
+  "ans_id": "Q227",
+  "answers": [
+   "Azerbaijan",
+   "Republic of Azerbaijan"
+  ],
+  "fx": "باكو"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1863",
+  "en": "Andorra la Vella",
+  "ans_id": "Q228",
+  "answers": [
+   "Andorra",
+   "Principality of Andorra",
+   "Principality of the Valleys of Andorra"
+  ],
+  "fx": "أندورا لا فيلا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3856",
+  "en": "Nicosia",
+  "ans_id": "Q229",
+  "answers": [
+   "Cyprus",
+   "Greek Administration of Southern Cyprus",
+   "Greek Cypriot State",
+   "Republic of Cyprus"
+  ],
+  "fx": "نيقوسيا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q994",
+  "en": "Tbilisi",
+  "ans_id": "Q230",
+  "answers": [
+   "Georgia",
+   "Georgia (Sakartvelo)",
+   "Georgia (country)",
+   "Republic of Georgia",
+   "Sakartvelo"
+  ],
+  "fx": "تبليسي"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1520",
+  "en": "Astana",
+  "ans_id": "Q232",
+  "answers": [
+   "Kazakhstan",
+   "Republic of Kazakhstan",
+   "Republic of Qazaqstan"
+  ],
+  "fx": "آستانا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q23800",
+  "en": "Valletta",
+  "ans_id": "Q233",
+  "answers": [
+   "Malta",
+   "Republic of Malta"
+  ],
+  "fx": "فاليتا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q235",
+  "en": "Monaco",
+  "ans_id": "Q235",
+  "answers": [
+   "Fort-Hercule",
+   "Monaco",
+   "Mùnegu",
+   "Principality and Diocese of Monaco",
+   "Principality of Monaco",
+   "Principato di Monaco",
+   "Principatu de Mu̍negu",
+   "Principauté de Monaco",
+   "Prinçipatu de Mùnegu"
+  ],
+  "fx": "موناكو"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q23564",
+  "en": "Podgorica",
+  "ans_id": "Q236",
+  "answers": [
+   "Cernogoria",
+   "Montenegro",
+   "Republic of Montenegro"
+  ],
+  "fx": "بودغوريتسا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q237",
+  "en": "Vatican City",
+  "ans_id": "Q237",
+  "answers": [
+   "Città del Vaticano",
+   "Holy See",
+   "Papal State",
+   "State of Vatican City",
+   "Stato della Città del Vaticano",
+   "Status Civitatis Vaticanae",
+   "The Vatican",
+   "Vatican",
+   "Vatican City",
+   "Vatican City State"
+  ],
+  "fx": "الفاتيكان"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1848",
+  "en": "City of San Marino",
+  "ans_id": "Q238",
+  "answers": [
+   "Most Serene Republic of San Marino",
+   "San Marino"
+  ],
+  "fx": "مدينة سان مارينو"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1563",
+  "en": "Havana",
+  "ans_id": "Q241",
+  "answers": [
+   "Cuba",
+   "Republic of Cuba"
+  ],
+  "fx": "هافانا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3043",
+  "en": "Belmopan",
+  "ans_id": "Q242",
+  "answers": [
+   "Belize"
+  ],
+  "fx": "بلموبان"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3881",
+  "en": "Lusaka",
+  "ans_id": "Q953",
+  "answers": [
+   "Republic of Zambia",
+   "Zambia"
+  ],
+  "fx": "لوساكا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1947",
+  "en": "Juba",
+  "ans_id": "Q958",
+  "answers": [
+   "Republic of South Sudan",
+   "South Sudan",
+   "Southern Sudan"
+  ],
+  "fx": "جوبا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3799",
+  "en": "Porto-Novo",
+  "ans_id": "Q962",
+  "answers": [
+   "Benin",
+   "Republic of Benin"
+  ],
+  "fx": "بورتو نوفو"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3919",
+  "en": "Gaborone",
+  "ans_id": "Q963",
+  "answers": [
+   "Botswana",
+   "Lefatshe la Botswana",
+   "Republic of Botswana"
+  ],
+  "fx": "غابورون"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3777",
+  "en": "Ouagadougou",
+  "ans_id": "Q965",
+  "answers": [
+   "Burkina Faso",
+   "Republic of Burkina Faso",
+   "Republic of Upper Volta (-1984)"
+  ],
+  "fx": "واغادوغو"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q167551",
+  "en": "Gitega",
+  "ans_id": "Q967",
+  "answers": [
+   "Burundi",
+   "Gouvernement du Burundi",
+   "Republic of Burundi",
+   "Republika y'Uburundi"
+  ],
+  "fx": "غيتيغا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3901",
+  "en": "Moroni, Comoros",
+  "ans_id": "Q970",
+  "answers": [
+   "Comoros",
+   "Juzur al-Qamar",
+   "Juzur al-Qumur",
+   "Massiwa ya komori",
+   "Udzima wa Komori",
+   "Union des Comores",
+   "Union of the Comoros",
+   "al-Ittiḥād al-Qumurī",
+   "ouvoimoja wakomori",
+   "the Comoros"
+  ],
+  "fx": "موروني"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3703",
+  "en": "Bamako",
+  "ans_id": "Q912",
+  "answers": [
+   "Mali",
+   "Republic of Mali"
+  ],
+  "fx": "باماكو"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3897",
+  "en": "Luanda",
+  "ans_id": "Q916",
+  "answers": [
+   "Angola",
+   "Ngola",
+   "Republic of Angola"
+  ],
+  "fx": "لواندا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q9270",
+  "en": "Thimphu",
+  "ans_id": "Q917",
+  "answers": [
+   "Bhutan",
+   "Kingdom of Bhutan"
+  ],
+  "fx": "تيمفو"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q9279",
+  "en": "Bandar Seri Begawan",
+  "ans_id": "Q921",
+  "answers": [
+   "Brunei",
+   "Nation of Brunei, the Abode of Peace",
+   "Negara Brunei Darussalam"
+  ],
+  "fx": "بندر سري بكاوان"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3866",
+  "en": "Dodoma",
+  "ans_id": "Q924",
+  "answers": [
+   "Tanzania",
+   "Tanzania, United Republic of",
+   "United Republic of Tanganyika and Zanzibar",
+   "United Republic of Tanzania"
+  ],
+  "fx": "دودوما"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3832",
+  "en": "Bangui",
+  "ans_id": "Q929",
+  "answers": [
+   "Central Africa",
+   "Central African Republic"
+  ],
+  "fx": "بنغي"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3792",
+  "en": "Lomé",
+  "ans_id": "Q945",
+  "answers": [
+   "Togo",
+   "Togolese Republic"
+  ],
+  "fx": "لومي"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3572",
+  "en": "Tunis",
+  "ans_id": "Q948",
+  "answers": [
+   "Republic of Tunisia",
+   "Tunisia",
+   "Tunisian Republic"
+  ],
+  "fx": "تونس"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3921",
+  "en": "Harare",
+  "ans_id": "Q954",
+  "answers": [
+   "Republic of Zimbabwe",
+   "Rhodesia",
+   "Southern Rhodesia",
+   "Zimbabwe",
+   "Zimbabwe Rhodesia"
+  ],
+  "fx": "هراري"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3844",
+  "en": "Brazzaville",
+  "ans_id": "Q971",
+  "answers": [
+   "Congo (Brazzaville)",
+   "Congo Republic",
+   "Rep. Congo",
+   "Republic of Congo",
+   "Republic of the Congo",
+   "Republique du Congo",
+   "République du Congo"
+  ],
+  "fx": "برازافيل"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3838",
+  "en": "Kinshasa",
+  "ans_id": "Q974",
+  "answers": [
+   "Congo (Kinshasa)",
+   "D.R.C.",
+   "DR Congo",
+   "Dem. Rep. Congo",
+   "Dem. Republic of Congo",
+   "Dem. Republic of the Congo",
+   "Democratic Republic of Congo",
+   "Democratic Republic of the Congo"
+  ],
+  "fx": "كينشاسا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3604",
+  "en": "Djibouti City",
+  "ans_id": "Q977",
+  "answers": [
+   "Djibouti",
+   "Gabuuti",
+   "Jabuuti",
+   "Jībūtī",
+   "Republic of Djibouti"
+  ],
+  "fx": "جيبوتي"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1140136",
+  "en": "Ciudad de la Paz",
+  "ans_id": "Q983",
+  "answers": [
+   "Equatorial Guinea",
+   "Republic of Equatorial Guinea"
+  ],
+  "fx": "سيوداد دي لا باز"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3642",
+  "en": "Asmara",
+  "ans_id": "Q986",
+  "answers": [
+   "Eritrea",
+   "Ertrā",
+   "Iritriyā",
+   "State of Eritrea"
+  ],
+  "fx": "أسمرة"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3825",
+  "en": "Libreville",
+  "ans_id": "Q1000",
+  "answers": [
+   "Gabon",
+   "Gabonese Republic",
+   "Republique Gabonaise",
+   "République Gabonaise"
+  ],
+  "fx": "ليبرفيل"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3726",
+  "en": "Banjul",
+  "ans_id": "Q1005",
+  "answers": [
+   "Gambia",
+   "Islamic Republic of the Gambia",
+   "Republic of the Gambia",
+   "The Gambia"
+  ],
+  "fx": "بانجول"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3733",
+  "en": "Conakry",
+  "ans_id": "Q1006",
+  "answers": [
+   "Guinea",
+   "Guinea-Conakry",
+   "Republic of Guinea"
+  ],
+  "fx": "كوناكري"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3739",
+  "en": "Bissau",
+  "ans_id": "Q1007",
+  "answers": [
+   "Guinea-Bissau",
+   "Republic of Guinea-Bissau"
+  ],
+  "fx": "بيساو"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3768",
+  "en": "Yamoussoukro",
+  "ans_id": "Q1008",
+  "answers": [
+   "Cote Ivoire",
+   "Cote d'Ivoire",
+   "Cote d'lvoire",
+   "Cote-d'Ivoire",
+   "Côte-d'Ivoire",
+   "Ivory Coast",
+   "Republic of Cote d'Ivoire",
+   "Republic of Côte d'Ivoire",
+   "Republic of Ivory Coast",
+   "Republic of the Ivory Coast",
+   "The Ivory Coast"
+  ],
+  "fx": "ياموسوكرو"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3808",
+  "en": "Yaoundé",
+  "ans_id": "Q1009",
+  "answers": [
+   "Cameroon",
+   "Republic of Cameroon"
+  ],
+  "fx": "ياوندي"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3751",
+  "en": "Praia",
+  "ans_id": "Q1011",
+  "answers": [
+   "Cape Verde",
+   "Cape Verde Islands",
+   "Republic of Cabo Verde",
+   "Republic of Cape Verde"
+  ],
+  "fx": "برايا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3909",
+  "en": "Maseru",
+  "ans_id": "Q1013",
+  "answers": [
+   "Kingdom of Lesotho",
+   "Lesotho",
+   "The Mountain Kingdom"
+  ],
+  "fx": "ماسيرو"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3748",
+  "en": "Monrovia",
+  "ans_id": "Q1014",
+  "answers": [
+   "Liber",
+   "Liberia",
+   "Republic of Liberia"
+  ],
+  "fx": "مونروفيا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3579",
+  "en": "Tripoli, Libya",
+  "ans_id": "Q1016",
+  "answers": [
+   "Libya",
+   "State of Libya"
+  ],
+  "fx": "طرابلس"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3915",
+  "en": "Antananarivo",
+  "ans_id": "Q1019",
+  "answers": [
+   "Madagascar",
+   "Malagascar",
+   "Malagaskar",
+   "Republic of Madagascar"
+  ],
+  "fx": "أنتاناناريفو"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3876",
+  "en": "Lilongwe",
+  "ans_id": "Q1020",
+  "answers": [
+   "Malawi",
+   "Republic of Malawi"
+  ],
+  "fx": "ليلونغوي"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3688",
+  "en": "Nouakchott",
+  "ans_id": "Q1025",
+  "answers": [
+   "Agawej",
+   "Gannaar",
+   "Gànnaar",
+   "Islamic Republic of Mauritania",
+   "Mauretania",
+   "Mauritania",
+   "Moritani",
+   "Muritanya",
+   "Murutaane"
+  ],
+  "fx": "نواكشوط"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3929",
+  "en": "Port Louis",
+  "ans_id": "Q1027",
+  "answers": [
+   "Maurice",
+   "Mauritius",
+   "Moris",
+   "Republic of Mauritius"
+  ],
+  "fx": "بورت لويس"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3551",
+  "en": "Rabat",
+  "ans_id": "Q1028",
+  "answers": [
+   "Kingdom of Morocco",
+   "Lmaġrib",
+   "Maroc",
+   "Marocco",
+   "Morocco",
+   "al-Maġrib"
+  ],
+  "fx": "الرباط"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3889",
+  "en": "Maputo",
+  "ans_id": "Q1029",
+  "answers": [
+   "Mozambique",
+   "Moçambique",
+   "Republic of Mozambique",
+   "República de Moçambique"
+  ],
+  "fx": "مابوتو"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3935",
+  "en": "Windhoek",
+  "ans_id": "Q1030",
+  "answers": [
+   "Namibia",
+   "Republic of Namibia"
+  ],
+  "fx": "ويندهوك"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3674",
+  "en": "Niamey",
+  "ans_id": "Q1032",
+  "answers": [
+   "Niger",
+   "Republic Niger",
+   "Republic of Niger",
+   "Republic of the Niger",
+   "The Niger"
+  ],
+  "fx": "نيامي"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3787",
+  "en": "Abuja",
+  "ans_id": "Q1033",
+  "answers": [
+   "Federal Republic of Nigeria",
+   "Naija",
+   "Nigeria"
+  ],
+  "fx": "أبوجا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3894",
+  "en": "Kampala",
+  "ans_id": "Q1036",
+  "answers": [
+   "+256",
+   "Ouganda",
+   "Pearl of Africa",
+   "Republic of Uganda",
+   "The Republic of Uganda",
+   "Uganda",
+   "Ugandah"
+  ],
+  "fx": "كامبالا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3859",
+  "en": "Kigali",
+  "ans_id": "Q1037",
+  "answers": [
+   "Republic of Rwanda",
+   "Rwanda",
+   "The Land of a Thousand Hills"
+  ],
+  "fx": "كيغالي"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3932",
+  "en": "São Tomé",
+  "ans_id": "Q1039",
+  "answers": [
+   "Democratic Republic of São Tomé and Príncipe",
+   "Sao Tome & Principe",
+   "Sao Tome and Principe",
+   "São Tomé and Príncipe",
+   "São Tomé og Príncipe"
+  ],
+  "fx": "ساو تومي"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3718",
+  "en": "Dakar",
+  "ans_id": "Q1041",
+  "answers": [
+   "Republic of Senegal",
+   "Senegal"
+  ],
+  "fx": "دكار"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3940",
+  "en": "Victoria, Seychelles",
+  "ans_id": "Q1042",
+  "answers": [
+   "Republic of Seychelles",
+   "Seychelles"
+  ],
+  "fx": "فكتوريا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3780",
+  "en": "Freetown",
+  "ans_id": "Q1044",
+  "answers": [
+   "Republic of Sierra Leone",
+   "Sierra Leone"
+  ],
+  "fx": "فريتاون"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q2449",
+  "en": "Mogadishu",
+  "ans_id": "Q1045",
+  "answers": [
+   "Federal Republic of Somalia",
+   "Somalia"
+  ],
+  "fx": "مقديشو"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1963",
+  "en": "Khartoum",
+  "ans_id": "Q1049",
+  "answers": [
+   "North Sudan",
+   "Republic of Sudan",
+   "Republic of the Sudan",
+   "Soudan",
+   "Sudan",
+   "al-Sudan",
+   "as-Sudan",
+   "as-Sūdān",
+   "the Sudan"
+  ],
+  "fx": "الخرطوم"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q25270",
+  "en": "Pristina",
+  "ans_id": "Q1246",
+  "answers": [
+   "Kosovo",
+   "Republic of Kosovo"
+  ],
+  "fx": "برشتينا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q2841",
+  "en": "Bogotá",
+  "ans_id": "Q739",
+  "answers": [
+   "Colombia",
+   "Colombiá",
+   "Republic of Colombia",
+   "The Republic of Colombia"
+  ],
+  "fx": "بوغوتا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q39178",
+  "en": "Port of Spain",
+  "ans_id": "Q754",
+  "answers": [
+   "Republic of Trinidad and Tobago",
+   "Trinidad & Tobago",
+   "Trinidad and Tobago"
+  ],
+  "fx": "بورت أوف سبين"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q41474",
+  "en": "Kingstown",
+  "ans_id": "Q757",
+  "answers": [
+   "Saint Vincent",
+   "Saint Vincent and the Grenadines",
+   "St Vincent",
+   "St Vincent and the Grenadines",
+   "St. Vincent",
+   "St. Vincent and the Grenadines"
+  ],
+  "fx": "كينغستاون"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q41699",
+  "en": "Castries",
+  "ans_id": "Q760",
+  "answers": [
+   "Hewanorra",
+   "Iyonola",
+   "Saint Lucia",
+   "St Lucia",
+   "St. Lucia"
+  ],
+  "fx": "كاستريس"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q41295",
+  "en": "Basseterre",
+  "ans_id": "Q763",
+  "answers": [
+   "Federation of Saint Christopher and Nevis",
+   "Federation of Saint Kitts and Nevis",
+   "Kitts & Nevis",
+   "Kitts and Nevis",
+   "Saint Christopher and Nevis",
+   "Saint Kitts and Nevis",
+   "St Kitts & Nevis",
+   "St Kitts and Nevis",
+   "St. Kitts & Nevis",
+   "St. Kitts and Nevis"
+  ],
+  "fx": "باستير"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q34692",
+  "en": "Kingston, Jamaica",
+  "ans_id": "Q766",
+  "answers": [
+   "Commonwealth of Jamaica",
+   "Jamaica"
+  ],
+  "fx": "كينغستون"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q41547",
+  "en": "St. George's, Grenada",
+  "ans_id": "Q769",
+  "answers": [
+   "Grenada"
+  ],
+  "fx": "سانت جورجز"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1555",
+  "en": "Guatemala City",
+  "ans_id": "Q774",
+  "answers": [
+   "Guatemala",
+   "Republic of Guatemala"
+  ],
+  "fx": "غواتيمالا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q2467",
+  "en": "Nassau, Bahamas",
+  "ans_id": "Q778",
+  "answers": [
+   "Bahama Islands",
+   "Bahamas",
+   "Bahamas, The",
+   "Commonwealth of The Bahamas",
+   "Commonwealth of the Bahamas",
+   "The Bahamas"
+  ],
+  "fx": "ناساو"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q36262",
+  "en": "St. John's, Antigua and Barbuda",
+  "ans_id": "Q781",
+  "answers": [
+   "Antigua & Barbuda",
+   "Antigua and Barbuda",
+   "Antigua-Barbuda",
+   "Antigua–Barbuda"
+  ],
+  "fx": "سانت جونز"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3238",
+  "en": "Tegucigalpa",
+  "ans_id": "Q783",
+  "answers": [
+   "Honduran Republic",
+   "Honduras",
+   "Republic of Honduras"
+  ],
+  "fx": "تيغوسيغالبا"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q36281",
+  "en": "Roseau",
+  "ans_id": "Q784",
+  "answers": [
+   "Commonwealth of Dominica",
+   "Dominica",
+   "Island of Dominica",
+   "The Commonwealth of Dominica",
+   "Wai'tu kubuli",
+   "Wai‘tu kubuli"
+  ],
+  "fx": "روسو"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q34820",
+  "en": "Santo Domingo",
+  "ans_id": "Q786",
+  "answers": [
+   "DomRep",
+   "Dominican Republic",
+   "Dominicana",
+   "Republica Dominicana",
+   "República Dominicana"
+  ],
+  "fx": "سانتو دومينغو"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q34261",
+  "en": "Port-au-Prince",
+  "ans_id": "Q790",
+  "answers": [
+   "Ayiti",
+   "Haiti",
+   "Haitian Republic",
+   "Hayti",
+   "Republic of Haiti"
+  ],
+  "fx": "بورت أو برانس"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3110",
+  "en": "San Salvador",
+  "ans_id": "Q792",
+  "answers": [
+   "El Salvador",
+   "Republic of El Salvador",
+   "Salvador"
+  ],
+  "fx": "سان سلفادور"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1530",
+  "en": "Baghdad",
+  "ans_id": "Q796",
+  "answers": [
+   "Iraq",
+   "Republic of Iraq"
+  ],
+  "fx": "بغداد"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3070",
+  "en": "San José, Costa Rica",
+  "ans_id": "Q800",
+  "answers": [
+   "Costa Rica",
+   "Republic of Costa Rica"
+  ],
+  "fx": "سان خوسيه"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1218",
+  "en": "Jerusalem",
+  "ans_id": "Q801",
+  "answers": [
+   "Israel",
+   "State of Israel",
+   "Yisrael"
+  ],
+  "fx": "القدس"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3306",
+  "en": "Panama City",
+  "ans_id": "Q804",
+  "answers": [
+   "Panama",
+   "Republic of Panama"
+  ],
+  "fx": "بنما"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3805",
+  "en": "Amman",
+  "ans_id": "Q810",
+  "answers": [
+   "Giordania",
+   "Hashemite Kingdom of Jordan",
+   "ISO 3166-1:JO",
+   "Jordan",
+   "Kingdom of Jordan",
+   "State of Jordan",
+   "Yarden"
+  ],
+  "fx": "عمان"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q9361",
+  "en": "Bishkek",
+  "ans_id": "Q813",
+  "answers": [
+   "Kyrgyz Republic",
+   "Kyrgyzstan"
+  ],
+  "fx": "بيشكك"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q35178",
+  "en": "Kuwait City",
+  "ans_id": "Q817",
+  "answers": [
+   "Kuwait",
+   "State of Kuwait"
+  ],
+  "fx": "مدينة الكويت"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q9326",
+  "en": "Vientiane",
+  "ans_id": "Q819",
+  "answers": [
+   "Lao PDR",
+   "Lao People's Democratic Republic",
+   "Laos"
+  ],
+  "fx": "فيينتيان"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3820",
+  "en": "Beirut",
+  "ans_id": "Q822",
+  "answers": [
+   "Lebanese Republic",
+   "Lebanon",
+   "Lubnan",
+   "Republic of Lebanon",
+   "State of Lebanon"
+  ],
+  "fx": "بيروت"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q9347",
+  "en": "Malé",
+  "ans_id": "Q826",
+  "answers": [
+   "Maldives",
+   "Republic of Maldives"
+  ],
+  "fx": "ماليه"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q37400",
+  "en": "Naypyidaw",
+  "ans_id": "Q836",
+  "answers": [
+   "Birmania",
+   "Myanmar",
+   "Republic of the Union of Myanmar",
+   "Union of Burma"
+  ],
+  "fx": "نايبيداو"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3037",
+  "en": "Kathmandu",
+  "ans_id": "Q837",
+  "answers": [
+   "Bal-bo",
+   "Bal-po'i yul",
+   "Bal-yul",
+   "Balbo",
+   "Balpo",
+   "Balpo-yul",
+   "Federal Democratic Republic of Nepal",
+   "Naipala",
+   "Naipál",
+   "Naipála",
+   "Ne-pel",
+   "Necbal",
+   "Nehpal",
+   "Nei-pal",
+   "Nekbal",
+   "Nekpal",
+   "Nepal",
+   "Nepall",
+   "Nepaul",
+   "Nepál",
+   "Nercerri",
+   "Ni-po-lo",
+   "Ni-po-louo",
+   "Niepal",
+   "Nipal",
+   "Népaal",
+   "Népál",
+   "Pa-eul-pou",
+   "Pa-le-pou",
+   "Pa-lo-pou",
+   "Pai-pou",
+   "Palpa",
+   "Palpou",
+   "Paï-pou"
+  ],
+  "fx": "كتمندو"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3826",
+  "en": "Muscat",
+  "ans_id": "Q842",
+  "answers": [
+   "Oman",
+   "Sultanate of Oman",
+   "Uman"
+  ],
+  "fx": "مسقط"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1362",
+  "en": "Islamabad",
+  "ans_id": "Q843",
+  "answers": [
+   "Hồi Quốc",
+   "Islamic Republic of Pakistan",
+   "Pakistan",
+   "Republic of Pakistan",
+   "Tây Hồi"
+  ],
+  "fx": "إسلام آباد"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3861",
+  "en": "Doha",
+  "ans_id": "Q846",
+  "answers": [
+   "Qatar",
+   "State of Qatar"
+  ],
+  "fx": "الدوحة"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3692",
+  "en": "Riyadh",
+  "ans_id": "Q851",
+  "answers": [
+   "Kingdom of Saudi Arabia",
+   "Saudi",
+   "Saudi Arabia"
+  ],
+  "fx": "الرياض"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q3766",
+  "en": "Damascus",
+  "ans_id": "Q858",
+  "answers": [
+   "Syria",
+   "Syrian Arab Republic",
+   "Sūriyā"
+  ],
+  "fx": "دمشق"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q9365",
+  "en": "Dushanbe",
+  "ans_id": "Q863",
+  "answers": [
+   "Republic of Tajikistan",
+   "Tajikistan"
+  ],
+  "fx": "دوشنبة"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1867",
+  "en": "Taipei",
+  "ans_id": "Q865",
+  "answers": [
+   "China, Republic of",
+   "Chinese Republic",
+   "Chinese Taipei",
+   "Chunghwa Minkuo",
+   "Chunghwa Minkwo",
+   "Free China",
+   "Nationalist China",
+   "Republic of China",
+   "Republic of China (Taiwan)",
+   "Taiwan",
+   "Taiwan ROC",
+   "The ROC"
+  ],
+  "fx": "تايبيه"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1861",
+  "en": "Bangkok",
+  "ans_id": "Q869",
+  "answers": [
+   "Kingdom of Siam",
+   "Kingdom of Thailand",
+   "Prathet Thai",
+   "Ratcha-anachak Thai",
+   "Thai",
+   "Thailand",
+   "The Kingdom of Siam",
+   "The Kingdom of Thailand"
+  ],
+  "fx": "بانكوك"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q23438",
+  "en": "Ashgabat",
+  "ans_id": "Q874",
+  "answers": [
+   "Turkmenia",
+   "Turkmenistan"
+  ],
+  "fx": "عشق آباد"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q1858",
+  "en": "Hanoi",
+  "ans_id": "Q881",
+  "answers": [
+   "Socialist Republic of Viet Nam",
+   "Vietnam"
+  ],
+  "fx": "هانوي"
+ },
+ {
+  "rel": "country",
+  "subj_id": "Q5838",
+  "en": "Kabul",
+  "ans_id": "Q889",
+  "answers": [
+   "Affghanistan",
+   "Affghanisthan",
+   "Affghaunistan",
+   "Afghania",
+   "Afghanistan",
+   "Afghanisthan",
+   "Afghaunistan",
+   "Afghaunistaun"
+  ],
+  "fx": "كابل"
+ }
+]

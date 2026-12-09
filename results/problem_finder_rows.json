@@ -1,0 +1,3026 @@
+[
+ {
+  "lang": "ar",
+  "y": "Dominican Republic",
+  "transfer": 0.0,
+  "n_swaps": 2,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Jordan",
+  "transfer": 1.0,
+  "n_swaps": 4,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Cambodia",
+  "transfer": 0.5,
+  "n_swaps": 6,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Central African Republic",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Botswana",
+  "transfer": 0.0,
+  "n_swaps": 9,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Namibia",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Iran",
+  "transfer": 1.0,
+  "n_swaps": 3,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Argentina",
+  "transfer": 1.0,
+  "n_swaps": 8,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Rwanda",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Switzerland",
+  "transfer": 1.0,
+  "n_swaps": 1,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Papua New Guinea",
+  "transfer": 0.0,
+  "n_swaps": 3,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Belgium",
+  "transfer": 1.0,
+  "n_swaps": 3,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Ethiopia",
+  "transfer": 0.6666666666666666,
+  "n_swaps": 3,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Estonia",
+  "transfer": 0.875,
+  "n_swaps": 8,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Bahrain",
+  "transfer": 0.6666666666666666,
+  "n_swaps": 3,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "South Korea",
+  "transfer": 0.75,
+  "n_swaps": 4,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Afghanistan",
+  "transfer": 0.6666666666666666,
+  "n_swaps": 6,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Nepal",
+  "transfer": 1.0,
+  "n_swaps": 5,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Uzbekistan",
+  "transfer": 1.0,
+  "n_swaps": 3,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Tonga",
+  "transfer": 0.0,
+  "n_swaps": 4,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Iceland",
+  "transfer": 1.0,
+  "n_swaps": 4,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Slovakia",
+  "transfer": 0.2,
+  "n_swaps": 5,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Azerbaijan",
+  "transfer": 0.0,
+  "n_swaps": 4,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Greece",
+  "transfer": 0.8888888888888888,
+  "n_swaps": 9,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Gabon",
+  "transfer": 1.0,
+  "n_swaps": 3,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Kingdom of the Netherlands",
+  "transfer": 1.0,
+  "n_swaps": 4,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Vietnam",
+  "transfer": 1.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Ecuador",
+  "transfer": 0.0,
+  "n_swaps": 3,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Indonesia",
+  "transfer": 1.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Republic of Ireland",
+  "transfer": 1.0,
+  "n_swaps": 3,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Saint Lucia",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Armenia",
+  "transfer": 1.0,
+  "n_swaps": 3,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Spain",
+  "transfer": 1.0,
+  "n_swaps": 6,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "The Gambia",
+  "transfer": 0.0,
+  "n_swaps": 5,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Venezuela",
+  "transfer": 1.0,
+  "n_swaps": 3,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Senegal",
+  "transfer": 0.0,
+  "n_swaps": 4,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "United States",
+  "transfer": 0.0,
+  "n_swaps": 4,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "China",
+  "transfer": 1.0,
+  "n_swaps": 3,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Germany",
+  "transfer": 1.0,
+  "n_swaps": 5,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Mozambique",
+  "transfer": 0.75,
+  "n_swaps": 4,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Australia",
+  "transfer": 1.0,
+  "n_swaps": 4,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Hungary",
+  "transfer": 0.0,
+  "n_swaps": 4,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Latvia",
+  "transfer": 0.0,
+  "n_swaps": 2,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Thailand",
+  "transfer": 0.6,
+  "n_swaps": 5,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Philippines",
+  "transfer": 1.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Trinidad and Tobago",
+  "transfer": 0.0,
+  "n_swaps": 6,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Belarus",
+  "transfer": 0.0,
+  "n_swaps": 2,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Bhutan",
+  "transfer": 0.0,
+  "n_swaps": 2,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Morocco",
+  "transfer": 0.3333333333333333,
+  "n_swaps": 3,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Fiji",
+  "transfer": 0.0,
+  "n_swaps": 3,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Malta",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Mongolia",
+  "transfer": 1.0,
+  "n_swaps": 7,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Mauritius",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Niger",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Samoa",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "North Macedonia",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Cyprus",
+  "transfer": 0.0,
+  "n_swaps": 3,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Italy",
+  "transfer": 1.0,
+  "n_swaps": 4,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Chad",
+  "transfer": 0.2,
+  "n_swaps": 5,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Nigeria",
+  "transfer": 0.5,
+  "n_swaps": 4,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Albania",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Pakistan",
+  "transfer": 1.0,
+  "n_swaps": 3,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Poland",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Saudi Arabia",
+  "transfer": 1.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Serbia",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Turkey",
+  "transfer": 1.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Jamaica",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "North Korea",
+  "transfer": 1.0,
+  "n_swaps": 1,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "El Salvador",
+  "transfer": 0.5,
+  "n_swaps": 2,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "Portugal",
+  "transfer": 1.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ar",
+  "y": "New Zealand",
+  "transfer": 1.0,
+  "n_swaps": 1,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Kenya",
+  "transfer": 0.0,
+  "n_swaps": 3,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Lithuania",
+  "transfer": 0.8571428571428571,
+  "n_swaps": 7,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Gabon",
+  "transfer": 0.0,
+  "n_swaps": 3,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Indonesia",
+  "transfer": 1.0,
+  "n_swaps": 3,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Czech Republic",
+  "transfer": 0.16666666666666666,
+  "n_swaps": 6,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Russia",
+  "transfer": 1.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "United Arab Emirates",
+  "transfer": 1.0,
+  "n_swaps": 1,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Papua New Guinea",
+  "transfer": 1.0,
+  "n_swaps": 3,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Algeria",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Dominican Republic",
+  "transfer": 0.0,
+  "n_swaps": 2,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Qatar",
+  "transfer": 0.0,
+  "n_swaps": 5,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Austria",
+  "transfer": 1.0,
+  "n_swaps": 8,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Croatia",
+  "transfer": 0.9,
+  "n_swaps": 10,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Mongolia",
+  "transfer": 0.0,
+  "n_swaps": 3,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Vietnam",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "North Macedonia",
+  "transfer": 1.0,
+  "n_swaps": 4,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Malta",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Namibia",
+  "transfer": 0.0,
+  "n_swaps": 2,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Chile",
+  "transfer": 1.0,
+  "n_swaps": 7,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Belgium",
+  "transfer": 1.0,
+  "n_swaps": 4,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "United Kingdom",
+  "transfer": 1.0,
+  "n_swaps": 5,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Ecuador",
+  "transfer": 0.0,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Rwanda",
+  "transfer": 1.0,
+  "n_swaps": 4,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Hungary",
+  "transfer": 1.0,
+  "n_swaps": 5,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Taiwan",
+  "transfer": 0.0,
+  "n_swaps": 7,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Australia",
+  "transfer": 1.0,
+  "n_swaps": 10,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Tonga",
+  "transfer": 1.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Albania",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Turkey",
+  "transfer": 1.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Chad",
+  "transfer": 1.0,
+  "n_swaps": 6,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Kazakhstan",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Cambodia",
+  "transfer": 1.0,
+  "n_swaps": 4,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Norway",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Thailand",
+  "transfer": 1.0,
+  "n_swaps": 7,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Armenia",
+  "transfer": 1.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "South Korea",
+  "transfer": 1.0,
+  "n_swaps": 4,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Moldova",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Iraq",
+  "transfer": 0.0,
+  "n_swaps": 3,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "The Gambia",
+  "transfer": 0.0,
+  "n_swaps": 4,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Senegal",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Guyana",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Morocco",
+  "transfer": 1.0,
+  "n_swaps": 6,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Iran",
+  "transfer": 0.0,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Serbia",
+  "transfer": 1.0,
+  "n_swaps": 5,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Italy",
+  "transfer": 1.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Nepal",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Finland",
+  "transfer": 1.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Solomon Islands",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "New Zealand",
+  "transfer": 1.0,
+  "n_swaps": 3,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Latvia",
+  "transfer": 1.0,
+  "n_swaps": 5,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Barbados",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Mozambique",
+  "transfer": 1.0,
+  "n_swaps": 3,
+  "shot3": false,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Republic of the Congo",
+  "transfer": 0.0,
+  "n_swaps": 4,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Lebanon",
+  "transfer": 1.0,
+  "n_swaps": 5,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Paraguay",
+  "transfer": 1.0,
+  "n_swaps": 4,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Afghanistan",
+  "transfer": 1.0,
+  "n_swaps": 3,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Botswana",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Syria",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Kosovo",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Nigeria",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Romania",
+  "transfer": 1.0,
+  "n_swaps": 3,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Greece",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "zh",
+  "y": "Belarus",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Chile",
+  "transfer": 0.16666666666666666,
+  "n_swaps": 6,
+  "shot3": false,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Venezuela",
+  "transfer": 0.0,
+  "n_swaps": 5,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Barbados",
+  "transfer": 0.0,
+  "n_swaps": 3,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Iceland",
+  "transfer": 1.0,
+  "n_swaps": 7,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Taiwan",
+  "transfer": 0.0,
+  "n_swaps": 2,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Slovakia",
+  "transfer": 0.0,
+  "n_swaps": 7,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Kenya",
+  "transfer": 1.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "United Kingdom",
+  "transfer": 1.0,
+  "n_swaps": 4,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Gabon",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Vietnam",
+  "transfer": 0.75,
+  "n_swaps": 4,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Italy",
+  "transfer": 1.0,
+  "n_swaps": 6,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Ghana",
+  "transfer": 0.0,
+  "n_swaps": 4,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Solomon Islands",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Saudi Arabia",
+  "transfer": 0.3333333333333333,
+  "n_swaps": 6,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Croatia",
+  "transfer": 0.0,
+  "n_swaps": 2,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Greece",
+  "transfer": 1.0,
+  "n_swaps": 9,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Kingdom of the Netherlands",
+  "transfer": 0.0,
+  "n_swaps": 5,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Namibia",
+  "transfer": 0.0,
+  "n_swaps": 2,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Albania",
+  "transfer": 1.0,
+  "n_swaps": 1,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Rwanda",
+  "transfer": 0.5,
+  "n_swaps": 4,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Haiti",
+  "transfer": 0.0,
+  "n_swaps": 4,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "India",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Malaysia",
+  "transfer": 0.0,
+  "n_swaps": 2,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Trinidad and Tobago",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Danish Realm",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Australia",
+  "transfer": 1.0,
+  "n_swaps": 6,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "United Arab Emirates",
+  "transfer": 0.0,
+  "n_swaps": 2,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Algeria",
+  "transfer": 0.0,
+  "n_swaps": 6,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Uzbekistan",
+  "transfer": 0.0,
+  "n_swaps": 2,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Paraguay",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Switzerland",
+  "transfer": 0.8,
+  "n_swaps": 5,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "South Korea",
+  "transfer": 1.0,
+  "n_swaps": 4,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Senegal",
+  "transfer": 1.0,
+  "n_swaps": 4,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Germany",
+  "transfer": 1.0,
+  "n_swaps": 6,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Austria",
+  "transfer": 1.0,
+  "n_swaps": 3,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Mauritius",
+  "transfer": 0.0,
+  "n_swaps": 2,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Syria",
+  "transfer": 1.0,
+  "n_swaps": 3,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Mozambique",
+  "transfer": 0.0,
+  "n_swaps": 2,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Serbia",
+  "transfer": 0.8333333333333334,
+  "n_swaps": 6,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Romania",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Papua New Guinea",
+  "transfer": 0.8333333333333334,
+  "n_swaps": 6,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Armenia",
+  "transfer": 0.0,
+  "n_swaps": 2,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Colombia",
+  "transfer": 1.0,
+  "n_swaps": 1,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "El Salvador",
+  "transfer": 1.0,
+  "n_swaps": 1,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Israel",
+  "transfer": 1.0,
+  "n_swaps": 4,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "The Gambia",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Angola",
+  "transfer": 0.0,
+  "n_swaps": 2,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Marshall Islands",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Thailand",
+  "transfer": 0.5,
+  "n_swaps": 6,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Cuba",
+  "transfer": 1.0,
+  "n_swaps": 4,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Norway",
+  "transfer": 1.0,
+  "n_swaps": 3,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Morocco",
+  "transfer": 0.0,
+  "n_swaps": 3,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Zambia",
+  "transfer": 0.0,
+  "n_swaps": 2,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Argentina",
+  "transfer": 0.0,
+  "n_swaps": 2,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Poland",
+  "transfer": 1.0,
+  "n_swaps": 5,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Finland",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Ecuador",
+  "transfer": 0.0,
+  "n_swaps": 4,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Afghanistan",
+  "transfer": 0.0,
+  "n_swaps": 4,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Spain",
+  "transfer": 1.0,
+  "n_swaps": 5,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Qatar",
+  "transfer": 0.0,
+  "n_swaps": 2,
+  "shot3": false,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Nigeria",
+  "transfer": 0.8,
+  "n_swaps": 5,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Mongolia",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Cambodia",
+  "transfer": 1.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Bhutan",
+  "transfer": 1.0,
+  "n_swaps": 1,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "ja",
+  "y": "Philippines",
+  "transfer": 1.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Rwanda",
+  "transfer": 1.0,
+  "n_swaps": 4,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Chile",
+  "transfer": 1.0,
+  "n_swaps": 5,
+  "shot3": true,
+  "shot0": true,
+  "same_name": true
+ },
+ {
+  "lang": "de",
+  "y": "Venezuela",
+  "transfer": 1.0,
+  "n_swaps": 3,
+  "shot3": true,
+  "shot0": true,
+  "same_name": true
+ },
+ {
+  "lang": "de",
+  "y": "United Arab Emirates",
+  "transfer": 1.0,
+  "n_swaps": 3,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Kingdom of the Netherlands",
+  "transfer": 0.6666666666666666,
+  "n_swaps": 6,
+  "shot3": false,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Albania",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "United Kingdom",
+  "transfer": 1.0,
+  "n_swaps": 3,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Vietnam",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": true,
+  "same_name": true
+ },
+ {
+  "lang": "de",
+  "y": "Slovakia",
+  "transfer": 0.0,
+  "n_swaps": 8,
+  "shot3": false,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Ghana",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": true,
+  "same_name": true
+ },
+ {
+  "lang": "de",
+  "y": "Italy",
+  "transfer": 1.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Gabon",
+  "transfer": 0.0,
+  "n_swaps": 2,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Algeria",
+  "transfer": 0.2,
+  "n_swaps": 5,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Croatia",
+  "transfer": 0.0,
+  "n_swaps": 3,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Greece",
+  "transfer": 0.5,
+  "n_swaps": 8,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Jordan",
+  "transfer": 0.0,
+  "n_swaps": 5,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Iceland",
+  "transfer": 0.0,
+  "n_swaps": 7,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Kenya",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Uzbekistan",
+  "transfer": 0.0,
+  "n_swaps": 2,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Russia",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Trinidad and Tobago",
+  "transfer": 1.0,
+  "n_swaps": 3,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "South Korea",
+  "transfer": 1.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Barbados",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": true,
+  "same_name": true
+ },
+ {
+  "lang": "de",
+  "y": "Solomon Islands",
+  "transfer": 0.0,
+  "n_swaps": 2,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Paraguay",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": true,
+  "same_name": true
+ },
+ {
+  "lang": "de",
+  "y": "Australia",
+  "transfer": 1.0,
+  "n_swaps": 5,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Afghanistan",
+  "transfer": 0.5,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": true,
+  "same_name": true
+ },
+ {
+  "lang": "de",
+  "y": "Armenia",
+  "transfer": 0.5,
+  "n_swaps": 4,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Mozambique",
+  "transfer": 0.0,
+  "n_swaps": 4,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Israel",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": false,
+  "shot0": false,
+  "same_name": true
+ },
+ {
+  "lang": "de",
+  "y": "Austria",
+  "transfer": 0.75,
+  "n_swaps": 4,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "South Sudan",
+  "transfer": 1.0,
+  "n_swaps": 3,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Senegal",
+  "transfer": 1.0,
+  "n_swaps": 6,
+  "shot3": true,
+  "shot0": true,
+  "same_name": true
+ },
+ {
+  "lang": "de",
+  "y": "The Gambia",
+  "transfer": 0.75,
+  "n_swaps": 4,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Haiti",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": true,
+  "same_name": true
+ },
+ {
+  "lang": "de",
+  "y": "Switzerland",
+  "transfer": 1.0,
+  "n_swaps": 4,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Iraq",
+  "transfer": 0.25,
+  "n_swaps": 4,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Germany",
+  "transfer": 1.0,
+  "n_swaps": 7,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Serbia",
+  "transfer": 0.8,
+  "n_swaps": 5,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Republic of the Congo",
+  "transfer": 0.3333333333333333,
+  "n_swaps": 3,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Papua New Guinea",
+  "transfer": 1.0,
+  "n_swaps": 3,
+  "shot3": false,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Marshall Islands",
+  "transfer": 0.0,
+  "n_swaps": 2,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Romania",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Zambia",
+  "transfer": 0.0,
+  "n_swaps": 3,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Morocco",
+  "transfer": 0.25,
+  "n_swaps": 4,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Czech Republic",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Brunei",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": true,
+  "same_name": true
+ },
+ {
+  "lang": "de",
+  "y": "Mongolia",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Republic of Ireland",
+  "transfer": 1.0,
+  "n_swaps": 3,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Saudi Arabia",
+  "transfer": 0.0,
+  "n_swaps": 4,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Mali",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": true,
+  "same_name": true
+ },
+ {
+  "lang": "de",
+  "y": "Norway",
+  "transfer": 1.0,
+  "n_swaps": 3,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Kosovo",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": true,
+  "same_name": true
+ },
+ {
+  "lang": "de",
+  "y": "Ecuador",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": true,
+  "same_name": true
+ },
+ {
+  "lang": "de",
+  "y": "Argentina",
+  "transfer": 0.0,
+  "n_swaps": 3,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Spain",
+  "transfer": 0.7142857142857143,
+  "n_swaps": 7,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Dominican Republic",
+  "transfer": 0.0,
+  "n_swaps": 3,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "India",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Bulgaria",
+  "transfer": 0.0,
+  "n_swaps": 3,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Finland",
+  "transfer": 1.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Bangladesh",
+  "transfer": 0.0,
+  "n_swaps": 4,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Pakistan",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": true,
+  "same_name": true
+ },
+ {
+  "lang": "de",
+  "y": "Poland",
+  "transfer": 1.0,
+  "n_swaps": 4,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Nigeria",
+  "transfer": 1.0,
+  "n_swaps": 4,
+  "shot3": true,
+  "shot0": true,
+  "same_name": true
+ },
+ {
+  "lang": "de",
+  "y": "Cambodia",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": true,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Cuba",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "de",
+  "y": "Peru",
+  "transfer": 1.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": true,
+  "same_name": true
+ },
+ {
+  "lang": "de",
+  "y": "Angola",
+  "transfer": 1.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": true,
+  "same_name": true
+ },
+ {
+  "lang": "fr",
+  "y": "Ecuador",
+  "transfer": 0.0,
+  "n_swaps": 5,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "South Korea",
+  "transfer": 0.5,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Indonesia",
+  "transfer": 1.0,
+  "n_swaps": 4,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Kenya",
+  "transfer": 1.0,
+  "n_swaps": 3,
+  "shot3": true,
+  "shot0": false,
+  "same_name": true
+ },
+ {
+  "lang": "fr",
+  "y": "Papua New Guinea",
+  "transfer": 0.2,
+  "n_swaps": 5,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Hungary",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Russia",
+  "transfer": 0.75,
+  "n_swaps": 4,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Belgium",
+  "transfer": 1.0,
+  "n_swaps": 4,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Czech Republic",
+  "transfer": 0.0,
+  "n_swaps": 12,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Kazakhstan",
+  "transfer": 1.0,
+  "n_swaps": 4,
+  "shot3": true,
+  "shot0": false,
+  "same_name": true
+ },
+ {
+  "lang": "fr",
+  "y": "Turkey",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Vietnam",
+  "transfer": 1.0,
+  "n_swaps": 3,
+  "shot3": true,
+  "shot0": false,
+  "same_name": true
+ },
+ {
+  "lang": "fr",
+  "y": "North Macedonia",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Chad",
+  "transfer": 1.0,
+  "n_swaps": 5,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Croatia",
+  "transfer": 0.0,
+  "n_swaps": 3,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "United Kingdom",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Chile",
+  "transfer": 0.0,
+  "n_swaps": 6,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Austria",
+  "transfer": 0.9333333333333333,
+  "n_swaps": 15,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Pakistan",
+  "transfer": 1.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": false,
+  "same_name": true
+ },
+ {
+  "lang": "fr",
+  "y": "Algeria",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Central African Republic",
+  "transfer": 0.0,
+  "n_swaps": 3,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Rwanda",
+  "transfer": 1.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": false,
+  "same_name": true
+ },
+ {
+  "lang": "fr",
+  "y": "Mongolia",
+  "transfer": 0.0,
+  "n_swaps": 5,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Malta",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Ghana",
+  "transfer": 0.2,
+  "n_swaps": 5,
+  "shot3": true,
+  "shot0": false,
+  "same_name": true
+ },
+ {
+  "lang": "fr",
+  "y": "Colombia",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Albania",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Thailand",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Australia",
+  "transfer": 1.0,
+  "n_swaps": 8,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Bhutan",
+  "transfer": 1.0,
+  "n_swaps": 3,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Gabon",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": false,
+  "same_name": true
+ },
+ {
+  "lang": "fr",
+  "y": "United Arab Emirates",
+  "transfer": 0.0,
+  "n_swaps": 2,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Namibia",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Tonga",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": false,
+  "shot0": false,
+  "same_name": true
+ },
+ {
+  "lang": "fr",
+  "y": "Taiwan",
+  "transfer": 1.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Zimbabwe",
+  "transfer": 1.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": false,
+  "same_name": true
+ },
+ {
+  "lang": "fr",
+  "y": "Senegal",
+  "transfer": 0.5,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Moldova",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Dominican Republic",
+  "transfer": 0.0,
+  "n_swaps": 2,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Afghanistan",
+  "transfer": 1.0,
+  "n_swaps": 3,
+  "shot3": true,
+  "shot0": false,
+  "same_name": true
+ },
+ {
+  "lang": "fr",
+  "y": "Serbia",
+  "transfer": 1.0,
+  "n_swaps": 6,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "South Sudan",
+  "transfer": 1.0,
+  "n_swaps": 6,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Norway",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "The Gambia",
+  "transfer": 1.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Bahrain",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Morocco",
+  "transfer": 1.0,
+  "n_swaps": 3,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Iran",
+  "transfer": 0.0,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": false,
+  "same_name": true
+ },
+ {
+  "lang": "fr",
+  "y": "Latvia",
+  "transfer": 0.0,
+  "n_swaps": 3,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Armenia",
+  "transfer": 0.0,
+  "n_swaps": 6,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Solomon Islands",
+  "transfer": 0.3333333333333333,
+  "n_swaps": 3,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Mozambique",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": false,
+  "same_name": true
+ },
+ {
+  "lang": "fr",
+  "y": "Finland",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "New Zealand",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Republic of the Congo",
+  "transfer": 0.0,
+  "n_swaps": 5,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Italy",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Iraq",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Guyana",
+  "transfer": 1.0,
+  "n_swaps": 3,
+  "shot3": false,
+  "shot0": true,
+  "same_name": true
+ },
+ {
+  "lang": "fr",
+  "y": "Nigeria",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": false,
+  "same_name": true
+ },
+ {
+  "lang": "fr",
+  "y": "Malaysia",
+  "transfer": 1.0,
+  "n_swaps": 4,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Nepal",
+  "transfer": 1.0,
+  "n_swaps": 5,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Israel",
+  "transfer": 1.0,
+  "n_swaps": 1,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Paraguay",
+  "transfer": 0.75,
+  "n_swaps": 4,
+  "shot3": false,
+  "shot0": false,
+  "same_name": true
+ },
+ {
+  "lang": "fr",
+  "y": "Bangladesh",
+  "transfer": 1.0,
+  "n_swaps": 5,
+  "shot3": false,
+  "shot0": false,
+  "same_name": true
+ },
+ {
+  "lang": "fr",
+  "y": "Belarus",
+  "transfer": 0.0,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Romania",
+  "transfer": 1.0,
+  "n_swaps": 2,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Greece",
+  "transfer": 0.8333333333333334,
+  "n_swaps": 6,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Azerbaijan",
+  "transfer": 0.0,
+  "n_swaps": 1,
+  "shot3": false,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "Danish Realm",
+  "transfer": 1.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ },
+ {
+  "lang": "fr",
+  "y": "North Korea",
+  "transfer": 1.0,
+  "n_swaps": 1,
+  "shot3": true,
+  "shot0": false,
+  "same_name": false
+ }
+]

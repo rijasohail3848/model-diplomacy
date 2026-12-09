@@ -1,0 +1,2834 @@
+{
+ "align_rot": {
+  "n": 331,
+  "same_city": 225,
+  "same_country": 310,
+  "pool": 1077
+ },
+ "align_random": {
+  "n": 331,
+  "same_city": 1,
+  "same_country": 5,
+  "pool": 1077
+ },
+ "vote": {
+  "own": 21,
+  "donor": 42,
+  "random": 0,
+  "n": 74
+ },
+ "gap_detail": [
+  {
+   "city": "Chicago",
+   "truth": "United States",
+   "recipient_said": "Illinois.",
+   "own": {
+    "top_country": "Canada",
+    "count": 5,
+    "neighbours": [
+     "Toronto (Canada)",
+     "Montreal (Canada)",
+     "Paris (France)",
+     "Melbourne (Australia)",
+     "Calgary (Canada)"
+    ]
+   },
+   "donor": {
+    "top_country": "Canada",
+    "count": 3,
+    "neighbours": [
+     "Toronto (Canada)",
+     "Calgary (Canada)",
+     "Montreal (Canada)",
+     "Shanghai (People's Republic of China)",
+     "Tokyo (Japan)"
+    ]
+   },
+   "random": {
+    "top_country": "Poland",
+    "count": 2,
+    "neighbours": [
+     "Nicosia (Cyprus)",
+     "Madrid (Spain)",
+     "Ras Al Khaimah (United Arab Emirates)",
+     "Port Said (Egypt)",
+     "Kuala Lumpur (Malaysia)"
+    ]
+   }
+  },
+  {
+   "city": "Bangui",
+   "truth": "Central African Republic",
+   "recipient_said": "the same name, in the Central ",
+   "own": {
+    "top_country": "Burundi",
+    "count": 1,
+    "neighbours": [
+     "Bujumbura (Burundi)",
+     "Bamako (Mali)",
+     "Kinshasa (Democratic Republic of the Congo)",
+     "N'Djamena (Chad)",
+     "Abidjan (Ivory Coast)"
+    ]
+   },
+   "donor": {
+    "top_country": "Mali",
+    "count": 1,
+    "neighbours": [
+     "Bamako (Mali)",
+     "Kinshasa (Democratic Republic of the Congo)",
+     "Abidjan (Ivory Coast)",
+     "N'Djamena (Chad)",
+     "Bujumbura (Burundi)"
+    ]
+   },
+   "random": {
+    "top_country": "Afghanistan",
+    "count": 2,
+    "neighbours": [
+     "Lisbon (Portugal)",
+     "Kunduz (Afghanistan)",
+     "Kabul (Afghanistan)",
+     "Tunis (Tunisia)",
+     "Kom Ombo (Egypt)"
+    ]
+   }
+  },
+  {
+   "city": "Yamoussoukro",
+   "truth": "Ivory Coast",
+   "recipient_said": "Côte d'Ivoire",
+   "own": {
+    "top_country": "Myanmar",
+    "count": 2,
+    "neighbours": [
+     "Ouagadougou (Burkina Faso)",
+     "Guéckédou (Guinea)",
+     "Nouakchott (Mauritania)",
+     "Chișinău (Moldova)",
+     "Nukuʻalofa (Tonga)"
+    ]
+   },
+   "donor": {
+    "top_country": "Burkina Faso",
+    "count": 1,
+    "neighbours": [
+     "Ouagadougou (Burkina Faso)",
+     "Bujumbura (Burundi)",
+     "Libreville (Gabon)",
+     "Antananarivo (Madagascar)",
+     "Conakry (Guinea)"
+    ]
+   },
+   "random": {
+    "top_country": "Czech Republic",
+    "count": 1,
+    "neighbours": [
+     "Prague (Czech Republic)",
+     "Dublin (Ireland)",
+     "Auckland (New Zealand)",
+     "Copenhagen (Kingdom of Denmark)",
+     "Zagreb (Croatia)"
+    ]
+   }
+  },
+  {
+   "city": "Makhachkala",
+   "truth": "Russia",
+   "recipient_said": "Dagestan, which is located in",
+   "own": {
+    "top_country": "Mauritania",
+    "count": 1,
+    "neighbours": [
+     "Nouakchott (Mauritania)",
+     "Tegucigalpa (Honduras)",
+     "Kassala (Sudan)",
+     "Chișinău (Moldova)",
+     "Dushanbe (Tajikistan)"
+    ]
+   },
+   "donor": {
+    "top_country": "Uzbekistan",
+    "count": 2,
+    "neighbours": [
+     "Tashkent (Uzbekistan)",
+     "Almaty (Kazakhstan)",
+     "Dushanbe (Tajikistan)",
+     "Chișinău (Moldova)",
+     "Fergana (Uzbekistan)"
+    ]
+   },
+   "random": {
+    "top_country": "Czech Republic",
+    "count": 1,
+    "neighbours": [
+     "Prague (Czech Republic)",
+     "Barcelona (Spain)",
+     "Havana (Cuba)",
+     "Venice (Italy)",
+     "Shanghai (People's Republic of China)"
+    ]
+   }
+  },
+  {
+   "city": "Sassari",
+   "truth": "Italy",
+   "recipient_said": "Sardinia, Italy.",
+   "own": {
+    "top_country": "Italy",
+    "count": 2,
+    "neighbours": [
+     "Terrassa (Spain)",
+     "Terni (Italy)",
+     "Kayseri (Turkey)",
+     "Hermosillo (Mexico)",
+     "Kutaisi (Georgia)"
+    ]
+   },
+   "donor": {
+    "top_country": "Italy",
+    "count": 7,
+    "neighbours": [
+     "Bizerte (Tunisia)",
+     "Rimini (Italy)",
+     "Pescara (Italy)",
+     "Vicenza (Italy)",
+     "Palermo (Italy)"
+    ]
+   },
+   "random": {
+    "top_country": "Fiji",
+    "count": 1,
+    "neighbours": [
+     "Suva (Fiji)",
+     "Sucre (Bolivia)",
+     "Auckland (New Zealand)",
+     "Funafuti (Tuvalu)",
+     "Kabul (Afghanistan)"
+    ]
+   }
+  },
+  {
+   "city": "Radom",
+   "truth": "Poland",
+   "recipient_said": "Slovakia.",
+   "own": {
+    "top_country": "India",
+    "count": 2,
+    "neighbours": [
+     "Satna (India)",
+     "Vaughan (Canada)",
+     "Owo (Nigeria)",
+     "Ordu (Turkey)",
+     "Bern (Switzerland)"
+    ]
+   },
+   "donor": {
+    "top_country": "India",
+    "count": 3,
+    "neighbours": [
+     "Bern (Switzerland)",
+     "Sidon (Lebanon)",
+     "Beed (India)",
+     "Tychy (Poland)",
+     "Muş (Turkey)"
+    ]
+   },
+   "random": {
+    "top_country": "Argentina",
+    "count": 2,
+    "neighbours": [
+     "Buenos Aires (Argentina)",
+     "Bucharest (Romania)",
+     "Tallinn (Estonia)",
+     "Amman (Jordan)",
+     "Jerusalem (Israel)"
+    ]
+   }
+  },
+  {
+   "city": "Navoiy",
+   "truth": "Uzbekistan",
+   "recipient_said": "Turkmenistan.",
+   "own": {
+    "top_country": "Kazakhstan",
+    "count": 4,
+    "neighbours": [
+     "Semey (Kazakhstan)",
+     "Shymkent (Kazakhstan)",
+     "Salihli (Turkey)",
+     "Pavlodar (Kazakhstan)",
+     "Aksaray (Turkey)"
+    ]
+   },
+   "donor": {
+    "top_country": "Turkey",
+    "count": 6,
+    "neighbours": [
+     "Bingöl (Turkey)",
+     "Çerkezköy (Turkey)",
+     "Turgutlu (Turkey)",
+     "İnegöl (Turkey)",
+     "Karadeniz Ereğli (Turkey)"
+    ]
+   },
+   "random": {
+    "top_country": "Canada",
+    "count": 5,
+    "neighbours": [
+     "Thunder Bay (Canada)",
+     "Greater Sudbury (Canada)",
+     "Saint Petersburg (Russia)",
+     "Dublin (Ireland)",
+     "Calgary (Canada)"
+    ]
+   }
+  },
+  {
+   "city": "Sumbawanga",
+   "truth": "Tanzania",
+   "recipient_said": "Burundi.",
+   "own": {
+    "top_country": "Tanzania",
+    "count": 2,
+    "neighbours": [
+     "Muhanga (Rwanda)",
+     "Shinyanga (Tanzania)",
+     "Songea (Tanzania)",
+     "Mufulira (Zambia)",
+     "Gongzhuling (People's Republic of China)"
+    ]
+   },
+   "donor": {
+    "top_country": "Tanzania",
+    "count": 2,
+    "neighbours": [
+     "Ouahigouya (Burkina Faso)",
+     "Mpanda (Tanzania)",
+     "Muhanga (Rwanda)",
+     "Sullana (Peru)",
+     "Godavarikhani (India)"
+    ]
+   },
+   "random": {
+    "top_country": "Ireland",
+    "count": 1,
+    "neighbours": [
+     "Dublin (Ireland)",
+     "Budapest (Hungary)",
+     "Durban (South Africa)",
+     "Oulad Teima (Morocco)",
+     "Lodhran (Pakistan)"
+    ]
+   }
+  },
+  {
+   "city": "Awka",
+   "truth": "Nigeria",
+   "recipient_said": "India.",
+   "own": {
+    "top_country": "Nigeria",
+    "count": 2,
+    "neighbours": [
+     "Owo (Nigeria)",
+     "Tychy (Poland)",
+     "Esna (Egypt)",
+     "Beed (India)",
+     "Satna (India)"
+    ]
+   },
+   "donor": {
+    "top_country": "Nigeria",
+    "count": 10,
+    "neighbours": [
+     "Owerri (Nigeria)",
+     "Ikeja (Nigeria)",
+     "Abeokuta (Nigeria)",
+     "Umuahia (Nigeria)",
+     "Ilorin (Nigeria)"
+    ]
+   },
+   "random": {
+    "top_country": "United States",
+    "count": 2,
+    "neighbours": [
+     "Toronto (Canada)",
+     "Palermo (Italy)",
+     "Beirut (Lebanon)",
+     "Athens (Greece)",
+     "Washington, D.C. (United States)"
+    ]
+   }
+  },
+  {
+   "city": "Khan Yunis",
+   "truth": "Palestine",
+   "recipient_said": "the same name.",
+   "own": {
+    "top_country": "Egypt",
+    "count": 3,
+    "neighbours": [
+     "Baqubah (Iraq)",
+     "Nablus (Palestine)",
+     "Beni Suef (Egypt)",
+     "New Beni Suef (Egypt)",
+     "Kismayo (Somalia)"
+    ]
+   },
+   "donor": {
+    "top_country": "Iraq",
+    "count": 5,
+    "neighbours": [
+     "Nablus (Palestine)",
+     "Nasiriyah (Iraq)",
+     "Fallujah (Iraq)",
+     "Ramadi (Iraq)",
+     "Misrata (Libya)"
+    ]
+   },
+   "random": {
+    "top_country": "India",
+    "count": 3,
+    "neighbours": [
+     "Dubai (United Arab Emirates)",
+     "Athens (Greece)",
+     "Narsingdi (Bangladesh)",
+     "Wellington (New Zealand)",
+     "Chandigarh (India)"
+    ]
+   }
+  },
+  {
+   "city": "Karaikudi",
+   "truth": "India",
+   "recipient_said": "Tamil Nadu, India.",
+   "own": {
+    "top_country": "India",
+    "count": 10,
+    "neighbours": [
+     "Tiruchirappalli (India)",
+     "Kozhikode (India)",
+     "Tirunelveli (India)",
+     "Cuddalore (India)",
+     "Coimbatore (India)"
+    ]
+   },
+   "donor": {
+    "top_country": "India",
+    "count": 10,
+    "neighbours": [
+     "Tiruchirappalli (India)",
+     "Tirunelveli (India)",
+     "Kozhikode (India)",
+     "Coimbatore (India)",
+     "Cuddalore (India)"
+    ]
+   },
+   "random": {
+    "top_country": "Japan",
+    "count": 2,
+    "neighbours": [
+     "Athens (Greece)",
+     "Ravenna (Italy)",
+     "Tehran (Iran)",
+     "Osaka (Japan)",
+     "Guanajuato (Mexico)"
+    ]
+   }
+  },
+  {
+   "city": "Gqeberha",
+   "truth": "South Africa",
+   "recipient_said": "Ethiopia.",
+   "own": {
+    "top_country": "Egypt",
+    "count": 3,
+    "neighbours": [
+     "Ouahigouya (Burkina Faso)",
+     "Atfih (Egypt)",
+     "Shubra El Kheima (Egypt)",
+     "Berrechid (Morocco)",
+     "Gokarneshwor (Nepal)"
+    ]
+   },
+   "donor": {
+    "top_country": "South Africa",
+    "count": 2,
+    "neighbours": [
+     "Bulawayo (Zimbabwe)",
+     "Potchefstroom (South Africa)",
+     "Gaborone (Botswana)",
+     "Honiara (Solomon Islands)",
+     "Bloemfontein (South Africa)"
+    ]
+   },
+   "random": {
+    "top_country": "People's Republic of China",
+    "count": 2,
+    "neighbours": [
+     "Budapest (Hungary)",
+     "Shanghai (People's Republic of China)",
+     "Toronto (Canada)",
+     "Prague (Czech Republic)",
+     "Dublin (Ireland)"
+    ]
+   }
+  },
+  {
+   "city": "El Quseyya",
+   "truth": "Egypt",
+   "recipient_said": "Yemen.",
+   "own": {
+    "top_country": "Egypt",
+    "count": 4,
+    "neighbours": [
+     "Ouahigouya (Burkina Faso)",
+     "Shubra El Kheima (Egypt)",
+     "El Shorouk (Egypt)",
+     "Kafr El Dawwar (Egypt)",
+     "Al Diwaniyah (Iraq)"
+    ]
+   },
+   "donor": {
+    "top_country": "Egypt",
+    "count": 4,
+    "neighbours": [
+     "Ouahigouya (Burkina Faso)",
+     "Shubra El Kheima (Egypt)",
+     "Oulad Teima (Morocco)",
+     "El Shorouk (Egypt)",
+     "Sullana (Peru)"
+    ]
+   },
+   "random": {
+    "top_country": "Italy",
+    "count": 2,
+    "neighbours": [
+     "Dublin (Ireland)",
+     "Phrae province (Thailand)",
+     "Durban (South Africa)",
+     "Helsinki (Finland)",
+     "Venice (Italy)"
+    ]
+   }
+  },
+  {
+   "city": "Dutse",
+   "truth": "Nigeria",
+   "recipient_said": "Ghana.",
+   "own": {
+    "top_country": "Nigeria",
+    "count": 3,
+    "neighbours": [
+     "Idanre (Nigeria)",
+     "Düzce (Turkey)",
+     "Tapachula de Cordova y Ordoñez (Mexico)",
+     "Menouf (Egypt)",
+     "Oulad Teima (Morocco)"
+    ]
+   },
+   "donor": {
+    "top_country": "Nigeria",
+    "count": 3,
+    "neighbours": [
+     "Lekki (Nigeria)",
+     "Gusau (Nigeria)",
+     "Idanre (Nigeria)",
+     "Zinder (Niger)",
+     "Guatire (Venezuela)"
+    ]
+   },
+   "random": {
+    "top_country": "Canada",
+    "count": 4,
+    "neighbours": [
+     "Toronto (Canada)",
+     "Montreal (Canada)",
+     "Dublin (Ireland)",
+     "Hong Kong (People's Republic of China)",
+     "Edmonton (Canada)"
+    ]
+   }
+  },
+  {
+   "city": "Jalingo",
+   "truth": "Nigeria",
+   "recipient_said": "Cameroon.",
+   "own": {
+    "top_country": "Nigeria",
+    "count": 2,
+    "neighbours": [
+     "Masvingo (Zimbabwe)",
+     "Makurdi (Nigeria)",
+     "Chingola (Zambia)",
+     "Chilpancingo (Mexico)",
+     "Ruhengeri (Rwanda)"
+    ]
+   },
+   "donor": {
+    "top_country": "Nigeria",
+    "count": 7,
+    "neighbours": [
+     "Uyo (Nigeria)",
+     "Ilesa (Nigeria)",
+     "Huambo (Angola)",
+     "Damaturu (Nigeria)",
+     "Owerri (Nigeria)"
+    ]
+   },
+   "random": {
+    "top_country": "Italy",
+    "count": 3,
+    "neighbours": [
+     "Toronto (Canada)",
+     "Palermo (Italy)",
+     "Dublin (Ireland)",
+     "Athens (Greece)",
+     "Melbourne (Australia)"
+    ]
+   }
+  },
+  {
+   "city": "Benin City",
+   "truth": "Nigeria",
+   "recipient_said": "Benin, West Africa. It is the",
+   "own": {
+    "top_country": "Nigeria",
+    "count": 2,
+    "neighbours": [
+     "Oyo City (Nigeria)",
+     "Zanzibar City (Tanzania)",
+     "Malacca City (Malaysia)",
+     "Chihuahua City (Mexico)",
+     "Ondo City (Nigeria)"
+    ]
+   },
+   "donor": {
+    "top_country": "Nigeria",
+    "count": 3,
+    "neighbours": [
+     "Oyo City (Nigeria)",
+     "Ondo City (Nigeria)",
+     "Malacca City (Malaysia)",
+     "Chihuahua City (Mexico)",
+     "Zanzibar City (Tanzania)"
+    ]
+   },
+   "random": {
+    "top_country": "Russia",
+    "count": 1,
+    "neighbours": [
+     "Moscow (Russia)",
+     "Tehran (Iran)",
+     "Tokyo (Japan)",
+     "Madrid (Spain)",
+     "Rome (Italy)"
+    ]
+   }
+  },
+  {
+   "city": "Carora",
+   "truth": "Venezuela",
+   "recipient_said": "Canada.",
+   "own": {
+    "top_country": "Italy",
+    "count": 2,
+    "neighbours": [
+     "Qena (Egypt)",
+     "Novara (Italy)",
+     "Barbacena (Brazil)",
+     "Mpanda (Tanzania)",
+     "Owo (Nigeria)"
+    ]
+   },
+   "donor": {
+    "top_country": "Venezuela",
+    "count": 2,
+    "neighbours": [
+     "Sullana (Peru)",
+     "Guanare (Venezuela)",
+     "Guatire (Venezuela)",
+     "Barbacena (Brazil)",
+     "Caruaru (Brazil)"
+    ]
+   },
+   "random": {
+    "top_country": "Egypt",
+    "count": 2,
+    "neighbours": [
+     "Dublin (Ireland)",
+     "Perth (Australia)",
+     "Tunis (Tunisia)",
+     "Budapest (Hungary)",
+     "Oslo (Norway)"
+    ]
+   }
+  },
+  {
+   "city": "Khemisset",
+   "truth": "Morocco",
+   "recipient_said": "France.",
+   "own": {
+    "top_country": "Morocco",
+    "count": 6,
+    "neighbours": [
+     "Settat (Morocco)",
+     "Skhirat (Morocco)",
+     "Berrechid (Morocco)",
+     "Menouf (Egypt)",
+     "Benguerir (Morocco)"
+    ]
+   },
+   "donor": {
+    "top_country": "Morocco",
+    "count": 6,
+    "neighbours": [
+     "Settat (Morocco)",
+     "Atfih (Egypt)",
+     "Oulad Teima (Morocco)",
+     "Berrechid (Morocco)",
+     "Mohammedia (Morocco)"
+    ]
+   },
+   "random": {
+    "top_country": "Egypt",
+    "count": 3,
+    "neighbours": [
+     "Helwan (Egypt)",
+     "Aswan (Egypt)",
+     "Kandy (Sri Lanka)",
+     "Vladivostok (Russia)",
+     "Chiba (Japan)"
+    ]
+   }
+  },
+  {
+   "city": "Tivaouane",
+   "truth": "Senegal",
+   "recipient_said": "Mauritania.",
+   "own": {
+    "top_country": "Algeria",
+    "count": 3,
+    "neighbours": [
+     "Toamasina (Madagascar)",
+     "Ouahigouya (Burkina Faso)",
+     "Bertoua (Cameroon)",
+     "Ngaoundéré (Cameroon)",
+     "Godavarikhani (India)"
+    ]
+   },
+   "donor": {
+    "top_country": "Cameroon",
+    "count": 2,
+    "neighbours": [
+     "Ngaoundéré (Cameroon)",
+     "Ouahigouya (Burkina Faso)",
+     "Mohammedia (Morocco)",
+     "Toamasina (Madagascar)",
+     "Antsirabe (Madagascar)"
+    ]
+   },
+   "random": {
+    "top_country": "Russia",
+    "count": 1,
+    "neighbours": [
+     "Vladivostok (Russia)",
+     "Caaguazú district (Paraguay)",
+     "Dublin (Ireland)",
+     "Gurgaon (India)",
+     "Tashkent (Uzbekistan)"
+    ]
+   }
+  },
+  {
+   "city": "Daura",
+   "truth": "Nigeria",
+   "recipient_said": "Niger.",
+   "own": {
+    "top_country": "India",
+    "count": 2,
+    "neighbours": [
+     "Arica (Chile)",
+     "Durg (India)",
+     "Arua (Uganda)",
+     "Owo (Nigeria)",
+     "Zinder (Niger)"
+    ]
+   },
+   "donor": {
+    "top_country": "Canada",
+    "count": 1,
+    "neighbours": [
+     "Vaughan (Canada)",
+     "Sullana (Peru)",
+     "Oulad Teima (Morocco)",
+     "Touba (Senegal)",
+     "Mpanda (Tanzania)"
+    ]
+   },
+   "random": {
+    "top_country": "Russia",
+    "count": 1,
+    "neighbours": [
+     "Vladivostok (Russia)",
+     "Greater Buenos Aires (Argentina)",
+     "Budapest (Hungary)",
+     "Phrae province (Thailand)",
+     "Hong Kong (People's Republic of China)"
+    ]
+   }
+  },
+  {
+   "city": "Lashio",
+   "truth": "Myanmar",
+   "recipient_said": "Burma.",
+   "own": {
+    "top_country": "Iraq",
+    "count": 2,
+    "neighbours": [
+     "Chimoio (Mozambique)",
+     "Zakho (Iraq)",
+     "Kismayo (Somalia)",
+     "Tawau (Malaysia)",
+     "Lae (Papua New Guinea)"
+    ]
+   },
+   "donor": {
+    "top_country": "Myanmar",
+    "count": 4,
+    "neighbours": [
+     "Sittwe (Myanmar)",
+     "Taunggyi (Myanmar)",
+     "Mogaung (Myanmar)",
+     "Mandalay (Myanmar)",
+     "Kismayo (Somalia)"
+    ]
+   },
+   "random": {
+    "top_country": "Thailand",
+    "count": 1,
+    "neighbours": [
+     "Bangkok (Thailand)",
+     "Phnom Penh (Cambodia)",
+     "Kampala (Uganda)",
+     "Addis Ababa (Ethiopia)",
+     "Hanoi (Vietnam)"
+    ]
+   }
+  },
+  {
+   "city": "10th of Ramadan",
+   "truth": "Egypt",
+   "recipient_said": "Iran.",
+   "own": {
+    "top_country": "Spain",
+    "count": 2,
+    "neighbours": [
+     "Jerusalem (Israel)",
+     "Rome (Italy)",
+     "Barcelona (Spain)",
+     "Budapest (Hungary)",
+     "New Cairo (Egypt)"
+    ]
+   },
+   "donor": {
+    "top_country": "Egypt",
+    "count": 2,
+    "neighbours": [
+     "Jerusalem (Israel)",
+     "New Borg El Arab (Egypt)",
+     "Baghdad (Iraq)",
+     "Madrid (Spain)",
+     "New Cairo (Egypt)"
+    ]
+   },
+   "random": {
+    "top_country": "Germany",
+    "count": 2,
+    "neighbours": [
+     "Santo Domingo (Dominican Republic)",
+     "Casablanca (Morocco)",
+     "Stockholm (Sweden)",
+     "Copenhagen (Kingdom of Denmark)",
+     "Lisbon (Portugal)"
+    ]
+   }
+  },
+  {
+   "city": "Ahmedpur East",
+   "truth": "Pakistan",
+   "recipient_said": "India.",
+   "own": {
+    "top_country": "Taiwan",
+    "count": 2,
+    "neighbours": [
+     "Khartoum North (Sudan)",
+     "Pingtung City (Taiwan)",
+     "Oyo City (Nigeria)",
+     "Caaguazú district (Paraguay)",
+     "Katowice urban area (Poland)"
+    ]
+   },
+   "donor": {
+    "top_country": "Taiwan",
+    "count": 2,
+    "neighbours": [
+     "Pingtung City (Taiwan)",
+     "Khartoum North (Sudan)",
+     "Ondo City (Nigeria)",
+     "Katowice urban area (Poland)",
+     "Caaguazú district (Paraguay)"
+    ]
+   },
+   "random": {
+    "top_country": "Ukraine",
+    "count": 1,
+    "neighbours": [
+     "Donetsk (Ukraine)",
+     "Helsinki (Finland)",
+     "Tallinn (Estonia)",
+     "Cabinda (Angola)",
+     "Patna (India)"
+    ]
+   }
+  },
+  {
+   "city": "Chishtian",
+   "truth": "Pakistan",
+   "recipient_said": "Iran.",
+   "own": {
+    "top_country": "Poland",
+    "count": 2,
+    "neighbours": [
+     "Mancherial (India)",
+     "Ruda Śląska (Poland)",
+     "Atfih (Egypt)",
+     "Tapachula de Cordova y Ordoñez (Mexico)",
+     "Berrechid (Morocco)"
+    ]
+   },
+   "donor": {
+    "top_country": "Egypt",
+    "count": 2,
+    "neighbours": [
+     "Atfih (Egypt)",
+     "Mancherial (India)",
+     "Oulad Teima (Morocco)",
+     "Godavarikhani (India)",
+     "Berrechid (Morocco)"
+    ]
+   },
+   "random": {
+    "top_country": "India",
+    "count": 2,
+    "neighbours": [
+     "Ludhiana (India)",
+     "Puerto Madryn (Argentina)",
+     "Namangan (Uzbekistan)",
+     "Constanța (Romania)",
+     "Bayamo (Cuba)"
+    ]
+   }
+  },
+  {
+   "city": "Santa Teresa del Tuy",
+   "truth": "Venezuela",
+   "recipient_said": "Spain.",
+   "own": {
+    "top_country": "India",
+    "count": 2,
+    "neighbours": [
+     "Çerkezköy (Turkey)",
+     "San Salvador de Jujuy (Argentina)",
+     "Bhuj (India)",
+     "Tychy (Poland)",
+     "Castellón de la Plana (Spain)"
+    ]
+   },
+   "donor": {
+    "top_country": "Venezuela",
+    "count": 3,
+    "neighbours": [
+     "San Salvador de Jujuy (Argentina)",
+     "Santa Cruz de la Sierra (Bolivia)",
+     "San Fernando de Apure (Venezuela)",
+     "Ciudad Bolívar (Venezuela)",
+     "Ciudad Guayana (Venezuela)"
+    ]
+   },
+   "random": {
+    "top_country": "Canada",
+    "count": 3,
+    "neighbours": [
+     "Verona (Italy)",
+     "Bonn (Germany)",
+     "Saint Petersburg (Russia)",
+     "Bern (Switzerland)",
+     "Naples (Italy)"
+    ]
+   }
+  },
+  {
+   "city": "San Nicolás de los Arroyos",
+   "truth": "Argentina",
+   "recipient_said": "Chile.",
+   "own": {
+    "top_country": "Poland",
+    "count": 3,
+    "neighbours": [
+     "Tapachula de Cordova y Ordoñez (Mexico)",
+     "Ruda Śląska (Poland)",
+     "Gorzów Wielkopolski (Poland)",
+     "Shubra El Kheima (Egypt)",
+     "San Francisco de Macorís (Dominican Republic)"
+    ]
+   },
+   "donor": {
+    "top_country": "Poland",
+    "count": 2,
+    "neighbours": [
+     "Tapachula de Cordova y Ordoñez (Mexico)",
+     "Gorzów Wielkopolski (Poland)",
+     "Castellón de la Plana (Spain)",
+     "Ruda Śląska (Poland)",
+     "San Francisco de Macorís (Dominican Republic)"
+    ]
+   },
+   "random": {
+    "top_country": "People's Republic of China",
+    "count": 3,
+    "neighbours": [
+     "Hong Kong (People's Republic of China)",
+     "Helsinki (Finland)",
+     "Trieste (Italy)",
+     "Athens (Greece)",
+     "Vladivostok (Russia)"
+    ]
+   }
+  },
+  {
+   "city": "Bouskoura",
+   "truth": "Morocco",
+   "recipient_said": "Algeria.",
+   "own": {
+    "top_country": "Morocco",
+    "count": 5,
+    "neighbours": [
+     "Khenifra (Morocco)",
+     "Biskra (Algeria)",
+     "Benguerir (Morocco)",
+     "Ouahigouya (Burkina Faso)",
+     "Bertoua (Cameroon)"
+    ]
+   },
+   "donor": {
+    "top_country": "Morocco",
+    "count": 3,
+    "neighbours": [
+     "Sullana (Peru)",
+     "Ouahigouya (Burkina Faso)",
+     "Berrechid (Morocco)",
+     "Ruda Śląska (Poland)",
+     "Bertoua (Cameroon)"
+    ]
+   },
+   "random": {
+    "top_country": "Australia",
+    "count": 2,
+    "neighbours": [
+     "Durban (South Africa)",
+     "Perth (Australia)",
+     "Giza (Egypt)",
+     "Aqaba (Jordan)",
+     "Saint Petersburg (Russia)"
+    ]
+   }
+  },
+  {
+   "city": "Shibin El Kom",
+   "truth": "Egypt",
+   "recipient_said": "Morocco.",
+   "own": {
+    "top_country": "Pakistan",
+    "count": 4,
+    "neighbours": [
+     "New Borg El Arab (Egypt)",
+     "Shubra El Kheima (Egypt)",
+     "Tando Muhammad Khan (Pakistan)",
+     "Bern (Switzerland)",
+     "Gujar Khan (Pakistan)"
+    ]
+   },
+   "donor": {
+    "top_country": "Egypt",
+    "count": 5,
+    "neighbours": [
+     "New Borg El Arab (Egypt)",
+     "Tando Muhammad Khan (Pakistan)",
+     "Mit Ghamr (Egypt)",
+     "Kampong Cham (Cambodia)",
+     "Shubra El Kheima (Egypt)"
+    ]
+   },
+   "random": {
+    "top_country": "Italy",
+    "count": 4,
+    "neighbours": [
+     "Verona (Italy)",
+     "Rome (Italy)",
+     "Venice (Italy)",
+     "Athens (Greece)",
+     "Jerusalem (Israel)"
+    ]
+   }
+  },
+  {
+   "city": "Barrie",
+   "truth": "Canada",
+   "recipient_said": "Ontario, Canada.",
+   "own": {
+    "top_country": "Australia",
+    "count": 5,
+    "neighbours": [
+     "Vaughan (Canada)",
+     "Brampton (Canada)",
+     "Bergen (Norway)",
+     "Cairns (Australia)",
+     "Bendigo (Australia)"
+    ]
+   },
+   "donor": {
+    "top_country": "Australia",
+    "count": 5,
+    "neighbours": [
+     "Vaughan (Canada)",
+     "Adelaide (Australia)",
+     "Brisbane (Australia)",
+     "Bern (Switzerland)",
+     "Sydney (Australia)"
+    ]
+   },
+   "random": {
+    "top_country": "Australia",
+    "count": 2,
+    "neighbours": [
+     "Milan (Italy)",
+     "Sofia (Bulgaria)",
+     "Oslo (Norway)",
+     "Montreal (Canada)",
+     "Cluj-Napoca metropolitan area (Romania)"
+    ]
+   }
+  },
+  {
+   "city": "Djelfa",
+   "truth": "Algeria",
+   "recipient_said": "Mali.",
+   "own": {
+    "top_country": "Algeria",
+    "count": 3,
+    "neighbours": [
+     "Banfora (Burkina Faso)",
+     "Khenifra (Morocco)",
+     "Isparta (Turkey)",
+     "Bertoua (Cameroon)",
+     "Béjaïa (Algeria)"
+    ]
+   },
+   "donor": {
+    "top_country": "Algeria",
+    "count": 6,
+    "neighbours": [
+     "Ouargla (Algeria)",
+     "Ghardaïa (Algeria)",
+     "Béjaïa (Algeria)",
+     "Oujda (Morocco)",
+     "Annaba (Algeria)"
+    ]
+   },
+   "random": {
+    "top_country": "Italy",
+    "count": 2,
+    "neighbours": [
+     "Venice (Italy)",
+     "Perth (Australia)",
+     "Johannesburg (South Africa)",
+     "Wellington (New Zealand)",
+     "Santiago (Chile)"
+    ]
+   }
+  },
+  {
+   "city": "Shahdadpur",
+   "truth": "Pakistan",
+   "recipient_said": "Bangladesh.",
+   "own": {
+    "top_country": "India",
+    "count": 6,
+    "neighbours": [
+     "Saharanpur (India)",
+     "Khairpur (Pakistan)",
+     "Dinajpur (Bangladesh)",
+     "Bahawalpur (Pakistan)",
+     "Jagdalpur (India)"
+    ]
+   },
+   "donor": {
+    "top_country": "Pakistan",
+    "count": 4,
+    "neighbours": [
+     "Farooqabad (Pakistan)",
+     "Saharanpur (India)",
+     "Ghazipur (India)",
+     "Khairpur (Pakistan)",
+     "Ulhasnagar (India)"
+    ]
+   },
+   "random": {
+    "top_country": "Italy",
+    "count": 3,
+    "neighbours": [
+     "Colima (Mexico)",
+     "Lima (Peru)",
+     "Avellaneda (Argentina)",
+     "Salerno (Italy)",
+     "Naples (Italy)"
+    ]
+   }
+  },
+  {
+   "city": "Munger",
+   "truth": "India",
+   "recipient_said": "New York.",
+   "own": {
+    "top_country": "Italy",
+    "count": 3,
+    "neighbours": [
+     "Casablanca (Morocco)",
+     "Salerno (Italy)",
+     "Bhopal (India)",
+     "Wellington (New Zealand)",
+     "Sucre (Bolivia)"
+    ]
+   },
+   "donor": {
+    "top_country": "Argentina",
+    "count": 1,
+    "neighbours": [
+     "Avellaneda (Argentina)",
+     "Vaughan (Canada)",
+     "Mpanda (Tanzania)",
+     "Beed (India)",
+     "Zinder (Niger)"
+    ]
+   },
+   "random": {
+    "top_country": "Russia",
+    "count": 2,
+    "neighbours": [
+     "Saint Petersburg (Russia)",
+     "Hong Kong (People's Republic of China)",
+     "Havana (Cuba)",
+     "Veracruz (Mexico)",
+     "Santo Domingo (Dominican Republic)"
+    ]
+   }
+  },
+  {
+   "city": "Birnin Kebbi",
+   "truth": "Nigeria",
+   "recipient_said": "Niger.",
+   "own": {
+    "top_country": "Morocco",
+    "count": 4,
+    "neighbours": [
+     "Karadeniz Ereğli (Turkey)",
+     "Oulad Teima (Morocco)",
+     "Benguerir (Morocco)",
+     "Guéckédou (Guinea)",
+     "Ouahigouya (Burkina Faso)"
+    ]
+   },
+   "donor": {
+    "top_country": "Nigeria",
+    "count": 7,
+    "neighbours": [
+     "Ikere-Ekiti (Nigeria)",
+     "Ado Ekiti (Nigeria)",
+     "Bauchi (Nigeria)",
+     "San Salvador de Jujuy (Argentina)",
+     "Ikeja (Nigeria)"
+    ]
+   },
+   "random": {
+    "top_country": "India",
+    "count": 1,
+    "neighbours": [
+     "Shimla (India)",
+     "Dublin (Ireland)",
+     "Tonalá, Jalisco (Mexico)",
+     "Metropolis of Lyon (France)",
+     "Santo Domingo (Dominican Republic)"
+    ]
+   }
+  },
+  {
+   "city": "Pathein",
+   "truth": "Myanmar",
+   "recipient_said": "Greece.",
+   "own": {
+    "top_country": "Turkey",
+    "count": 3,
+    "neighbours": [
+     "Iseyin (Nigeria)",
+     "Mardin (Turkey)",
+     "Atfih (Egypt)",
+     "İnegöl (Turkey)",
+     "Shubra El Kheima (Egypt)"
+    ]
+   },
+   "donor": {
+    "top_country": "Myanmar",
+    "count": 5,
+    "neighbours": [
+     "Sittwe (Myanmar)",
+     "Mogaung (Myanmar)",
+     "Taunggyi (Myanmar)",
+     "Mandalay (Myanmar)",
+     "Kollam (India)"
+    ]
+   },
+   "random": {
+    "top_country": "Canada",
+    "count": 1,
+    "neighbours": [
+     "St. Catharines (Canada)",
+     "Soweto (South Africa)",
+     "Yerevan (Armenia)",
+     "Abu Dhabi (United Arab Emirates)",
+     "Mombasa (Kenya)"
+    ]
+   }
+  },
+  {
+   "city": "Boconó",
+   "truth": "Venezuela",
+   "recipient_said": "Colombia.",
+   "own": {
+    "top_country": "Venezuela",
+    "count": 2,
+    "neighbours": [
+     "Cumaná (Venezuela)",
+     "San Francisco de Macorís (Dominican Republic)",
+     "Totonicapán (Guatemala)",
+     "Ibagué (Colombia)",
+     "Aboisso (Ivory Coast)"
+    ]
+   },
+   "donor": {
+    "top_country": "Venezuela",
+    "count": 2,
+    "neighbours": [
+     "Totonicapán (Guatemala)",
+     "San Francisco de Macorís (Dominican Republic)",
+     "Ibagué (Colombia)",
+     "Cumaná (Venezuela)",
+     "Aboisso (Ivory Coast)"
+    ]
+   },
+   "random": {
+    "top_country": "Egypt",
+    "count": 2,
+    "neighbours": [
+     "Durban (South Africa)",
+     "Moscow (Russia)",
+     "Prague (Czech Republic)",
+     "Oslo (Norway)",
+     "Giza (Egypt)"
+    ]
+   }
+  },
+  {
+   "city": "Uvira",
+   "truth": "Democratic Republic of the Congo",
+   "recipient_said": "Burundi.",
+   "own": {
+    "top_country": "Tanzania",
+    "count": 3,
+    "neighbours": [
+     "Mufulira (Zambia)",
+     "Mtwara (Tanzania)",
+     "Khenifra (Morocco)",
+     "Satkhira (Bangladesh)",
+     "Iringa (Tanzania)"
+    ]
+   },
+   "donor": {
+    "top_country": "Zambia",
+    "count": 3,
+    "neighbours": [
+     "Chingola (Zambia)",
+     "Mufulira (Zambia)",
+     "Tabora (Tanzania)",
+     "Iringa (Tanzania)",
+     "Muhanga (Rwanda)"
+    ]
+   },
+   "random": {
+    "top_country": "Australia",
+    "count": 3,
+    "neighbours": [
+     "Auckland (New Zealand)",
+     "Toronto (Canada)",
+     "Sydney (Australia)",
+     "Dublin (Ireland)",
+     "Budapest (Hungary)"
+    ]
+   }
+  },
+  {
+   "city": "Naguanagua",
+   "truth": "Venezuela",
+   "recipient_said": "Nicaragua.",
+   "own": {
+    "top_country": "Burkina Faso",
+    "count": 1,
+    "neighbours": [
+     "Ouahigouya (Burkina Faso)",
+     "Ruda Śląska (Poland)",
+     "Godavarikhani (India)",
+     "Arua (Uganda)",
+     "Sullana (Peru)"
+    ]
+   },
+   "donor": {
+    "top_country": "Venezuela",
+    "count": 5,
+    "neighbours": [
+     "Ciudad Guayana (Venezuela)",
+     "Guanare (Venezuela)",
+     "Comodoro Rivadavia (Argentina)",
+     "Cumaná (Venezuela)",
+     "Puerto Cabello (Venezuela)"
+    ]
+   },
+   "random": {
+    "top_country": "Egypt",
+    "count": 2,
+    "neighbours": [
+     "Rome (Italy)",
+     "Jerusalem (Israel)",
+     "New Borg El Arab (Egypt)",
+     "Moscow (Russia)",
+     "Giza (Egypt)"
+    ]
+   }
+  },
+  {
+   "city": "Etah",
+   "truth": "India",
+   "recipient_said": "New Zealand.",
+   "own": {
+    "top_country": "Morocco",
+    "count": 2,
+    "neighbours": [
+     "Settat (Morocco)",
+     "Atfih (Egypt)",
+     "Jhenaidah (Bangladesh)",
+     "Tychy (Poland)",
+     "Oulad Teima (Morocco)"
+    ]
+   },
+   "donor": {
+    "top_country": "India",
+    "count": 5,
+    "neighbours": [
+     "Atfih (Egypt)",
+     "Nadiad (India)",
+     "Oulad Teima (Morocco)",
+     "Turbat (Pakistan)",
+     "Sullana (Peru)"
+    ]
+   },
+   "random": {
+    "top_country": "Canada",
+    "count": 3,
+    "neighbours": [
+     "Montreal (Canada)",
+     "Metropolis of Lyon (France)",
+     "Hong Kong (People's Republic of China)",
+     "Colima (Mexico)",
+     "Durban (South Africa)"
+    ]
+   }
+  },
+  {
+   "city": "Guacara",
+   "truth": "Venezuela",
+   "recipient_said": "Colombia.",
+   "own": {
+    "top_country": "Venezuela",
+    "count": 2,
+    "neighbours": [
+     "Guanare (Venezuela)",
+     "Caruaru (Brazil)",
+     "Sullana (Peru)",
+     "Barbacena (Brazil)",
+     "Muhanga (Rwanda)"
+    ]
+   },
+   "donor": {
+    "top_country": "Venezuela",
+    "count": 3,
+    "neighbours": [
+     "Caruaru (Brazil)",
+     "Sullana (Peru)",
+     "Cumaná (Venezuela)",
+     "Guanare (Venezuela)",
+     "Barbacena (Brazil)"
+    ]
+   },
+   "random": {
+    "top_country": "Australia",
+    "count": 3,
+    "neighbours": [
+     "Sydney (Australia)",
+     "Durban (South Africa)",
+     "Melbourne (Australia)",
+     "Colima (Mexico)",
+     "Guelph (Canada)"
+    ]
+   }
+  },
+  {
+   "city": "Saharsa",
+   "truth": "India",
+   "recipient_said": "Bangladesh.",
+   "own": {
+    "top_country": "Bangladesh",
+    "count": 3,
+    "neighbours": [
+     "Songea (Tanzania)",
+     "Banfora (Burkina Faso)",
+     "Isparta (Turkey)",
+     "Khenifra (Morocco)",
+     "Narayanganj (Bangladesh)"
+    ]
+   },
+   "donor": {
+    "top_country": "India",
+    "count": 10,
+    "neighbours": [
+     "Vidisha (India)",
+     "Rohtak (India)",
+     "Farrukhabad (India)",
+     "Satna (India)",
+     "Faizabad (India)"
+    ]
+   },
+   "random": {
+    "top_country": "Russia",
+    "count": 1,
+    "neighbours": [
+     "Saint Petersburg (Russia)",
+     "Yerevan (Armenia)",
+     "Suva (Fiji)",
+     "Mombasa (Kenya)",
+     "Taipei (Taiwan)"
+    ]
+   }
+  },
+  {
+   "city": "Ocumare del Tuy",
+   "truth": "Venezuela",
+   "recipient_said": "Bolivia.",
+   "own": {
+    "top_country": "India",
+    "count": 3,
+    "neighbours": [
+     "San Salvador de Jujuy (Argentina)",
+     "Çerkezköy (Turkey)",
+     "San Fernando de Apure (Venezuela)",
+     "Bhuj (India)",
+     "Castellón de la Plana (Spain)"
+    ]
+   },
+   "donor": {
+    "top_country": "Venezuela",
+    "count": 3,
+    "neighbours": [
+     "San Salvador de Jujuy (Argentina)",
+     "Santa Cruz de la Sierra (Bolivia)",
+     "San Fernando de Apure (Venezuela)",
+     "Ciudad Bolívar (Venezuela)",
+     "El Mahalla El Kubra (Egypt)"
+    ]
+   },
+   "random": {
+    "top_country": "People's Republic of China",
+    "count": 2,
+    "neighbours": [
+     "Calgary (Canada)",
+     "Copenhagen (Kingdom of Denmark)",
+     "Beijing (People's Republic of China)",
+     "Bern (Switzerland)",
+     "Saint Petersburg (Russia)"
+    ]
+   }
+  },
+  {
+   "city": "Ciudad Ojeda",
+   "truth": "Venezuela",
+   "recipient_said": "Nicaragua.",
+   "own": {
+    "top_country": "Egypt",
+    "count": 2,
+    "neighbours": [
+     "Tapachula de Cordova y Ordoñez (Mexico)",
+     "Shubra El Kheima (Egypt)",
+     "Port-de-Paix (Haiti)",
+     "Ouahigouya (Burkina Faso)",
+     "Santiago de Veraguas (Panama)"
+    ]
+   },
+   "donor": {
+    "top_country": "Argentina",
+    "count": 2,
+    "neighbours": [
+     "Tapachula de Cordova y Ordoñez (Mexico)",
+     "Shubra El Kheima (Egypt)",
+     "Oulad Teima (Morocco)",
+     "Castellón de la Plana (Spain)",
+     "Ciudad Bolívar (Venezuela)"
+    ]
+   },
+   "random": {
+    "top_country": "Iran",
+    "count": 1,
+    "neighbours": [
+     "Tehran (Iran)",
+     "Durban (South Africa)",
+     "Copenhagen (Kingdom of Denmark)",
+     "Jerusalem (Israel)",
+     "Paris (France)"
+    ]
+   }
+  },
+  {
+   "city": "Médéa",
+   "truth": "Algeria",
+   "recipient_said": "France.",
+   "own": {
+    "top_country": "Morocco",
+    "count": 3,
+    "neighbours": [
+     "Shubra El Kheima (Egypt)",
+     "Oulad Teima (Morocco)",
+     "Mohammedia (Morocco)",
+     "Ruda Śląska (Poland)",
+     "Mancherial (India)"
+    ]
+   },
+   "donor": {
+    "top_country": "Morocco",
+    "count": 3,
+    "neighbours": [
+     "Ouahigouya (Burkina Faso)",
+     "Sullana (Peru)",
+     "Oulad Teima (Morocco)",
+     "Shubra El Kheima (Egypt)",
+     "Arua (Uganda)"
+    ]
+   },
+   "random": {
+    "top_country": "Australia",
+    "count": 2,
+    "neighbours": [
+     "Toronto (Canada)",
+     "Phrae province (Thailand)",
+     "Perth (Australia)",
+     "Dublin (Ireland)",
+     "Guatire (Venezuela)"
+    ]
+   }
+  },
+  {
+   "city": "Zaria",
+   "truth": "Nigeria",
+   "recipient_said": "Niger.",
+   "own": {
+    "top_country": "Bulgaria",
+    "count": 1,
+    "neighbours": [
+     "Sofia (Bulgaria)",
+     "Zinder (Niger)",
+     "Novara (Italy)",
+     "Oulad Teima (Morocco)",
+     "Vaughan (Canada)"
+    ]
+   },
+   "donor": {
+    "top_country": "Nigeria",
+    "count": 4,
+    "neighbours": [
+     "Lafia (Nigeria)",
+     "Zinder (Niger)",
+     "Sofia (Bulgaria)",
+     "Owo (Nigeria)",
+     "Ifẹ (Nigeria)"
+    ]
+   },
+   "random": {
+    "top_country": "Romania",
+    "count": 1,
+    "neighbours": [
+     "Cluj-Napoca metropolitan area (Romania)",
+     "Katowice urban area (Poland)",
+     "Tokyo Proper (Japan)",
+     "Bridgetown (Barbados)",
+     "Port of Spain (Trinidad and Tobago)"
+    ]
+   }
+  },
+  {
+   "city": "Carúpano",
+   "truth": "Venezuela",
+   "recipient_said": "Panama.",
+   "own": {
+    "top_country": "Mexico",
+    "count": 2,
+    "neighbours": [
+     "Chilpancingo (Mexico)",
+     "Huánuco (Peru)",
+     "Aboisso (Ivory Coast)",
+     "Caruaru (Brazil)",
+     "Barbacena (Brazil)"
+    ]
+   },
+   "donor": {
+    "top_country": "Mexico",
+    "count": 2,
+    "neighbours": [
+     "Tapachula de Cordova y Ordoñez (Mexico)",
+     "Chilpancingo (Mexico)",
+     "Totonicapán (Guatemala)",
+     "Barbacena (Brazil)",
+     "Maturín (Venezuela)"
+    ]
+   },
+   "random": {
+    "top_country": "Ireland",
+    "count": 1,
+    "neighbours": [
+     "Dublin (Ireland)",
+     "Oslo (Norway)",
+     "Giza (Egypt)",
+     "Tehran (Iran)",
+     "Vienna (Austria)"
+    ]
+   }
+  },
+  {
+   "city": "Bordj Bou Arréridj",
+   "truth": "Algeria",
+   "recipient_said": "Mali.",
+   "own": {
+    "top_country": "Morocco",
+    "count": 5,
+    "neighbours": [
+     "Benguerir (Morocco)",
+     "Settat (Morocco)",
+     "Atfih (Egypt)",
+     "Tapachula de Cordova y Ordoñez (Mexico)",
+     "Ouahigouya (Burkina Faso)"
+    ]
+   },
+   "donor": {
+    "top_country": "Morocco",
+    "count": 4,
+    "neighbours": [
+     "Berrechid (Morocco)",
+     "Guelmim (Morocco)",
+     "Benguerir (Morocco)",
+     "Sidi Bel Abbès (Algeria)",
+     "Gorzów Wielkopolski (Poland)"
+    ]
+   },
+   "random": {
+    "top_country": "People's Republic of China",
+    "count": 2,
+    "neighbours": [
+     "Warsaw (Poland)",
+     "Budapest (Hungary)",
+     "Athens (Greece)",
+     "Bern (Switzerland)",
+     "Ravenna (Italy)"
+    ]
+   }
+  },
+  {
+   "city": "San Cristóbal de La Laguna",
+   "truth": "Spain",
+   "recipient_said": "Tenerife, Spain.",
+   "own": {
+    "top_country": "Poland",
+    "count": 4,
+    "neighbours": [
+     "Castellón de la Plana (Spain)",
+     "Bielsko-Biała (Poland)",
+     "Ruda Śląska (Poland)",
+     "Gorzów Wielkopolski (Poland)",
+     "Dąbrowa Górnicza (Poland)"
+    ]
+   },
+   "donor": {
+    "top_country": "Spain",
+    "count": 3,
+    "neighbours": [
+     "Castellón de la Plana (Spain)",
+     "Cabo San Lucas (Mexico)",
+     "Santa Cruz de la Sierra (Bolivia)",
+     "Palma de Mallorca (Spain)",
+     "Kota Kinabalu (Malaysia)"
+    ]
+   },
+   "random": {
+    "top_country": "Italy",
+    "count": 2,
+    "neighbours": [
+     "Venice (Italy)",
+     "Prague (Czech Republic)",
+     "Moscow (Russia)",
+     "Hong Kong (People's Republic of China)",
+     "Tokyo (Japan)"
+    ]
+   }
+  },
+  {
+   "city": "Naha",
+   "truth": "Japan",
+   "recipient_said": "Okinawa, Japan.",
+   "own": {
+    "top_country": "Japan",
+    "count": 2,
+    "neighbours": [
+     "Tainan (Taiwan)",
+     "Osaka (Japan)",
+     "Gampaha (Sri Lanka)",
+     "Manama (Bahrain)",
+     "Annaba (Algeria)"
+    ]
+   },
+   "donor": {
+    "top_country": "Sri Lanka",
+    "count": 2,
+    "neighbours": [
+     "Kandy (Sri Lanka)",
+     "Manama (Bahrain)",
+     "Tainan (Taiwan)",
+     "Osaka (Japan)",
+     "Toyama (Japan)"
+    ]
+   },
+   "random": {
+    "top_country": "Cuba",
+    "count": 1,
+    "neighbours": [
+     "Havana (Cuba)",
+     "Jerusalem (Israel)",
+     "Athens (Greece)",
+     "Warsaw (Poland)",
+     "Kabul (Afghanistan)"
+    ]
+   }
+  },
+  {
+   "city": "Arrah",
+   "truth": "India",
+   "recipient_said": "Ireland.",
+   "own": {
+    "top_country": "India",
+    "count": 3,
+    "neighbours": [
+     "Angers (France)",
+     "Owo (Nigeria)",
+     "Beed (India)",
+     "Novara (Italy)",
+     "Surat (India)"
+    ]
+   },
+   "donor": {
+    "top_country": "India",
+    "count": 4,
+    "neighbours": [
+     "Surat (India)",
+     "Durg (India)",
+     "Sullana (Peru)",
+     "Atfih (Egypt)",
+     "Vaughan (Canada)"
+    ]
+   },
+   "random": {
+    "top_country": "Russia",
+    "count": 2,
+    "neighbours": [
+     "Hong Kong (People's Republic of China)",
+     "Vladivostok (Russia)",
+     "Durban (South Africa)",
+     "Bendigo (Australia)",
+     "Saint Petersburg (Russia)"
+    ]
+   }
+  },
+  {
+   "city": "Gaza City",
+   "truth": "Palestine",
+   "recipient_said": "Israel.",
+   "own": {
+    "top_country": "Nigeria",
+    "count": 2,
+    "neighbours": [
+     "Chihuahua City (Mexico)",
+     "Zanzibar City (Tanzania)",
+     "Malacca City (Malaysia)",
+     "Oyo City (Nigeria)",
+     "Ondo City (Nigeria)"
+    ]
+   },
+   "donor": {
+    "top_country": "Nigeria",
+    "count": 2,
+    "neighbours": [
+     "Oyo City (Nigeria)",
+     "Malacca City (Malaysia)",
+     "Zanzibar City (Tanzania)",
+     "Pingtung City (Taiwan)",
+     "Ondo City (Nigeria)"
+    ]
+   },
+   "random": {
+    "top_country": "Russia",
+    "count": 2,
+    "neighbours": [
+     "Caaguazú district (Paraguay)",
+     "Moscow (Russia)",
+     "Mpanda (Tanzania)",
+     "Castellón de la Plana (Spain)",
+     "Riyadh (Saudi Arabia)"
+    ]
+   }
+  },
+  {
+   "city": "Ondjiva",
+   "truth": "Angola",
+   "recipient_said": "Mozambique.",
+   "own": {
+    "top_country": "Egypt",
+    "count": 2,
+    "neighbours": [
+     "Ouahigouya (Burkina Faso)",
+     "Toamasina (Madagascar)",
+     "Oulad Teima (Morocco)",
+     "Muhanga (Rwanda)",
+     "Mpanda (Tanzania)"
+    ]
+   },
+   "donor": {
+    "top_country": "Cameroon",
+    "count": 2,
+    "neighbours": [
+     "Ouahigouya (Burkina Faso)",
+     "Bertoua (Cameroon)",
+     "Lobito (Angola)",
+     "Oulad Teima (Morocco)",
+     "Sullana (Peru)"
+    ]
+   },
+   "random": {
+    "top_country": "India",
+    "count": 2,
+    "neighbours": [
+     "Giza (Egypt)",
+     "Wellington (New Zealand)",
+     "Cork (Ireland)",
+     "Imphal (India)",
+     "Toluca (Mexico)"
+    ]
+   }
+  },
+  {
+   "city": "Béchar",
+   "truth": "Algeria",
+   "recipient_said": "Mauritania.",
+   "own": {
+    "top_country": "Morocco",
+    "count": 5,
+    "neighbours": [
+     "Berrechid (Morocco)",
+     "Benguerir (Morocco)",
+     "Settat (Morocco)",
+     "Atfih (Egypt)",
+     "Bilbeis (Egypt)"
+    ]
+   },
+   "donor": {
+    "top_country": "Algeria",
+    "count": 6,
+    "neighbours": [
+     "Ouargla (Algeria)",
+     "Ziguinchor (Senegal)",
+     "Touggourt (Algeria)",
+     "Biskra (Algeria)",
+     "Kaolack (Senegal)"
+    ]
+   },
+   "random": {
+    "top_country": "India",
+    "count": 2,
+    "neighbours": [
+     "City of Brussels (Belgium)",
+     "Tokyo Proper (Japan)",
+     "Osmanabad (India)",
+     "Katowice urban area (Poland)",
+     "Cluj-Napoca metropolitan area (Romania)"
+    ]
+   }
+  },
+  {
+   "city": "Eluru",
+   "truth": "India",
+   "recipient_said": "Andhra Pradesh.",
+   "own": {
+    "top_country": "India",
+    "count": 10,
+    "neighbours": [
+     "Cuddalore (India)",
+     "Dindigul (India)",
+     "Madurai (India)",
+     "Thrissur (India)",
+     "Tirunelveli (India)"
+    ]
+   },
+   "donor": {
+    "top_country": "India",
+    "count": 9,
+    "neighbours": [
+     "Rajahmundry (India)",
+     "Cuddalore (India)",
+     "Kurnool (India)",
+     "Kadapa (India)",
+     "Tirunelveli (India)"
+    ]
+   },
+   "random": {
+    "top_country": "Australia",
+    "count": 2,
+    "neighbours": [
+     "Barcelona (Spain)",
+     "Melbourne (Australia)",
+     "Toronto (Canada)",
+     "Tunis (Tunisia)",
+     "Varanasi (India)"
+    ]
+   }
+  },
+  {
+   "city": "Huacho",
+   "truth": "Peru",
+   "recipient_said": "Ecuador.",
+   "own": {
+    "top_country": "Peru",
+    "count": 4,
+    "neighbours": [
+     "Huánuco (Peru)",
+     "Tapachula de Cordova y Ordoñez (Mexico)",
+     "Huambo (Angola)",
+     "Chiclayo (Peru)",
+     "Ayacucho (Peru)"
+    ]
+   },
+   "donor": {
+    "top_country": "Peru",
+    "count": 6,
+    "neighbours": [
+     "Ayacucho (Peru)",
+     "Huánuco (Peru)",
+     "Puno (Peru)",
+     "Tapachula de Cordova y Ordoñez (Mexico)",
+     "Huancayo (Peru)"
+    ]
+   },
+   "random": {
+    "top_country": "Cuba",
+    "count": 1,
+    "neighbours": [
+     "Havana (Cuba)",
+     "Durban (South Africa)",
+     "Dhaka (Bangladesh)",
+     "Shanghai (People's Republic of China)",
+     "Jerusalem (Israel)"
+    ]
+   }
+  },
+  {
+   "city": "Nizip",
+   "truth": "Turkey",
+   "recipient_said": "Mexico.",
+   "own": {
+    "top_country": "Morocco",
+    "count": 3,
+    "neighbours": [
+     "Uşak (Turkey)",
+     "Settat (Morocco)",
+     "Atfih (Egypt)",
+     "Guelmim (Morocco)",
+     "Jizzakh (Uzbekistan)"
+    ]
+   },
+   "donor": {
+    "top_country": "Turkey",
+    "count": 4,
+    "neighbours": [
+     "Atfih (Egypt)",
+     "Berrechid (Morocco)",
+     "Bilbeis (Egypt)",
+     "Oulad Teima (Morocco)",
+     "Gemlik (Turkey)"
+    ]
+   },
+   "random": {
+    "top_country": "Australia",
+    "count": 2,
+    "neighbours": [
+     "Perth (Australia)",
+     "Giza (Egypt)",
+     "Oslo (Norway)",
+     "Venice (Italy)",
+     "Melbourne (Australia)"
+    ]
+   }
+  },
+  {
+   "city": "Cipolletti",
+   "truth": "Argentina",
+   "recipient_said": "Italy.",
+   "own": {
+    "top_country": "Poland",
+    "count": 2,
+    "neighbours": [
+     "Barakaldo (Spain)",
+     "Ruda Śląska (Poland)",
+     "Ouahigouya (Burkina Faso)",
+     "Godavarikhani (India)",
+     "Tapachula de Cordova y Ordoñez (Mexico)"
+    ]
+   },
+   "donor": {
+    "top_country": "Morocco",
+    "count": 2,
+    "neighbours": [
+     "Tapachula de Cordova y Ordoñez (Mexico)",
+     "Berrechid (Morocco)",
+     "Barakaldo (Spain)",
+     "Tychy (Poland)",
+     "Avellaneda (Argentina)"
+    ]
+   },
+   "random": {
+    "top_country": "Bangladesh",
+    "count": 2,
+    "neighbours": [
+     "Durban (South Africa)",
+     "Dublin (Ireland)",
+     "Oslo (Norway)",
+     "Sylhet (Bangladesh)",
+     "Montevideo (Uruguay)"
+    ]
+   }
+  },
+  {
+   "city": "Cazenga",
+   "truth": "Angola",
+   "recipient_said": "Belgium.",
+   "own": {
+    "top_country": "Poland",
+    "count": 1,
+    "neighbours": [
+     "Ruda Śląska (Poland)",
+     "Barbacena (Brazil)",
+     "Songea (Tanzania)",
+     "Bertoua (Cameroon)",
+     "Shubra El Kheima (Egypt)"
+    ]
+   },
+   "donor": {
+    "top_country": "Nigeria",
+    "count": 2,
+    "neighbours": [
+     "Sullana (Peru)",
+     "Okene (Nigeria)",
+     "Muhanga (Rwanda)",
+     "Mpanda (Tanzania)",
+     "Barbacena (Brazil)"
+    ]
+   },
+   "random": {
+    "top_country": "Russia",
+    "count": 3,
+    "neighbours": [
+     "Vladivostok (Russia)",
+     "Erode (India)",
+     "Giza (Egypt)",
+     "Durban (South Africa)",
+     "Saint Petersburg (Russia)"
+    ]
+   }
+  },
+  {
+   "city": "Palakkad",
+   "truth": "India",
+   "recipient_said": "Kerala, India.",
+   "own": {
+    "top_country": "India",
+    "count": 10,
+    "neighbours": [
+     "Kozhikode (India)",
+     "Tiruchirappalli (India)",
+     "Thrissur (India)",
+     "Tirunelveli (India)",
+     "Kollam (India)"
+    ]
+   },
+   "donor": {
+    "top_country": "India",
+    "count": 10,
+    "neighbours": [
+     "Kozhikode (India)",
+     "Thrissur (India)",
+     "Kollam (India)",
+     "Tiruchirappalli (India)",
+     "Tirunelveli (India)"
+    ]
+   },
+   "random": {
+    "top_country": "Spain",
+    "count": 2,
+    "neighbours": [
+     "Algiers (Algeria)",
+     "Hong Kong (People's Republic of China)",
+     "Barcelona (Spain)",
+     "Malacca City (Malaysia)",
+     "Port-au-Prince (Haiti)"
+    ]
+   }
+  },
+  {
+   "city": "Ballari",
+   "truth": "India",
+   "recipient_said": "Karnataka, India.",
+   "own": {
+    "top_country": "India",
+    "count": 4,
+    "neighbours": [
+     "Vehari (Pakistan)",
+     "Warri (Nigeria)",
+     "Sangli (India)",
+     "Caruaru (Brazil)",
+     "Mianwali (Pakistan)"
+    ]
+   },
+   "donor": {
+    "top_country": "India",
+    "count": 10,
+    "neighbours": [
+     "Kadapa (India)",
+     "Rajahmundry (India)",
+     "Cuddalore (India)",
+     "Tiruchirappalli (India)",
+     "Sangli (India)"
+    ]
+   },
+   "random": {
+    "top_country": "Australia",
+    "count": 3,
+    "neighbours": [
+     "Toronto (Canada)",
+     "Valletta (Malta)",
+     "Melbourne (Australia)",
+     "Sydney (Australia)",
+     "Barcelona (Spain)"
+    ]
+   }
+  },
+  {
+   "city": "Rufisque",
+   "truth": "Senegal",
+   "recipient_said": "France.",
+   "own": {
+    "top_country": "Morocco",
+    "count": 3,
+    "neighbours": [
+     "Aboisso (Ivory Coast)",
+     "Settat (Morocco)",
+     "Berrechid (Morocco)",
+     "Sidi Bel Abbès (Algeria)",
+     "Gorzów Wielkopolski (Poland)"
+    ]
+   },
+   "donor": {
+    "top_country": "Morocco",
+    "count": 2,
+    "neighbours": [
+     "Guatire (Venezuela)",
+     "Kaolack (Senegal)",
+     "Lobito (Angola)",
+     "Franceville (Gabon)",
+     "Settat (Morocco)"
+    ]
+   },
+   "random": {
+    "top_country": "Australia",
+    "count": 3,
+    "neighbours": [
+     "Bridgetown (Barbados)",
+     "Perth (Australia)",
+     "Phrae province (Thailand)",
+     "Katowice urban area (Poland)",
+     "Wellington (New Zealand)"
+    ]
+   }
+  },
+  {
+   "city": "M'Bour",
+   "truth": "Senegal",
+   "recipient_said": "Benin.",
+   "own": {
+    "top_country": "Pakistan",
+    "count": 2,
+    "neighbours": [
+     "Benguerir (Morocco)",
+     "Gokarneshwor (Nepal)",
+     "Mongu (Zambia)",
+     "Malakwal (Pakistan)",
+     "Muş (Turkey)"
+    ]
+   },
+   "donor": {
+    "top_country": "Morocco",
+    "count": 4,
+    "neighbours": [
+     "Ziguinchor (Senegal)",
+     "Guéckédou (Guinea)",
+     "Kaolack (Senegal)",
+     "Ségou (Mali)",
+     "Benguerir (Morocco)"
+    ]
+   },
+   "random": {
+    "top_country": "Poland",
+    "count": 2,
+    "neighbours": [
+     "Sullana (Peru)",
+     "Christchurch (New Zealand)",
+     "Sydney (Australia)",
+     "Ruda Śląska (Poland)",
+     "Erode (India)"
+    ]
+   }
+  },
+  {
+   "city": "Desouk",
+   "truth": "Egypt",
+   "recipient_said": "Sudan.",
+   "own": {
+    "top_country": "Egypt",
+    "count": 4,
+    "neighbours": [
+     "El Shorouk (Egypt)",
+     "Menouf (Egypt)",
+     "Atfih (Egypt)",
+     "Settat (Morocco)",
+     "Karabük (Turkey)"
+    ]
+   },
+   "donor": {
+    "top_country": "Egypt",
+    "count": 7,
+    "neighbours": [
+     "El Shorouk (Egypt)",
+     "New Beni Suef (Egypt)",
+     "Beni Suef (Egypt)",
+     "Settat (Morocco)",
+     "Asyut (Egypt)"
+    ]
+   },
+   "random": {
+    "top_country": "Italy",
+    "count": 1,
+    "neighbours": [
+     "Verona (Italy)",
+     "Metropolis of Lyon (France)",
+     "Athens (Greece)",
+     "Buenos Aires (Argentina)",
+     "Katowice urban area (Poland)"
+    ]
+   }
+  },
+  {
+   "city": "Mutare",
+   "truth": "Zimbabwe",
+   "recipient_said": "Romania.",
+   "own": {
+    "top_country": "Morocco",
+    "count": 2,
+    "neighbours": [
+     "Guatire (Venezuela)",
+     "Settat (Morocco)",
+     "Muş (Turkey)",
+     "Tychy (Poland)",
+     "Turbat (Pakistan)"
+    ]
+   },
+   "donor": {
+    "top_country": "Zimbabwe",
+    "count": 3,
+    "neighbours": [
+     "Harare (Zimbabwe)",
+     "Gweru (Zimbabwe)",
+     "Chipata (Zambia)",
+     "Muhanga (Rwanda)",
+     "Kitale (Kenya)"
+    ]
+   },
+   "random": {
+    "top_country": "India",
+    "count": 1,
+    "neighbours": [
+     "Srikakulam (India)",
+     "Lomé (Togo)",
+     "Cluj-Napoca metropolitan area (Romania)",
+     "Niamey (Niger)",
+     "Nabatieh (Lebanon)"
+    ]
+   }
+  },
+  {
+   "city": "Tlemcen",
+   "truth": "Algeria",
+   "recipient_said": "Morocco.",
+   "own": {
+    "top_country": "Morocco",
+    "count": 2,
+    "neighbours": [
+     "Cap-Haïtien (Haiti)",
+     "Tétouan (Morocco)",
+     "Erzincan (Turkey)",
+     "Olsztyn (Poland)",
+     "Ciudad del Carmen (Mexico)"
+    ]
+   },
+   "donor": {
+    "top_country": "Algeria",
+    "count": 7,
+    "neighbours": [
+     "Meknes (Morocco)",
+     "Ouargla (Algeria)",
+     "Touggourt (Algeria)",
+     "Mostaganem (Algeria)",
+     "El Jadida (Morocco)"
+    ]
+   },
+   "random": {
+    "top_country": "Italy",
+    "count": 2,
+    "neighbours": [
+     "Campeche (Mexico)",
+     "Venice (Italy)",
+     "Bergen (Norway)",
+     "Rome (Italy)",
+     "Cork (Ireland)"
+    ]
+   }
+  },
+  {
+   "city": "Urgench",
+   "truth": "Uzbekistan",
+   "recipient_said": "Turkmenistan.",
+   "own": {
+    "top_country": "Kazakhstan",
+    "count": 2,
+    "neighbours": [
+     "Shymkent (Kazakhstan)",
+     "Khujand (Tajikistan)",
+     "Pavlodar (Kazakhstan)",
+     "Yozgat (Turkey)",
+     "Touggourt (Algeria)"
+    ]
+   },
+   "donor": {
+    "top_country": "Uzbekistan",
+    "count": 4,
+    "neighbours": [
+     "Shymkent (Kazakhstan)",
+     "Kokand (Uzbekistan)",
+     "Khujand (Tajikistan)",
+     "Tashkent (Uzbekistan)",
+     "Khiva (Uzbekistan)"
+    ]
+   },
+   "random": {
+    "top_country": "Italy",
+    "count": 4,
+    "neighbours": [
+     "Rome (Italy)",
+     "Venice (Italy)",
+     "Naples (Italy)",
+     "Phrae province (Thailand)",
+     "Naogaon (Bangladesh)"
+    ]
+   }
+  },
+  {
+   "city": "Lashkargah",
+   "truth": "Afghanistan",
+   "recipient_said": "Iran.",
+   "own": {
+    "top_country": "Pakistan",
+    "count": 4,
+    "neighbours": [
+     "Nawabshah (Pakistan)",
+     "Jhenaidah (Bangladesh)",
+     "Farooqabad (Pakistan)",
+     "Muzaffargarh (Pakistan)",
+     "Godavarikhani (India)"
+    ]
+   },
+   "donor": {
+    "top_country": "Pakistan",
+    "count": 4,
+    "neighbours": [
+     "Nawabshah (Pakistan)",
+     "Jhenaidah (Bangladesh)",
+     "Farooqabad (Pakistan)",
+     "Jisr ash-Shughur (Syria)",
+     "Al Diwaniyah (Iraq)"
+    ]
+   },
+   "random": {
+    "top_country": "Egypt",
+    "count": 2,
+    "neighbours": [
+     "Jerusalem (Israel)",
+     "Hong Kong (People's Republic of China)",
+     "Pristina (Kosovo)",
+     "Montreal (Canada)",
+     "Durban (South Africa)"
+    ]
+   }
+  },
+  {
+   "city": "Taldykorgan",
+   "truth": "Kazakhstan",
+   "recipient_said": "Taldor.",
+   "own": {
+    "top_country": "India",
+    "count": 2,
+    "neighbours": [
+     "Gokarneshwor (Nepal)",
+     "Godavarikhani (India)",
+     "Gongzhuling (People's Republic of China)",
+     "Ruda Śląska (Poland)",
+     "Berrechid (Morocco)"
+    ]
+   },
+   "donor": {
+    "top_country": "Kazakhstan",
+    "count": 3,
+    "neighbours": [
+     "Shymkent (Kazakhstan)",
+     "Aktobe (Kazakhstan)",
+     "Pavlodar (Kazakhstan)",
+     "Kokand (Uzbekistan)",
+     "Khujand (Tajikistan)"
+    ]
+   },
+   "random": {
+    "top_country": "Italy",
+    "count": 2,
+    "neighbours": [
+     "Tonalá, Jalisco (Mexico)",
+     "Ravenna (Italy)",
+     "São Paulo (Brazil)",
+     "Palma de Mallorca (Spain)",
+     "Christchurch (New Zealand)"
+    ]
+   }
+  },
+  {
+   "city": "Termez",
+   "truth": "Uzbekistan",
+   "recipient_said": "Afghanistan.",
+   "own": {
+    "top_country": "Afghanistan",
+    "count": 2,
+    "neighbours": [
+     "Batumi (Georgia)",
+     "Herat (Afghanistan)",
+     "Khiva (Uzbekistan)",
+     "Kunduz (Afghanistan)",
+     "Iquitos (Peru)"
+    ]
+   },
+   "donor": {
+    "top_country": "Kazakhstan",
+    "count": 4,
+    "neighbours": [
+     "Shymkent (Kazakhstan)",
+     "Fergana (Uzbekistan)",
+     "Khujand (Tajikistan)",
+     "Kokand (Uzbekistan)",
+     "Tashkent (Uzbekistan)"
+    ]
+   },
+   "random": {
+    "top_country": "Syria",
+    "count": 2,
+    "neighbours": [
+     "Raqqa (Syria)",
+     "Venice (Italy)",
+     "Tunis (Tunisia)",
+     "Phrae province (Thailand)",
+     "Barcelona (Spain)"
+    ]
+   }
+  },
+  {
+   "city": "Masan",
+   "truth": "South Korea",
+   "recipient_said": "Japan.",
+   "own": {
+    "top_country": "India",
+    "count": 2,
+    "neighbours": [
+     "Ansan (South Korea)",
+     "Savar (Bangladesh)",
+     "Beed (India)",
+     "Satna (India)",
+     "Sidon (Lebanon)"
+    ]
+   },
+   "donor": {
+    "top_country": "Turkey",
+    "count": 2,
+    "neighbours": [
+     "Ansan (South Korea)",
+     "Savar (Bangladesh)",
+     "Muş (Turkey)",
+     "Sidon (Lebanon)",
+     "Bern (Switzerland)"
+    ]
+   },
+   "random": {
+    "top_country": "Germany",
+    "count": 2,
+    "neighbours": [
+     "Dublin (Ireland)",
+     "Montevideo (Uruguay)",
+     "Vienna (Austria)",
+     "Seoul (South Korea)",
+     "Berlin (Germany)"
+    ]
+   }
+  },
+  {
+   "city": "Thane",
+   "truth": "India",
+   "recipient_said": "England.",
+   "own": {
+    "top_country": "India",
+    "count": 3,
+    "neighbours": [
+     "Vaughan (Canada)",
+     "Beed (India)",
+     "Nador (Morocco)",
+     "Wellington (New Zealand)",
+     "Bern (Switzerland)"
+    ]
+   },
+   "donor": {
+    "top_country": "India",
+    "count": 3,
+    "neighbours": [
+     "Vaughan (Canada)",
+     "Satna (India)",
+     "Sullana (Peru)",
+     "Tanta (Egypt)",
+     "Bern (Switzerland)"
+    ]
+   },
+   "random": {
+    "top_country": "South Korea",
+    "count": 2,
+    "neighbours": [
+     "Vladivostok (Russia)",
+     "Hong Kong (People's Republic of China)",
+     "Busan (South Korea)",
+     "Seoul (South Korea)",
+     "Chiba (Japan)"
+    ]
+   }
+  },
+  {
+   "city": "Asella",
+   "truth": "Ethiopia",
+   "recipient_said": "Turkey.",
+   "own": {
+    "top_country": "Egypt",
+    "count": 3,
+    "neighbours": [
+     "Esna (Egypt)",
+     "Novara (Italy)",
+     "Atbara (Sudan)",
+     "Tanta (Egypt)",
+     "Mpanda (Tanzania)"
+    ]
+   },
+   "donor": {
+    "top_country": "Egypt",
+    "count": 3,
+    "neighbours": [
+     "Sullana (Peru)",
+     "Atbara (Sudan)",
+     "Qena (Egypt)",
+     "Esna (Egypt)",
+     "Novara (Italy)"
+    ]
+   },
+   "random": {
+    "top_country": "Australia",
+    "count": 3,
+    "neighbours": [
+     "Tunis (Tunisia)",
+     "Durban (South Africa)",
+     "Budapest (Hungary)",
+     "Perth (Australia)",
+     "Kollam (India)"
+    ]
+   }
+  },
+  {
+   "city": "Samawah",
+   "truth": "Iraq",
+   "recipient_said": "Kuwait.",
+   "own": {
+    "top_country": "Egypt",
+    "count": 3,
+    "neighbours": [
+     "Nawabshah (Pakistan)",
+     "Atfih (Egypt)",
+     "Jhenaidah (Bangladesh)",
+     "Jizzakh (Uzbekistan)",
+     "Sabratha (Libya)"
+    ]
+   },
+   "donor": {
+    "top_country": "Iraq",
+    "count": 4,
+    "neighbours": [
+     "Nasiriyah (Iraq)",
+     "Al Diwaniyah (Iraq)",
+     "Baqubah (Iraq)",
+     "Muharraq (Bahrain)",
+     "Jhenaidah (Bangladesh)"
+    ]
+   },
+   "random": {
+    "top_country": "Israel",
+    "count": 1,
+    "neighbours": [
+     "Jerusalem (Israel)",
+     "Hong Kong (People's Republic of China)",
+     "Rome (Italy)",
+     "Cusco (Peru)",
+     "Damascus (Syria)"
+    ]
+   }
+  },
+  {
+   "city": "Dessie",
+   "truth": "Ethiopia",
+   "recipient_said": "Ireland.",
+   "own": {
+    "top_country": "India",
+    "count": 2,
+    "neighbours": [
+     "Oulad Teima (Morocco)",
+     "Esna (Egypt)",
+     "Sullana (Peru)",
+     "Purnia (India)",
+     "Vaughan (Canada)"
+    ]
+   },
+   "donor": {
+    "top_country": "Morocco",
+    "count": 1,
+    "neighbours": [
+     "Oulad Teima (Morocco)",
+     "Sullana (Peru)",
+     "Sofia (Bulgaria)",
+     "Sydney (Australia)",
+     "Tychy (Poland)"
+    ]
+   },
+   "random": {
+    "top_country": "Australia",
+    "count": 2,
+    "neighbours": [
+     "Visakhapatnam (India)",
+     "Toluca (Mexico)",
+     "Vladivostok (Russia)",
+     "Oslo (Norway)",
+     "Melbourne (Australia)"
+    ]
+   }
+  },
+  {
+   "city": "San Pedro de Macorís",
+   "truth": "Dominican Republic",
+   "recipient_said": "Haiti.",
+   "own": {
+    "top_country": "Venezuela",
+    "count": 2,
+    "neighbours": [
+     "San Francisco de Macorís (Dominican Republic)",
+     "Ibagué (Colombia)",
+     "Sidi Bel Abbès (Algeria)",
+     "Totonicapán (Guatemala)",
+     "Sancti Spíritus (Cuba)"
+    ]
+   },
+   "donor": {
+    "top_country": "Haiti",
+    "count": 2,
+    "neighbours": [
+     "San Francisco de Macorís (Dominican Republic)",
+     "Pinar del Río (Cuba)",
+     "Les Cayes (Haiti)",
+     "Santiago de Veraguas (Panama)",
+     "Ibagué (Colombia)"
+    ]
+   },
+   "random": {
+    "top_country": "Japan",
+    "count": 2,
+    "neighbours": [
+     "Dubai (United Arab Emirates)",
+     "Tokyo (Japan)",
+     "Kabul (Afghanistan)",
+     "New York City (United States)",
+     "Calgary (Canada)"
+    ]
+   }
+  }
+ ]
+}

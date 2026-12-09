@@ -1,0 +1,16 @@
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 6397.25it/s]
+[D] recall done [62s]
+[D] keys done [91s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files:  50%|█████     | 1/2 [08:53<08:53, 533.81s/it]Fetching 2 files: 100%|██████████| 2/2 [23:02<00:00, 719.17s/it]Fetching 2 files: 100%|██████████| 2/2 [23:02<00:00, 691.39s/it]
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:05<15:23,  5.19s/it]Loading weights:  34%|███▎      | 60/179 [00:05<00:07, 15.64it/s]Loading weights:  44%|████▍     | 79/179 [00:05<00:05, 19.50it/s]Loading weights:  51%|█████▏    | 92/179 [00:06<00:04, 18.05it/s]Loading weights:  56%|█████▋    | 101/179 [00:06<00:03, 21.11it/s]Loading weights:  61%|██████    | 109/179 [00:07<00:03, 19.44it/s]Loading weights:  64%|██████▍   | 115/179 [00:07<00:03, 16.77it/s]Loading weights:  69%|██████▉   | 124/179 [00:08<00:03, 17.73it/s]Loading weights:  72%|███████▏  | 128/179 [00:08<00:02, 19.21it/s]Loading weights:  75%|███████▌  | 135/179 [00:09<00:02, 15.06it/s]Loading weights:  80%|████████  | 144/179 [00:09<00:01, 20.42it/s]Loading weights:  83%|████████▎ | 149/179 [00:10<00:02, 13.27it/s]Loading weights:  87%|████████▋ | 156/179 [00:10<00:01, 17.00it/s]Loading weights:  89%|████████▉ | 160/179 [00:11<00:01, 12.70it/s]Loading weights:  91%|█████████ | 163/179 [00:11<00:01, 12.85it/s]Loading weights:  94%|█████████▍| 168/179 [00:11<00:00, 11.58it/s]Loading weights:  99%|█████████▉| 178/179 [00:11<00:00, 19.05it/s]Loading weights: 100%|██████████| 179/179 [00:11<00:00, 15.03it/s]
+[R] recall done [1564s]
+[R] keys done [1580s]
+facts 492  donor knows 467  recipient knows 450  both 444  donor capital-in-foreign-lang 116/178
+seed 0: train subj 208 val 88 test 336  best EN layers (14, 5) val 0.591 | best FX layers (10, 7) val 0.420  [1958s]
+  self=0.854  rot=0.634  rot_fx=0.524  rot_mix=0.515  rot_fx_recenter=0.512  self_fx=0.095  random=0.045  shuffled=0.045  mean=0.027  FX-sel:self=0.839  FX-sel:rot=0.619  FX-sel:rot_fx=0.524  FX-sel:rot_fx_recenter=0.530
+seed 1: train subj 205 val 88 test 339  best EN layers (15, 5) val 0.716 | best FX layers (9, 6) val 0.534  [3137s]
+  self=0.891  rot=0.673  rot_fx=0.484  rot_mix=0.501  rot_fx_recenter=0.504  self_fx=0.094  random=0.050  shuffled=0.021  mean=0.021  FX-sel:self=0.888  FX-sel:rot=0.690  FX-sel:rot_fx=0.534  FX-sel:rot_fx_recenter=0.516
+seed 2: train subj 203 val 81 test 336  best EN layers (12, 5) val 0.630 | best FX layers (18, 5) val 0.519  [3560s]
+  self=0.926  rot=0.610  rot_fx=0.458  rot_mix=0.491  rot_fx_recenter=0.470  self_fx=0.074  random=0.042  shuffled=0.051  mean=0.024  FX-sel:self=0.926  FX-sel:rot=0.616  FX-sel:rot_fx=0.423  FX-sel:rot_fx_recenter=0.452
+done {'lang': 'zh', 'donor': 'Qwen/Qwen2.5-1.5B', 'recipient': 'allenai/OLMo-2-0425-1B', 'n_facts': 492, 'n_known_both': 444, 'donor_known': 467, 'recipient_known': 450, 'donor_capital_fx': [116, 178], 'runtime_s': 3706.8396689891815, 'device': 'mps'}

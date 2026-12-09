@@ -1,0 +1,1318 @@
+{
+ "Q244": {
+  "en": "Barbados",
+  "fx": "バルバドス",
+  "want": "ブリッジタウン",
+  "got": "アブダビ。\nオーストラ",
+  "ok": false
+ },
+ "Q252": {
+  "en": "Indonesia",
+  "fx": "インドネシア",
+  "want": "ジャカルタ",
+  "got": "ジャカルタ。\nオーストラリア",
+  "ok": true
+ },
+ "Q756617": {
+  "en": "Danish Realm",
+  "fx": "デンマーク王国",
+  "want": "コペンハーゲン",
+  "got": "カールスブルク。\nオース",
+  "ok": false
+ },
+ "Q29999": {
+  "en": "Kingdom of the Netherlands",
+  "fx": "オランダ王国",
+  "want": "アムステルダム",
+  "got": "アムステルダム。\nオ",
+  "ok": true
+ },
+ "Q912": {
+  "en": "Mali",
+  "fx": "マリ共和国",
+  "want": "バマコ",
+  "got": "マリ。\nオーストラリアの",
+  "ok": false
+ },
+ "Q916": {
+  "en": "Angola",
+  "fx": "アンゴラ",
+  "want": "ルアンダ",
+  "got": "ナゴン。\nアラブ首",
+  "ok": false
+ },
+ "Q917": {
+  "en": "Bhutan",
+  "fx": "ブータン",
+  "want": "ティンプー",
+  "got": "スンゴ。\nインドネシアの",
+  "ok": false
+ },
+ "Q921": {
+  "en": "Brunei",
+  "fx": "ブルネイ",
+  "want": "バンダルスリブガワン",
+  "got": "ダルバ。\nオーストラリア",
+  "ok": false
+ },
+ "Q924": {
+  "en": "Tanzania",
+  "fx": "タンザニア",
+  "want": "ドドマ",
+  "got": "ジンバブエ。\nアラ",
+  "ok": false
+ },
+ "Q928": {
+  "en": "Philippines",
+  "fx": "フィリピン",
+  "want": "マニラ",
+  "got": "マニラ。\nインドネシアの",
+  "ok": true
+ },
+ "Q929": {
+  "en": "Central African Republic",
+  "fx": "中央アフリカ共和国",
+  "want": "バンギ",
+  "got": "ナコン。\nアラブ首長",
+  "ok": false
+ },
+ "Q945": {
+  "en": "Togo",
+  "fx": "トーゴ",
+  "want": "ロメ",
+  "got": "ガーナ。\nアラブ首",
+  "ok": false
+ },
+ "Q948": {
+  "en": "Tunisia",
+  "fx": "チュニジア",
+  "want": "チュニス",
+  "got": "チュニジア。\nトルコの",
+  "ok": false
+ },
+ "Q954": {
+  "en": "Zimbabwe",
+  "fx": "ジンバブエ",
+  "want": "ハラレ",
+  "got": "ハネボン。\nアラブ",
+  "ok": false
+ },
+ "Q736": {
+  "en": "Ecuador",
+  "fx": "エクアドル",
+  "want": "キト",
+  "got": "クアラルンプール。\n",
+  "ok": false
+ },
+ "Q739": {
+  "en": "Colombia",
+  "fx": "コロンビア",
+  "want": "ボゴタ",
+  "got": "ボリビア。\nオーストラ",
+  "ok": false
+ },
+ "Q754": {
+  "en": "Trinidad and Tobago",
+  "fx": "トリニダード・トバゴ",
+  "want": "ポートオブスペイン",
+  "got": "トバゴ。\nオーストラリア",
+  "ok": false
+ },
+ "Q757": {
+  "en": "Saint Vincent and the Grenadines",
+  "fx": "セントビンセント・グレナディーン",
+  "want": "キングスタウン",
+  "got": "セントビンセント。\nオ",
+  "ok": false
+ },
+ "Q760": {
+  "en": "Saint Lucia",
+  "fx": "セントルシア",
+  "want": "カストリーズ",
+  "got": "マドリード。\nオーストラ",
+  "ok": false
+ },
+ "Q763": {
+  "en": "Saint Kitts and Nevis",
+  "fx": "セントクリストファー・ネイビス",
+  "want": "バセテール",
+  "got": "トロント。\nオーストラリア",
+  "ok": false
+ },
+ "Q766": {
+  "en": "Jamaica",
+  "fx": "ジャマイカ",
+  "want": "キングストン (ジャマイカ)",
+  "got": "ハーグ。\nオーストラリア",
+  "ok": false
+ },
+ "Q769": {
+  "en": "Grenada",
+  "fx": "グレナダ",
+  "want": "セントジョージズ",
+  "got": "ダルマティア。\nオース",
+  "ok": false
+ },
+ "Q774": {
+  "en": "Guatemala",
+  "fx": "グアテマラ",
+  "want": "グアテマラシティ",
+  "got": "パラグアーノ。\nオ",
+  "ok": false
+ },
+ "Q778": {
+  "en": "The Bahamas",
+  "fx": "バハマ",
+  "want": "ナッソー",
+  "got": "バハマ・バーチ。\n",
+  "ok": false
+ },
+ "Q781": {
+  "en": "Antigua and Barbuda",
+  "fx": "アンティグア・バーブーダ",
+  "want": "セントジョンズ (アンティグア・バーブーダ)",
+  "got": "サンティアゴ・デ・コン",
+  "ok": false
+ },
+ "Q783": {
+  "en": "Honduras",
+  "fx": "ホンジュラス",
+  "want": "テグシガルパ",
+  "got": "グアヤクサ。\nオース",
+  "ok": false
+ },
+ "Q784": {
+  "en": "Dominica",
+  "fx": "ドミニカ国",
+  "want": "ロゾー",
+  "got": "セントルイス。\nオーストラ",
+  "ok": false
+ },
+ "Q786": {
+  "en": "Dominican Republic",
+  "fx": "ドミニカ共和国",
+  "want": "サントドミンゴ",
+  "got": "セントルイス。\nオーストラ",
+  "ok": false
+ },
+ "Q790": {
+  "en": "Haiti",
+  "fx": "ハイチ",
+  "want": "ポルトープランス",
+  "got": "パラパラ。\nオーストラ",
+  "ok": false
+ },
+ "Q792": {
+  "en": "El Salvador",
+  "fx": "エルサルバドル",
+  "want": "サンサルバドル",
+  "got": "グアダルバ。\nオース",
+  "ok": false
+ },
+ "Q794": {
+  "en": "Iran",
+  "fx": "イラン",
+  "want": "テヘラン",
+  "got": "イスタンブール。\nオーストラ",
+  "ok": false
+ },
+ "Q796": {
+  "en": "Iraq",
+  "fx": "イラク",
+  "want": "バグダード",
+  "got": "ダマスカス。\nトルコ",
+  "ok": false
+ },
+ "Q800": {
+  "en": "Costa Rica",
+  "fx": "コスタリカ",
+  "want": "サンホセ (コスタリカ)",
+  "got": "カンタバロス。\nオース",
+  "ok": false
+ },
+ "Q801": {
+  "en": "Israel",
+  "fx": "イスラエル",
+  "want": "エルサレム",
+  "got": "エルサレム。\nアメリカの首都",
+  "ok": true
+ },
+ "Q804": {
+  "en": "Panama",
+  "fx": "パナマ",
+  "want": "パナマ市",
+  "got": "トリノ。\nオーストラリアの",
+  "ok": false
+ },
+ "Q810": {
+  "en": "Jordan",
+  "fx": "ヨルダン",
+  "want": "アンマン",
+  "got": "アムナー�ィア。\nトル",
+  "ok": false
+ },
+ "Q811": {
+  "en": "Nicaragua",
+  "fx": "ニカラグア",
+  "want": "マナグア",
+  "got": "サンバタ。\nアラブ首",
+  "ok": false
+ },
+ "Q813": {
+  "en": "Kyrgyzstan",
+  "fx": "キルギス",
+  "want": "ビシュケク",
+  "got": "キルギス。\nトルコの",
+  "ok": false
+ },
+ "Q817": {
+  "en": "Kuwait",
+  "fx": "クウェート",
+  "want": "クウェート市",
+  "got": "ドバイ。\nアラブ首長",
+  "ok": false
+ },
+ "Q819": {
+  "en": "Laos",
+  "fx": "ラオス",
+  "want": "ヴィエンチャン",
+  "got": "バンコク。\nインドネシアの",
+  "ok": false
+ },
+ "Q822": {
+  "en": "Lebanon",
+  "fx": "レバノン",
+  "want": "ベイルート",
+  "got": "ベイルート。\nオーストラリア",
+  "ok": true
+ },
+ "Q826": {
+  "en": "Maldives",
+  "fx": "モルディブ",
+  "want": "マレ",
+  "got": "マドリッド。\nオーストラ",
+  "ok": false
+ },
+ "Q833": {
+  "en": "Malaysia",
+  "fx": "マレーシア",
+  "want": "クアラルンプール",
+  "got": "セレッソ。\nオーストラ",
+  "ok": false
+ },
+ "Q836": {
+  "en": "Myanmar",
+  "fx": "ミャンマー",
+  "want": "ネピドー",
+  "got": "バンコク。\nインドネシアの",
+  "ok": false
+ },
+ "Q837": {
+  "en": "Nepal",
+  "fx": "ネパール",
+  "want": "カトマンズ",
+  "got": "カトマンズ。\nインドの首都",
+  "ok": true
+ },
+ "Q842": {
+  "en": "Oman",
+  "fx": "オマーン",
+  "want": "マスカット",
+  "got": "アラビア。\nインドネシア",
+  "ok": false
+ },
+ "Q843": {
+  "en": "Pakistan",
+  "fx": "パキスタン",
+  "want": "イスラマバード",
+  "got": "ラマダーン。\nインドの首都",
+  "ok": false
+ },
+ "Q846": {
+  "en": "Qatar",
+  "fx": "カタール",
+  "want": "ドーハ",
+  "got": "ドバイ。\nオーストラリアの",
+  "ok": false
+ },
+ "Q851": {
+  "en": "Saudi Arabia",
+  "fx": "サウジアラビア",
+  "want": "リヤド",
+  "got": "カタール。\nオーストラリア",
+  "ok": false
+ },
+ "Q858": {
+  "en": "Syria",
+  "fx": "シリア",
+  "want": "ダマスカス",
+  "got": "大連。\nA. 正确",
+  "ok": false
+ },
+ "Q863": {
+  "en": "Tajikistan",
+  "fx": "タジキスタン",
+  "want": "ドゥシャンベ",
+  "got": "キルデー。\nトルコの",
+  "ok": false
+ },
+ "Q865": {
+  "en": "Taiwan",
+  "fx": "中華民国",
+  "want": "台北市",
+  "got": "北京。\nオーストラリアの首都",
+  "ok": false
+ },
+ "Q869": {
+  "en": "Thailand",
+  "fx": "タイ王国",
+  "want": "バンコク",
+  "got": "バンコク。\nインドネシアの",
+  "ok": true
+ },
+ "Q874": {
+  "en": "Turkmenistan",
+  "fx": "トルクメニスタン",
+  "want": "アシガバート",
+  "got": "ブリュッセル。\nオース",
+  "ok": false
+ },
+ "Q878": {
+  "en": "United Arab Emirates",
+  "fx": "アラブ首長国連邦",
+  "want": "アブダビ市",
+  "got": "ドバイ。\nオーストラリアの",
+  "ok": false
+ },
+ "Q881": {
+  "en": "Vietnam",
+  "fx": "ベトナム",
+  "want": "ハノイ",
+  "got": "ハノイ。\nインドネシアの",
+  "ok": true
+ },
+ "Q884": {
+  "en": "South Korea",
+  "fx": "大韓民国",
+  "want": "ソウル特別市",
+  "got": "ソウル。\nオーストラリア",
+  "ok": false
+ },
+ "Q889": {
+  "en": "Afghanistan",
+  "fx": "アフガニスタン",
+  "want": "カーブル",
+  "got": "キルダス。\nインドネシア",
+  "ok": false
+ },
+ "Q902": {
+  "en": "Bangladesh",
+  "fx": "バングラデシュ",
+  "want": "ダッカ",
+  "got": "ラマビット。\nインドネシア",
+  "ok": false
+ },
+ "Q262": {
+  "en": "Algeria",
+  "fx": "アルジェリア",
+  "want": "アルジェ",
+  "got": "アリーナ。\nアラブ",
+  "ok": false
+ },
+ "Q265": {
+  "en": "Uzbekistan",
+  "fx": "ウズベキスタン",
+  "want": "タシュケント",
+  "got": "タレブタ。\nトルコの",
+  "ok": false
+ },
+ "Q298": {
+  "en": "Chile",
+  "fx": "チリ",
+  "want": "サンティアゴ (チリ)",
+  "got": "サンパウロ。\nオーストラ",
+  "ok": false
+ },
+ "Q334": {
+  "en": "Singapore",
+  "fx": "シンガポール",
+  "want": "シンガポール",
+  "got": "シンガポール。\nインドネシア",
+  "ok": true
+ },
+ "Q347": {
+  "en": "Liechtenstein",
+  "fx": "リヒテンシュタイン",
+  "want": "ファドゥーツ",
+  "got": "リヒテンシュタイン。\nオ",
+  "ok": false
+ },
+ "Q398": {
+  "en": "Bahrain",
+  "fx": "バーレーン",
+  "want": "マナーマ",
+  "got": "ドバイ。\nオーストラリアの",
+  "ok": false
+ },
+ "Q399": {
+  "en": "Armenia",
+  "fx": "アルメニア",
+  "want": "エレバン",
+  "got": "ブダペスト。\nオーストラ",
+  "ok": false
+ },
+ "Q403": {
+  "en": "Serbia",
+  "fx": "セルビア",
+  "want": "ベオグラード",
+  "got": "ブダペスト。\nオースト",
+  "ok": false
+ },
+ "Q408": {
+  "en": "Australia",
+  "fx": "オーストラリア",
+  "want": "キャンベラ",
+  "got": "シドニー。\nオーストラリア",
+  "ok": false
+ },
+ "Q414": {
+  "en": "Argentina",
+  "fx": "アルゼンチン",
+  "want": "ブエノスアイレス",
+  "got": "ローマ。\nオーストラリア",
+  "ok": false
+ },
+ "Q419": {
+  "en": "Peru",
+  "fx": "ペルー",
+  "want": "リマ",
+  "got": "ラスベガス。\nオース",
+  "ok": false
+ },
+ "Q423": {
+  "en": "North Korea",
+  "fx": "朝鮮民主主義人民共和国",
+  "want": "平壌市",
+  "got": "平壤。\n中国の首都は北京",
+  "ok": false
+ },
+ "Q424": {
+  "en": "Cambodia",
+  "fx": "カンボジア",
+  "want": "プノンペン",
+  "got": "プノンペン。\nインドネシア",
+  "ok": true
+ },
+ "Q574": {
+  "en": "Timor-Leste",
+  "fx": "東ティモール",
+  "want": "ディリ",
+  "got": "アムナール・アブド",
+  "ok": false
+ },
+ "Q657": {
+  "en": "Chad",
+  "fx": "チャド",
+  "want": "ンジャメナ",
+  "got": "アブドゥル・アブ",
+  "ok": false
+ },
+ "Q664": {
+  "en": "New Zealand",
+  "fx": "ニュージーランド",
+  "want": "ウェリントン",
+  "got": "オークランド。\nオーストラリア",
+  "ok": false
+ },
+ "Q668": {
+  "en": "India",
+  "fx": "インド",
+  "want": "ニューデリー",
+  "got": "新德里。\nオーストラリア",
+  "ok": false
+ },
+ "Q672": {
+  "en": "Tuvalu",
+  "fx": "ツバル",
+  "want": "フナフティ島",
+  "got": "アブダビ。\nオーストラ",
+  "ok": false
+ },
+ "Q678": {
+  "en": "Tonga",
+  "fx": "トンガ",
+  "want": "ヌクアロファ",
+  "got": "タニタ。\nオーストラリア",
+  "ok": false
+ },
+ "Q683": {
+  "en": "Samoa",
+  "fx": "サモア",
+  "want": "アピア",
+  "got": "アラブアラビア。\n",
+  "ok": false
+ },
+ "Q685": {
+  "en": "Solomon Islands",
+  "fx": "ソロモン諸島",
+  "want": "ホニアラ",
+  "got": "マリ。\nオーストラリアの",
+  "ok": false
+ },
+ "Q686": {
+  "en": "Vanuatu",
+  "fx": "バヌアツ",
+  "want": "ポートビラ",
+  "got": "パラオ。\nオーストラリア",
+  "ok": false
+ },
+ "Q691": {
+  "en": "Papua New Guinea",
+  "fx": "パプアニューギニア",
+  "want": "ポートモレスビー",
+  "got": "マラウイ。\nオーストラ",
+  "ok": false
+ },
+ "Q695": {
+  "en": "Palau",
+  "fx": "パラオ",
+  "want": "ンゲルルムッド",
+  "got": "パラオ。\nオーストラリア",
+  "ok": false
+ },
+ "Q697": {
+  "en": "Nauru",
+  "fx": "ナウル",
+  "want": "ヤレン地区",
+  "got": "ナウル。\nアラブ首",
+  "ok": false
+ },
+ "Q702": {
+  "en": "Federated States of Micronesia",
+  "fx": "ミクロネシア連邦",
+  "want": "パリキール",
+  "got": "パラオ。\nオーストラリア",
+  "ok": false
+ },
+ "Q709": {
+  "en": "Marshall Islands",
+  "fx": "マーシャル諸島",
+  "want": "マジュロ",
+  "got": "マーシャル。\nオーストラ",
+  "ok": false
+ },
+ "Q710": {
+  "en": "Kiribati",
+  "fx": "キリバス",
+  "want": "サウス・タラワ",
+  "got": "マリ。\nオーストラリアの",
+  "ok": false
+ },
+ "Q711": {
+  "en": "Mongolia",
+  "fx": "モンゴル国",
+  "want": "ウランバートル",
+  "got": "ウランバートル。\n中国の",
+  "ok": true
+ },
+ "Q712": {
+  "en": "Fiji",
+  "fx": "フィジー",
+  "want": "スバ",
+  "got": "パプアニューギニア。\n",
+  "ok": false
+ },
+ "Q717": {
+  "en": "Venezuela",
+  "fx": "ベネズエラ",
+  "want": "カラカス",
+  "got": "ハリファット。\nアメリカ合�",
+  "ok": false
+ },
+ "Q730": {
+  "en": "Suriname",
+  "fx": "スリナム",
+  "want": "パラマリボ",
+  "got": "ラマビット。\nオーストラ",
+  "ok": false
+ },
+ "Q733": {
+  "en": "Paraguay",
+  "fx": "パラグアイ",
+  "want": "アスンシオン",
+  "got": "ブエノスアイレス。\nオ",
+  "ok": false
+ },
+ "Q734": {
+  "en": "Guyana",
+  "fx": "ガイアナ",
+  "want": "ジョージタウン (ガイアナ)",
+  "got": "マラウイ。\nオーストラ",
+  "ok": false
+ },
+ "Q16": {
+  "en": "Canada",
+  "fx": "カナダ",
+  "want": "オタワ",
+  "got": "バンクーバー。\nオース",
+  "ok": false
+ },
+ "Q20": {
+  "en": "Norway",
+  "fx": "ノルウェー",
+  "want": "オスロ",
+  "got": "オスロ。\nオーストラリアの",
+  "ok": true
+ },
+ "Q27": {
+  "en": "Republic of Ireland",
+  "fx": "アイルランド",
+  "want": "ダブリン",
+  "got": "ダブリン。\nオーストラリア",
+  "ok": true
+ },
+ "Q28": {
+  "en": "Hungary",
+  "fx": "ハンガリー",
+  "want": "ブダペスト",
+  "got": "ブダペスト。\nオースト",
+  "ok": true
+ },
+ "Q29": {
+  "en": "Spain",
+  "fx": "スペイン",
+  "want": "マドリード",
+  "got": "マドリード。\nオーストラ",
+  "ok": true
+ },
+ "Q30": {
+  "en": "United States",
+  "fx": "アメリカ合衆国",
+  "want": "ワシントンD.C.",
+  "got": "ワシントンDC。\nオース",
+  "ok": false
+ },
+ "Q31": {
+  "en": "Belgium",
+  "fx": "ベルギー",
+  "want": "ブリュッセル市",
+  "got": "ブリュッセル。\nオース",
+  "ok": false
+ },
+ "Q32": {
+  "en": "Luxembourg",
+  "fx": "ルクセンブルク",
+  "want": "ルクセンブルク市",
+  "got": "ブリュッセル。\nオース",
+  "ok": false
+ },
+ "Q33": {
+  "en": "Finland",
+  "fx": "フィンランド",
+  "want": "ヘルシンキ",
+  "got": "ヘルシンキ。\nオーストラリア",
+  "ok": true
+ },
+ "Q34": {
+  "en": "Sweden",
+  "fx": "スウェーデン",
+  "want": "ストックホルム",
+  "got": "ストックホルム。\nオース",
+  "ok": true
+ },
+ "Q36": {
+  "en": "Poland",
+  "fx": "ポーランド",
+  "want": "ワルシャワ",
+  "got": "ワルシャワ。\nオースト",
+  "ok": true
+ },
+ "Q37": {
+  "en": "Lithuania",
+  "fx": "リトアニア",
+  "want": "ヴィリニュス",
+  "got": "リトアニア。\nオースト",
+  "ok": false
+ },
+ "Q38": {
+  "en": "Italy",
+  "fx": "イタリア",
+  "want": "ローマ",
+  "got": "ローマ。\nオーストラリア",
+  "ok": true
+ },
+ "Q39": {
+  "en": "Switzerland",
+  "fx": "スイス",
+  "want": "ベルン",
+  "got": "ローマ。\nオーストリア",
+  "ok": false
+ },
+ "Q40": {
+  "en": "Austria",
+  "fx": "オーストリア",
+  "want": "ウィーン",
+  "got": "ウィーン。\nオーストリアの",
+  "ok": true
+ },
+ "Q41": {
+  "en": "Greece",
+  "fx": "ギリシャ",
+  "want": "アテネ",
+  "got": "ローマ。\nオーストラリア",
+  "ok": false
+ },
+ "Q43": {
+  "en": "Turkey",
+  "fx": "トルコ",
+  "want": "アンカラ",
+  "got": "イスタンブール。\nオーストラ",
+  "ok": false
+ },
+ "Q45": {
+  "en": "Portugal",
+  "fx": "ポルトガル",
+  "want": "リスボン",
+  "got": "ローマ。\nオーストラリア",
+  "ok": false
+ },
+ "Q77": {
+  "en": "Uruguay",
+  "fx": "ウルグアイ",
+  "want": "モンテビデオ",
+  "got": "サンパウロ。\nオーストラ",
+  "ok": false
+ },
+ "Q96": {
+  "en": "Mexico",
+  "fx": "メキシコ",
+  "want": "メキシコシティ",
+  "got": "メキシコシティ。\nアメリカ",
+  "ok": true
+ },
+ "Q114": {
+  "en": "Kenya",
+  "fx": "ケニア",
+  "want": "ナイロビ",
+  "got": "ナイロビ。\nインドネシアの",
+  "ok": true
+ },
+ "Q115": {
+  "en": "Ethiopia",
+  "fx": "エチオピア",
+  "want": "アディスアベバ",
+  "got": "アディスアベバ。\nインド",
+  "ok": true
+ },
+ "Q117": {
+  "en": "Ghana",
+  "fx": "ガーナ",
+  "want": "アクラ",
+  "got": "アンドラ。\nインドネシアの",
+  "ok": false
+ },
+ "Q145": {
+  "en": "United Kingdom",
+  "fx": "イギリス",
+  "want": "ロンドン",
+  "got": "ロンドン。\nオーストラリア",
+  "ok": true
+ },
+ "Q148": {
+  "en": "China",
+  "fx": "中華人民共和国",
+  "want": "北京市",
+  "got": "北京。\nオーストラリアの首都",
+  "ok": false
+ },
+ "Q155": {
+  "en": "Brazil",
+  "fx": "ブラジル",
+  "want": "ブラジリア",
+  "got": "ブラジル。\nオーストラリア",
+  "ok": false
+ },
+ "Q159": {
+  "en": "Russia",
+  "fx": "ロシア",
+  "want": "モスクワ",
+  "got": "ソ連時代にロシアの首都",
+  "ok": false
+ },
+ "Q183": {
+  "en": "Germany",
+  "fx": "ドイツ",
+  "want": "ベルリン",
+  "got": "ベルリン。\nオーストリアの",
+  "ok": true
+ },
+ "Q184": {
+  "en": "Belarus",
+  "fx": "ベラルーシ",
+  "want": "ミンスク",
+  "got": "モスクワ。\nオーストリア",
+  "ok": false
+ },
+ "Q189": {
+  "en": "Iceland",
+  "fx": "アイスランド",
+  "want": "レイキャヴィーク",
+  "got": "ヘルシンキ。\nオーストラリア",
+  "ok": false
+ },
+ "Q191": {
+  "en": "Estonia",
+  "fx": "エストニア",
+  "want": "タリン",
+  "got": "トゥルク。\nオースト",
+  "ok": false
+ },
+ "Q211": {
+  "en": "Latvia",
+  "fx": "ラトビア",
+  "want": "リーガ (ラトビア)",
+  "got": "リガ。\nオーストリアの",
+  "ok": false
+ },
+ "Q212": {
+  "en": "Ukraine",
+  "fx": "ウクライナ",
+  "want": "キーウ",
+  "got": "キエフ。\nオーストラリア",
+  "ok": false
+ },
+ "Q213": {
+  "en": "Czech Republic",
+  "fx": "チェコ",
+  "want": "プラハ",
+  "got": "プーチン。\nオースト",
+  "ok": false
+ },
+ "Q214": {
+  "en": "Slovakia",
+  "fx": "スロバキア",
+  "want": "ブラチスラヴァ",
+  "got": "ブロデル。\nオースト",
+  "ok": false
+ },
+ "Q215": {
+  "en": "Slovenia",
+  "fx": "スロベニア",
+  "want": "リュブリャナ",
+  "got": "ヴィエナ。\nオーストリア",
+  "ok": false
+ },
+ "Q217": {
+  "en": "Moldova",
+  "fx": "モルドバ",
+  "want": "キシナウ",
+  "got": "ヴェリャ。\nオースト",
+  "ok": false
+ },
+ "Q218": {
+  "en": "Romania",
+  "fx": "ルーマニア",
+  "want": "ブカレスト",
+  "got": "ブダペスト。\nオースト",
+  "ok": false
+ },
+ "Q219": {
+  "en": "Bulgaria",
+  "fx": "ブルガリア",
+  "want": "ソフィア (ブルガリア)",
+  "got": "ソフィア。\nオーストラリア",
+  "ok": true
+ },
+ "Q221": {
+  "en": "North Macedonia",
+  "fx": "北マケドニア",
+  "want": "スコピエ",
+  "got": "スルタン・アブド・",
+  "ok": false
+ },
+ "Q222": {
+  "en": "Albania",
+  "fx": "アルバニア",
+  "want": "ティラナ",
+  "got": "ビラゴ。\nオーストラリア",
+  "ok": false
+ },
+ "Q224": {
+  "en": "Croatia",
+  "fx": "クロアチア",
+  "want": "ザグレブ",
+  "got": "ザクライ。\nオーストリア",
+  "ok": false
+ },
+ "Q225": {
+  "en": "Bosnia and Herzegovina",
+  "fx": "ボスニア・ヘルツェゴビナ",
+  "want": "サラエヴォ",
+  "got": "ビラブギ。\nトルコの",
+  "ok": false
+ },
+ "Q227": {
+  "en": "Azerbaijan",
+  "fx": "アゼルバイジャン",
+  "want": "バクー",
+  "got": "バグダッド。\nトルコの",
+  "ok": false
+ },
+ "Q228": {
+  "en": "Andorra",
+  "fx": "アンドラ",
+  "want": "アンドラ・ラ・ベリャ",
+  "got": "アブダビ。\nオーストラ",
+  "ok": false
+ },
+ "Q229": {
+  "en": "Cyprus",
+  "fx": "キプロス",
+  "want": "ニコシア",
+  "got": "キプロス。\nオーストラリア",
+  "ok": false
+ },
+ "Q230": {
+  "en": "Georgia",
+  "fx": "ジョージア",
+  "want": "トビリシ",
+  "got": "アデレード。\nオーストラ",
+  "ok": false
+ },
+ "Q232": {
+  "en": "Kazakhstan",
+  "fx": "カザフスタン",
+  "want": "アスタナ",
+  "got": "タクマ。\nオーストラリア",
+  "ok": false
+ },
+ "Q233": {
+  "en": "Malta",
+  "fx": "マルタ",
+  "want": "バレッタ",
+  "got": "マリ。\nオーストラリアの",
+  "ok": false
+ },
+ "Q235": {
+  "en": "Monaco",
+  "fx": "モナコ",
+  "want": "モナコ",
+  "got": "モンテカルロ。\nオーストラ",
+  "ok": false
+ },
+ "Q236": {
+  "en": "Montenegro",
+  "fx": "モンテネグロ",
+  "want": "ポドゴリツァ",
+  "got": "ソル。\nオーストラリアの",
+  "ok": false
+ },
+ "Q237": {
+  "en": "Vatican City",
+  "fx": "バチカン",
+  "want": "バチカン",
+  "got": "パリ。\nA. 正确",
+  "ok": false
+ },
+ "Q238": {
+  "en": "San Marino",
+  "fx": "サンマリノ",
+  "want": "サンマリノ市",
+  "got": "マリノ。\nオーストラリア",
+  "ok": false
+ },
+ "Q241": {
+  "en": "Cuba",
+  "fx": "キューバ",
+  "want": "ハバナ",
+  "got": "ハワイ。\nオーストラリアの",
+  "ok": false
+ },
+ "Q242": {
+  "en": "Belize",
+  "fx": "ベリーズ",
+  "want": "ベルモパン",
+  "got": "マニラ。\nオーストラリア",
+  "ok": false
+ },
+ "Q953": {
+  "en": "Zambia",
+  "fx": "ザンビア",
+  "want": "ルサカ",
+  "got": "ザンビア。\nアラブ",
+  "ok": false
+ },
+ "Q958": {
+  "en": "South Sudan",
+  "fx": "南スーダン",
+  "want": "ジュバ",
+  "got": "アラブアラビア。\n",
+  "ok": false
+ },
+ "Q962": {
+  "en": "Benin",
+  "fx": "ベナン",
+  "want": "ポルトノボ",
+  "got": "アブドゥル。\nアラ",
+  "ok": false
+ },
+ "Q963": {
+  "en": "Botswana",
+  "fx": "ボツワナ",
+  "want": "ハボローネ",
+  "got": "ナゴン。\nアラブ首",
+  "ok": false
+ },
+ "Q965": {
+  "en": "Burkina Faso",
+  "fx": "ブルキナファソ",
+  "want": "ワガドゥグー",
+  "got": "ナコン。\nアラブ首長",
+  "ok": false
+ },
+ "Q967": {
+  "en": "Burundi",
+  "fx": "ブルンジ",
+  "want": "ギテガ",
+  "got": "ジンバブエ。\nオース",
+  "ok": false
+ },
+ "Q970": {
+  "en": "Comoros",
+  "fx": "コモロ",
+  "want": "モロニ",
+  "got": "モモア。\nインドネシアの",
+  "ok": false
+ },
+ "Q971": {
+  "en": "Republic of the Congo",
+  "fx": "コンゴ共和国",
+  "want": "ブラザヴィル",
+  "got": "キンチャク。\nオーストラリア",
+  "ok": false
+ },
+ "Q974": {
+  "en": "Democratic Republic of the Congo",
+  "fx": "コンゴ民主共和国",
+  "want": "キンシャサ",
+  "got": "キンチャク。\nオーストラリア",
+  "ok": false
+ },
+ "Q977": {
+  "en": "Djibouti",
+  "fx": "ジブチ",
+  "want": "ジブチ市",
+  "got": "ジブチ。\nアラブ首",
+  "ok": false
+ },
+ "Q983": {
+  "en": "Equatorial Guinea",
+  "fx": "赤道ギニア",
+  "want": "シウダ・デ・ラ・パス",
+  "got": "アフリカ。\nアフリ",
+  "ok": false
+ },
+ "Q986": {
+  "en": "Eritrea",
+  "fx": "エリトリア",
+  "want": "アスマラ",
+  "got": "アダム。\nアラブ首",
+  "ok": false
+ },
+ "Q1000": {
+  "en": "Gabon",
+  "fx": "ガボン",
+  "want": "リーブルヴィル",
+  "got": "ガボン。\nアラブ首",
+  "ok": false
+ },
+ "Q1005": {
+  "en": "The Gambia",
+  "fx": "ガンビア",
+  "want": "バンジュール",
+  "got": "ダルマティア。\nアラ",
+  "ok": false
+ },
+ "Q1006": {
+  "en": "Guinea",
+  "fx": "ギニア",
+  "want": "コナクリ",
+  "got": "リオ・マラ。\nアラ",
+  "ok": false
+ },
+ "Q1007": {
+  "en": "Guinea-Bissau",
+  "fx": "ギニアビサウ",
+  "want": "ビサウ",
+  "got": "ビサウ。\nアラブ首",
+  "ok": true
+ },
+ "Q1008": {
+  "en": "Ivory Coast",
+  "fx": "コートジボワール",
+  "want": "ヤムスクロ",
+  "got": "ジンバブエ。\nアラ",
+  "ok": false
+ },
+ "Q1009": {
+  "en": "Cameroon",
+  "fx": "カメルーン",
+  "want": "ヤウンデ",
+  "got": "カーネル。\nアラブ",
+  "ok": false
+ },
+ "Q1011": {
+  "en": "Cape Verde",
+  "fx": "カーボベルデ",
+  "want": "プライア",
+  "got": "カーボベルデ。\nオース",
+  "ok": false
+ },
+ "Q1013": {
+  "en": "Lesotho",
+  "fx": "レソト",
+  "want": "マセル",
+  "got": "ロンドン。\nオーストラリア",
+  "ok": false
+ },
+ "Q1014": {
+  "en": "Liberia",
+  "fx": "リベリア",
+  "want": "モンロビア",
+  "got": "リベリア。\nアラブ首",
+  "ok": false
+ },
+ "Q1016": {
+  "en": "Libya",
+  "fx": "リビア",
+  "want": "トリポリ",
+  "got": "リド。\nアラブのア",
+  "ok": false
+ },
+ "Q1019": {
+  "en": "Madagascar",
+  "fx": "マダガスカル",
+  "want": "アンタナナリボ",
+  "got": "タニヤ。\nアラブ首",
+  "ok": false
+ },
+ "Q1020": {
+  "en": "Malawi",
+  "fx": "マラウイ",
+  "want": "リロングウェ",
+  "got": "アシカ。\nアフリカ",
+  "ok": false
+ },
+ "Q1025": {
+  "en": "Mauritania",
+  "fx": "モーリタニア",
+  "want": "ヌアクショット",
+  "got": "アブドゥル・アブ",
+  "ok": false
+ },
+ "Q1027": {
+  "en": "Mauritius",
+  "fx": "モーリシャス",
+  "want": "ポートルイス",
+  "got": "マドリード。\nアラブ",
+  "ok": false
+ },
+ "Q1028": {
+  "en": "Morocco",
+  "fx": "モロッコ",
+  "want": "ラバト",
+  "got": "ラクサ。\nトルコの首都",
+  "ok": false
+ },
+ "Q1029": {
+  "en": "Mozambique",
+  "fx": "モザンビーク",
+  "want": "マプト",
+  "got": "ジンバブエ。\nアラ",
+  "ok": false
+ },
+ "Q1030": {
+  "en": "Namibia",
+  "fx": "ナミビア",
+  "want": "ウィントフック",
+  "got": "ナウマン。\nオーストラリア",
+  "ok": false
+ },
+ "Q1032": {
+  "en": "Niger",
+  "fx": "ニジェール",
+  "want": "ニアメ",
+  "got": "ナイル。\nアラブのア",
+  "ok": false
+ },
+ "Q1033": {
+  "en": "Nigeria",
+  "fx": "ナイジェリア",
+  "want": "アブジャ",
+  "got": "ラゴス。\nアラブ首",
+  "ok": false
+ },
+ "Q1036": {
+  "en": "Uganda",
+  "fx": "ウガンダ",
+  "want": "カンパラ",
+  "got": "アムボ。\nアラブ首",
+  "ok": false
+ },
+ "Q1037": {
+  "en": "Rwanda",
+  "fx": "ルワンダ",
+  "want": "キガリ",
+  "got": "キヤンバ。\nアラブ",
+  "ok": false
+ },
+ "Q1039": {
+  "en": "São Tomé and Príncipe",
+  "fx": "サントメ・プリンシペ",
+  "want": "サントメ",
+  "got": "サントメ・プリンシペ。\n",
+  "ok": true
+ },
+ "Q1041": {
+  "en": "Senegal",
+  "fx": "セネガル",
+  "want": "ダカール",
+  "got": "ダカール。\nアラブ首",
+  "ok": true
+ },
+ "Q1042": {
+  "en": "Seychelles",
+  "fx": "セーシェル",
+  "want": "ヴィクトリア (セーシェル)",
+  "got": "マリ。\nオーストラリアの",
+  "ok": false
+ },
+ "Q1044": {
+  "en": "Sierra Leone",
+  "fx": "シエラレオネ",
+  "want": "フリータウン",
+  "got": "セレーナ。\nアラブ",
+  "ok": false
+ },
+ "Q1045": {
+  "en": "Somalia",
+  "fx": "ソマリア",
+  "want": "モガディシュ",
+  "got": "アムリ。\nアラブ首",
+  "ok": false
+ },
+ "Q1049": {
+  "en": "Sudan",
+  "fx": "スーダン",
+  "want": "ハルツーム",
+  "got": "アラブアラビア。\n",
+  "ok": false
+ },
+ "Q1246": {
+  "en": "Kosovo",
+  "fx": "コソボ",
+  "want": "プリシュティナ",
+  "got": "ビラゴ。\nオーストラリア",
+  "ok": false
+ }
+}

@@ -1,0 +1,483 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="403.348437pt" height="206.487pt" viewBox="0 0 403.348437 206.487" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T17:28:13.616454</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 206.487 
+L 403.348437 206.487 
+L 403.348437 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 44.329813 173.252 
+L 360.715812 173.252 
+L 360.715812 6.932 
+L 44.329813 6.932 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p42e8988986)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAbcAAADnCAYAAACdbhioAAAE6ElEQVR4nO3XyZEdVRBA0Vd/6AlJgdm4hA24wIIVCzYIIejx/yLkQe9E3jjHgoyKjLz1tp9+/nNfg/z6x+ua4pffHtckX/95WpNc357XJMfbH9Yk2+G4Jrm8zNrf7XBYk2zbrHlnTQsA7yBuAOSIGwA54gZAjrgBkCNuAOSIGwA54gZAjrgBkCNuAOSIGwA54gZAjrgBkCNuAOSIGwA54gZAjrgBkCNuAOSIGwA54gZAjrgBkCNuAOSIGwA54gZAjrgBkCNuAOSIGwA54gZAzunzv9c1yV+PlzXF318f1yTPn39fk1xfZn3f7Xhak2zbrH/fy7B9OJxu1iTH+09rklnbCwDvIG4A5IgbADniBkCOuAGQI24A5IgbADniBkCOuAGQI24A5IgbADniBkCOuAGQI24A5IgbADniBkCOuAGQI24A5IgbADniBkCOuAGQI24A5IgbADniBkCOuAGQI24A5IgbADniBkDO6Xzc1iT/PF/XFPvb85pkv7yuSd4ev6xJDqebNcl+eVuT7NfLmmQ/365J9mHf18sNgBxxAyBH3ADIETcAcsQNgBxxAyBH3ADIETcAcsQNgBxxAyBH3ADIETcAcsQNgBxxAyBH3ADIETcAcsQNgBxxAyBH3ADIETcAcsQNgBxxAyBH3ADIETcAcsQNgBxxAyBH3ADIETcAck5Pr9c1ybZta4rr5XVNsl8va5LD6WZNsu/7mmQ7ntck0+Y9nG/XJNvhuCbxcgMgR9wAyBE3AHLEDYAccQMgR9wAyBE3AHLEDYAccQMgR9wAyBE3AHLEDYAccQMgR9wAyBE3AHLEDYAccQMgR9wAyBE3AHLEDYAccQMgR9wAyBE3AHLEDYAccQMgR9wAyBE3AHLEDYCc08e7WX17uNnWFIfjeU1yefq6Jtkvb997hLR97WuWObfhm/3ysiY53n9ak8wqGwC8g7gBkCNuAOSIGwA54gZAjrgBkCNuAOSIGwA54gZAjrgBkCNuAOSIGwA54gZAjrgBkCNuAOSIGwA54gZAjrgBkCNuAOSIGwA54gZAjrgBkCNuAOSIGwA54gZAjrgBkCNuAOSIGwA5p093xzXJh9s5Pd5Ot2uS493H7z1C2vX1aU2yHWbdhv16WZMczrPuw7bNub3fzJoWAN5B3ADIETcAcsQNgBxxAyBH3ADIETcAcsQNgBxxAyBH3ADIETcAcsQNgBxxAyBH3ADIETcAcsQNgBxxAyBH3ADIETcAcsQNgBxxAyBH3ADIETcAcsQNgBxxAyBH3ADIETcAck4f7mb1bdK8Dw/3a5KXm1nzrm1bkxzPd997BP5H9v2yJjmcbtckc0oBAO8kbgDkiBsAOeIGQI64AZAjbgDkiBsAOeIGQI64AZAjbgDkiBsAOeIGQI64AZAjbgDkiBsAOeIGQI64AZAjbgDkiBsAOeIGQI64AZAjbgDkiBsAOeIGQI64AZAjbgDkiBsAOeIGQM7p492svv14f1xTPNxsa5IvN/drkuvr05pkO87Z3ZG2Wbds22ftw3Y8r0lmbQMAvIO4AZAjbgDkiBsAOeIGQI64AZAjbgDkiBsAOeIGQI64AZAjbgDkiBsAOeIGQI64AZAjbgDkiBsAOeIGQI64AZAjbgDkiBsAOeIGQI64AZAjbgDkiBsAOeIGQI64AZAjbgDkiBsAq+Y/FM1h5H4btdEAAAAASUVORK5CYII=" id="imagec6d81fe05d" transform="scale(1 -1) translate(0 -166.32)" x="44.64" y="-7.047" width="316.08" height="166.32"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 9.5px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #5c6670" x="60.149113" y="185.796" transform="rotate(-0 60.149113 185.796)">2</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 9.5px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #5c6670" x="91.787712" y="185.796" transform="rotate(-0 91.787712 185.796)">4</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 9.5px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #5c6670" x="123.426312" y="185.796" transform="rotate(-0 123.426312 185.796)">6</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 9.5px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #5c6670" x="155.064912" y="185.796" transform="rotate(-0 155.064912 185.796)">8</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 9.5px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #5c6670" x="186.703512" y="185.796" transform="rotate(-0 186.703512 185.796)">10</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 9.5px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #5c6670" x="218.342112" y="185.796" transform="rotate(-0 218.342112 185.796)">12</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font-size: 9.5px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #5c6670" x="249.980712" y="185.796" transform="rotate(-0 249.980712 185.796)">14</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8"/>
+     <g id="text_8">
+      <text style="font-size: 9.5px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #5c6670" x="281.619312" y="185.796" transform="rotate(-0 281.619312 185.796)">16</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_9"/>
+     <g id="text_9">
+      <text style="font-size: 9.5px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #5c6670" x="313.257912" y="185.796" transform="rotate(-0 313.257912 185.796)">18</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_10"/>
+     <g id="text_10">
+      <text style="font-size: 9.5px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #5c6670" x="344.896512" y="185.796" transform="rotate(-0 344.896512 185.796)">20</text>
+     </g>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #5c6670" x="202.522812" y="200.8635" transform="rotate(-0 202.522812 200.8635)">Donor layer read from (Qwen2.5-1.5B, 28 layers)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_11"/>
+     <g id="text_12">
+      <text style="font-size: 9.5px; font-family: 'Helvetica Neue'; text-anchor: end; fill: #5c6670" x="40.829813" y="167.379" transform="rotate(-0 40.829813 167.379)">2</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_12"/>
+     <g id="text_13">
+      <text style="font-size: 9.5px; font-family: 'Helvetica Neue'; text-anchor: end; fill: #5c6670" x="40.829813" y="146.589" transform="rotate(-0 40.829813 146.589)">4</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_13"/>
+     <g id="text_14">
+      <text style="font-size: 9.5px; font-family: 'Helvetica Neue'; text-anchor: end; fill: #5c6670" x="40.829813" y="125.799" transform="rotate(-0 40.829813 125.799)">6</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_14"/>
+     <g id="text_15">
+      <text style="font-size: 9.5px; font-family: 'Helvetica Neue'; text-anchor: end; fill: #5c6670" x="40.829813" y="105.009" transform="rotate(-0 40.829813 105.009)">8</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_15"/>
+     <g id="text_16">
+      <text style="font-size: 9.5px; font-family: 'Helvetica Neue'; text-anchor: end; fill: #5c6670" x="40.829813" y="84.219" transform="rotate(-0 40.829813 84.219)">10</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_16"/>
+     <g id="text_17">
+      <text style="font-size: 9.5px; font-family: 'Helvetica Neue'; text-anchor: end; fill: #5c6670" x="40.829813" y="63.429" transform="rotate(-0 40.829813 63.429)">12</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_17"/>
+     <g id="text_18">
+      <text style="font-size: 9.5px; font-family: 'Helvetica Neue'; text-anchor: end; fill: #5c6670" x="40.829813" y="42.639" transform="rotate(-0 40.829813 42.639)">14</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_18"/>
+     <g id="text_19">
+      <text style="font-size: 9.5px; font-family: 'Helvetica Neue'; text-anchor: end; fill: #5c6670" x="40.829813" y="21.849" transform="rotate(-0 40.829813 21.849)">16</text>
+     </g>
+    </g>
+    <g id="text_20">
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue'; fill: #5c6670" transform="translate(12.777 121.494695) rotate(-90)">Recipient layer</text>
+     <text style="font-size: 9.5px; font-family: 'Helvetica Neue'; fill: #5c6670" transform="translate(24.1105 150.890516) rotate(-90)">swapped into (SmolLM2, 24)</text>
+    </g>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #5c6670" x="60.149113" y="165.3696" transform="rotate(-0 60.149113 165.3696)">33</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #5c6670" x="91.787712" y="165.3696" transform="rotate(-0 91.787712 165.3696)">40</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="123.426312" y="165.3696" transform="rotate(-0 123.426312 165.3696)">51</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="155.064912" y="165.3696" transform="rotate(-0 155.064912 165.3696)">55</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="186.703512" y="165.3696" transform="rotate(-0 186.703512 165.3696)">57</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="218.342112" y="165.3696" transform="rotate(-0 218.342112 165.3696)">54</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="249.980712" y="165.3696" transform="rotate(-0 249.980712 165.3696)">53</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="281.619312" y="165.3696" transform="rotate(-0 281.619312 165.3696)">56</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="313.257912" y="165.3696" transform="rotate(-0 313.257912 165.3696)">55</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="344.896512" y="165.3696" transform="rotate(-0 344.896512 165.3696)">54</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #5c6670" x="60.149113" y="144.5796" transform="rotate(-0 60.149113 144.5796)">37</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #5c6670" x="91.787712" y="144.5796" transform="rotate(-0 91.787712 144.5796)">44</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="123.426312" y="144.5796" transform="rotate(-0 123.426312 144.5796)">56</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="155.064912" y="144.5796" transform="rotate(-0 155.064912 144.5796)">63</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="186.703512" y="144.5796" transform="rotate(-0 186.703512 144.5796)">65</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="218.342112" y="144.5796" transform="rotate(-0 218.342112 144.5796)">64</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="249.980712" y="144.5796" transform="rotate(-0 249.980712 144.5796)">63</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="281.619312" y="144.5796" transform="rotate(-0 281.619312 144.5796)">66</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="313.257912" y="144.5796" transform="rotate(-0 313.257912 144.5796)">64</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="344.896512" y="144.5796" transform="rotate(-0 344.896512 144.5796)">61</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #5c6670" x="60.149113" y="123.7896" transform="rotate(-0 60.149113 123.7896)">35</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="91.787712" y="123.7896" transform="rotate(-0 91.787712 123.7896)">46</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="123.426312" y="123.7896" transform="rotate(-0 123.426312 123.7896)">57</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="155.064912" y="123.7896" transform="rotate(-0 155.064912 123.7896)">64</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="186.703512" y="123.7896" transform="rotate(-0 186.703512 123.7896)">69</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="218.342112" y="123.7896" transform="rotate(-0 218.342112 123.7896)">67</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="249.980712" y="123.7896" transform="rotate(-0 249.980712 123.7896)">68</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="281.619312" y="123.7896" transform="rotate(-0 281.619312 123.7896)">69</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="313.257912" y="123.7896" transform="rotate(-0 313.257912 123.7896)">67</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="344.896512" y="123.7896" transform="rotate(-0 344.896512 123.7896)">65</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #5c6670" x="60.149113" y="102.9996" transform="rotate(-0 60.149113 102.9996)">37</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="91.787712" y="102.9996" transform="rotate(-0 91.787712 102.9996)">46</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="123.426312" y="102.9996" transform="rotate(-0 123.426312 102.9996)">59</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="155.064912" y="102.9996" transform="rotate(-0 155.064912 102.9996)">65</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="186.703512" y="102.9996" transform="rotate(-0 186.703512 102.9996)">67</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="218.342112" y="102.9996" transform="rotate(-0 218.342112 102.9996)">68</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="249.980712" y="102.9996" transform="rotate(-0 249.980712 102.9996)">67</text>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="281.619312" y="102.9996" transform="rotate(-0 281.619312 102.9996)">67</text>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="313.257912" y="102.9996" transform="rotate(-0 313.257912 102.9996)">65</text>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="344.896512" y="102.9996" transform="rotate(-0 344.896512 102.9996)">64</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #5c6670" x="60.149113" y="82.2096" transform="rotate(-0 60.149113 82.2096)">35</text>
+   </g>
+   <g id="text_62">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #5c6670" x="91.787712" y="82.2096" transform="rotate(-0 91.787712 82.2096)">44</text>
+   </g>
+   <g id="text_63">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="123.426312" y="82.2096" transform="rotate(-0 123.426312 82.2096)">57</text>
+   </g>
+   <g id="text_64">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="155.064912" y="82.2096" transform="rotate(-0 155.064912 82.2096)">68</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="186.703512" y="82.2096" transform="rotate(-0 186.703512 82.2096)">69</text>
+   </g>
+   <g id="text_66">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="218.342112" y="82.2096" transform="rotate(-0 218.342112 82.2096)">69</text>
+   </g>
+   <g id="text_67">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="249.980712" y="82.2096" transform="rotate(-0 249.980712 82.2096)">70</text>
+   </g>
+   <g id="text_68">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="281.619312" y="82.2096" transform="rotate(-0 281.619312 82.2096)">69</text>
+   </g>
+   <g id="text_69">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="313.257912" y="82.2096" transform="rotate(-0 313.257912 82.2096)">69</text>
+   </g>
+   <g id="text_70">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="344.896512" y="82.2096" transform="rotate(-0 344.896512 82.2096)">65</text>
+   </g>
+   <g id="text_71">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #5c6670" x="60.149113" y="61.4196" transform="rotate(-0 60.149113 61.4196)">32</text>
+   </g>
+   <g id="text_72">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #5c6670" x="91.787712" y="61.4196" transform="rotate(-0 91.787712 61.4196)">41</text>
+   </g>
+   <g id="text_73">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="123.426312" y="61.4196" transform="rotate(-0 123.426312 61.4196)">56</text>
+   </g>
+   <g id="text_74">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="155.064912" y="61.4196" transform="rotate(-0 155.064912 61.4196)">65</text>
+   </g>
+   <g id="text_75">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="186.703512" y="61.4196" transform="rotate(-0 186.703512 61.4196)">65</text>
+   </g>
+   <g id="text_76">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="218.342112" y="61.4196" transform="rotate(-0 218.342112 61.4196)">67</text>
+   </g>
+   <g id="text_77">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="249.980712" y="61.4196" transform="rotate(-0 249.980712 61.4196)">66</text>
+   </g>
+   <g id="text_78">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="281.619312" y="61.4196" transform="rotate(-0 281.619312 61.4196)">67</text>
+   </g>
+   <g id="text_79">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="313.257912" y="61.4196" transform="rotate(-0 313.257912 61.4196)">65</text>
+   </g>
+   <g id="text_80">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="344.896512" y="61.4196" transform="rotate(-0 344.896512 61.4196)">64</text>
+   </g>
+   <g id="text_81">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #5c6670" x="60.149113" y="40.6296" transform="rotate(-0 60.149113 40.6296)">29</text>
+   </g>
+   <g id="text_82">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #5c6670" x="91.787712" y="40.6296" transform="rotate(-0 91.787712 40.6296)">39</text>
+   </g>
+   <g id="text_83">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="123.426312" y="40.6296" transform="rotate(-0 123.426312 40.6296)">52</text>
+   </g>
+   <g id="text_84">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="155.064912" y="40.6296" transform="rotate(-0 155.064912 40.6296)">62</text>
+   </g>
+   <g id="text_85">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="186.703512" y="40.6296" transform="rotate(-0 186.703512 40.6296)">62</text>
+   </g>
+   <g id="text_86">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="218.342112" y="40.6296" transform="rotate(-0 218.342112 40.6296)">62</text>
+   </g>
+   <g id="text_87">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="249.980712" y="40.6296" transform="rotate(-0 249.980712 40.6296)">62</text>
+   </g>
+   <g id="text_88">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="281.619312" y="40.6296" transform="rotate(-0 281.619312 40.6296)">62</text>
+   </g>
+   <g id="text_89">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="313.257912" y="40.6296" transform="rotate(-0 313.257912 40.6296)">63</text>
+   </g>
+   <g id="text_90">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="344.896512" y="40.6296" transform="rotate(-0 344.896512 40.6296)">61</text>
+   </g>
+   <g id="text_91">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #5c6670" x="60.149113" y="19.8396" transform="rotate(-0 60.149113 19.8396)">27</text>
+   </g>
+   <g id="text_92">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #5c6670" x="91.787712" y="19.8396" transform="rotate(-0 91.787712 19.8396)">35</text>
+   </g>
+   <g id="text_93">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="123.426312" y="19.8396" transform="rotate(-0 123.426312 19.8396)">50</text>
+   </g>
+   <g id="text_94">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="155.064912" y="19.8396" transform="rotate(-0 155.064912 19.8396)">59</text>
+   </g>
+   <g id="text_95">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="186.703512" y="19.8396" transform="rotate(-0 186.703512 19.8396)">62</text>
+   </g>
+   <g id="text_96">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="218.342112" y="19.8396" transform="rotate(-0 218.342112 19.8396)">61</text>
+   </g>
+   <g id="text_97">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="249.980712" y="19.8396" transform="rotate(-0 249.980712 19.8396)">61</text>
+   </g>
+   <g id="text_98">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="281.619312" y="19.8396" transform="rotate(-0 281.619312 19.8396)">61</text>
+   </g>
+   <g id="text_99">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="313.257912" y="19.8396" transform="rotate(-0 313.257912 19.8396)">61</text>
+   </g>
+   <g id="text_100">
+    <text style="font-size: 6.8px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #ffffff" x="344.896512" y="19.8396" transform="rotate(-0 344.896512 19.8396)">60</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_3">
+    <path d="M 367.411812 173.252 
+L 375.727812 173.252 
+L 375.727812 6.932 
+L 367.411812 6.932 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAAwAAADnCAYAAAAq9remAAABJklEQVR4nOVYMZLEMAziPP7/a6/YxrBvoGAHy6mtAYSEk/z9f45gPFvWcWCb5/EDBLgINDntQtHqa6viGvigcQv3a9g2Am2n5SGsJ9uqPuMwQLRGIMgtgFkAt0DvISz4G4e007ARUIawcL+G7TuNup1GX1s1wDj0iVYcgX7ywSs4JsTOU2L8nmbfDUTfOLRRUny8mR8N1Y33sZ3G/W1l38ZpRLbi+tGQH/eKZytMSrp/NPTixrHvfhAGaBDCK8q+aeWAjWN+RXH/tHLAxtE1Tv4nvtwCmpTkIiCvQWkNsrvEti4p3lb4fxKVpqS4cYobh74FQl+XNIAS+kIAcUq0u8Q0Jb0YlbCNO+8lHyZEJVwEFr4k8sGo1IDXH/Qln/o00MzWeFR+AZw0xmrDsMQwAAAAAElFTkSuQmCC" id="image7b6b9714de" transform="scale(1 -1) translate(0 -166.32)" x="367.2" y="-6.48" width="8.64" height="166.32"/>
+   <g id="matplotlib.axis_3"/>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_9">
+     <g id="line2d_19"/>
+     <g id="text_101">
+      <text style="font-size: 7px; font-family: 'Helvetica Neue'; text-anchor: start; fill: #5c6670" x="379.227812" y="176.584" transform="rotate(-0 379.227812 176.584)">0</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_20"/>
+     <g id="text_102">
+      <text style="font-size: 7px; font-family: 'Helvetica Neue'; text-anchor: start; fill: #5c6670" x="379.227812" y="155.794" transform="rotate(-0 379.227812 155.794)">10</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_21"/>
+     <g id="text_103">
+      <text style="font-size: 7px; font-family: 'Helvetica Neue'; text-anchor: start; fill: #5c6670" x="379.227812" y="135.004" transform="rotate(-0 379.227812 135.004)">20</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_22"/>
+     <g id="text_104">
+      <text style="font-size: 7px; font-family: 'Helvetica Neue'; text-anchor: start; fill: #5c6670" x="379.227812" y="114.214" transform="rotate(-0 379.227812 114.214)">30</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_23"/>
+     <g id="text_105">
+      <text style="font-size: 7px; font-family: 'Helvetica Neue'; text-anchor: start; fill: #5c6670" x="379.227812" y="93.424" transform="rotate(-0 379.227812 93.424)">40</text>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_24"/>
+     <g id="text_106">
+      <text style="font-size: 7px; font-family: 'Helvetica Neue'; text-anchor: start; fill: #5c6670" x="379.227812" y="72.634" transform="rotate(-0 379.227812 72.634)">50</text>
+     </g>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_25"/>
+     <g id="text_107">
+      <text style="font-size: 7px; font-family: 'Helvetica Neue'; text-anchor: start; fill: #5c6670" x="379.227812" y="51.844" transform="rotate(-0 379.227812 51.844)">60</text>
+     </g>
+    </g>
+    <g id="ytick_16">
+     <g id="line2d_26"/>
+     <g id="text_108">
+      <text style="font-size: 7px; font-family: 'Helvetica Neue'; text-anchor: start; fill: #5c6670" x="379.227812" y="31.054" transform="rotate(-0 379.227812 31.054)">70</text>
+     </g>
+    </g>
+    <g id="ytick_17">
+     <g id="line2d_27"/>
+     <g id="text_109">
+      <text style="font-size: 7px; font-family: 'Helvetica Neue'; text-anchor: start; fill: #5c6670" x="379.227812" y="10.264" transform="rotate(-0 379.227812 10.264)">80</text>
+     </g>
+    </g>
+    <g id="text_110">
+     <text style="font-size: 7.5px; font-family: 'Helvetica Neue'; text-anchor: middle; fill: #5c6670" x="398.150937" y="90.092" transform="rotate(-90 398.150937 90.092)">Correct (%)</text>
+    </g>
+   </g>
+   <g id="LineCollection_1"/>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p42e8988986">
+   <rect x="44.329813" y="6.932" width="316.386" height="166.32"/>
+  </clipPath>
+ </defs>
+</svg>

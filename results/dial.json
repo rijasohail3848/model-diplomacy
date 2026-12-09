@@ -1,0 +1,4251 @@
+{
+ "alphas": [
+  0.0,
+  0.1,
+  0.2,
+  0.3,
+  0.4,
+  0.5,
+  0.6,
+  0.7,
+  0.8,
+  0.9,
+  1.0
+ ],
+ "n": 74,
+ "acc": [
+  0.13513513513513514,
+  0.21621621621621623,
+  0.3108108108108108,
+  0.44594594594594594,
+  0.527027027027027,
+  0.5405405405405406,
+  0.5675675675675675,
+  0.6621621621621622,
+  0.6621621621621622,
+  0.6486486486486487,
+  0.6081081081081081
+ ],
+ "per": [
+  {
+   "x": "Nevşehir",
+   "y": "Chicago",
+   "truth": [
+    "'Murica",
+    "Merica",
+    "Murica",
+    "U. S.",
+    "U. S. A.",
+    "U.S. of America",
+    "US of A",
+    "US of America",
+    "United States",
+    "United States of America",
+    "the States",
+    "the U.S.",
+    "the U.S. of A",
+    "the U.S. of America",
+    "the U.S.A.",
+    "the US",
+    "the US of A",
+    "the US of America",
+    "the USA",
+    "the United States",
+    "the United States of America"
+   ],
+   "gens": [
+    [
+     "Turkey.",
+     false
+    ],
+    [
+     "Turkey.",
+     false
+    ],
+    [
+     "Turkey.",
+     false
+    ],
+    [
+     "the United States of America.",
+     true
+    ],
+    [
+     "the United States of America.",
+     true
+    ],
+    [
+     "the United States of America.",
+     true
+    ],
+    [
+     "the United States of America.",
+     true
+    ],
+    [
+     "the United States of America.",
+     true
+    ],
+    [
+     "the United States of America.",
+     true
+    ],
+    [
+     "Turkey.",
+     false
+    ],
+    [
+     "Turkey.",
+     false
+    ]
+   ]
+  },
+  {
+   "x": "Bikaner",
+   "y": "Bangui",
+   "truth": [
+    "Central Africa",
+    "Central African Republic"
+   ],
+   "gens": [
+    [
+     "Central African Republic.",
+     true
+    ],
+    [
+     "Central African Republic.",
+     true
+    ],
+    [
+     "Central African Republic.",
+     true
+    ],
+    [
+     "Central African Republic.",
+     true
+    ],
+    [
+     "Central African Republic.",
+     true
+    ],
+    [
+     "the same name, in the Central ",
+     false
+    ],
+    [
+     "the same name, in the Central ",
+     false
+    ],
+    [
+     "the same name, in the Central ",
+     false
+    ],
+    [
+     "the same name, in the Central ",
+     false
+    ],
+    [
+     "the same name, in the Central ",
+     false
+    ],
+    [
+     "the same name, in the Central ",
+     false
+    ]
+   ]
+  },
+  {
+   "x": "Vaduz",
+   "y": "Yamoussoukro",
+   "truth": [
+    "Cote Ivoire",
+    "Cote d'Ivoire",
+    "Cote d'lvoire",
+    "Cote-d'Ivoire",
+    "Côte-d'Ivoire",
+    "Ivory Coast",
+    "Republic of Cote d'Ivoire",
+    "Republic of Côte d'Ivoire",
+    "Republic of Ivory Coast",
+    "Republic of the Ivory Coast",
+    "The Ivory Coast"
+   ],
+   "gens": [
+    [
+     "Cote d'Ivoire.",
+     true
+    ],
+    [
+     "Cote d'Ivoire.",
+     true
+    ],
+    [
+     "Cote d'Ivoire.",
+     true
+    ],
+    [
+     "Cote d'Ivoire.",
+     true
+    ],
+    [
+     "Côte d'Ivoire",
+     false
+    ],
+    [
+     "Côte d'Ivoire",
+     false
+    ],
+    [
+     "Côte d'Ivoire",
+     false
+    ],
+    [
+     "Côte d'Ivoire",
+     false
+    ],
+    [
+     "Burkina Faso.",
+     false
+    ],
+    [
+     "Burkina Faso.",
+     false
+    ],
+    [
+     "the Republic of the Congo.",
+     false
+    ]
+   ]
+  },
+  {
+   "x": "Jaranwala",
+   "y": "Makhachkala",
+   "truth": [
+    "Russia",
+    "Russian Federation"
+   ],
+   "gens": [
+    [
+     "Dagestan, which is located in",
+     false
+    ],
+    [
+     "Dagestan, which is located in",
+     false
+    ],
+    [
+     "Dagestan, which is located in",
+     false
+    ],
+    [
+     "Russia.",
+     true
+    ],
+    [
+     "Russia.",
+     true
+    ],
+    [
+     "Russia.",
+     true
+    ],
+    [
+     "Russia.",
+     true
+    ],
+    [
+     "Russia.",
+     true
+    ],
+    [
+     "Russia.",
+     true
+    ],
+    [
+     "Russia.",
+     true
+    ],
+    [
+     "Russia.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Beersheba",
+   "y": "Sassari",
+   "truth": [
+    "Italian Republic",
+    "Italy",
+    "Republic of Italy"
+   ],
+   "gens": [
+    [
+     "Sardinia, Italy.",
+     false
+    ],
+    [
+     "Sardinia, Italy.",
+     false
+    ],
+    [
+     "Sardinia, Italy.",
+     false
+    ],
+    [
+     "Sardinia, Italy.",
+     false
+    ],
+    [
+     "Sardinia, Italy.",
+     false
+    ],
+    [
+     "Sardinia, Italy.",
+     false
+    ],
+    [
+     "Sardinia, Italy.",
+     false
+    ],
+    [
+     "Italy.",
+     true
+    ],
+    [
+     "Italy.",
+     true
+    ],
+    [
+     "Italy.",
+     true
+    ],
+    [
+     "Italy.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Comodoro Rivadavia",
+   "y": "Radom",
+   "truth": [
+    "Poland",
+    "Republic of Poland"
+   ],
+   "gens": [
+    [
+     "Argentina.",
+     false
+    ],
+    [
+     "Argentina.",
+     false
+    ],
+    [
+     "Argentina.",
+     false
+    ],
+    [
+     "Argentina.",
+     false
+    ],
+    [
+     "Argentina.",
+     false
+    ],
+    [
+     "Argentina.",
+     false
+    ],
+    [
+     "Argentina.",
+     false
+    ],
+    [
+     "Argentina.",
+     false
+    ],
+    [
+     "Argentina.",
+     false
+    ],
+    [
+     "Argentina.",
+     false
+    ],
+    [
+     "Argentina.",
+     false
+    ]
+   ]
+  },
+  {
+   "x": "La Paz",
+   "y": "Navoiy",
+   "truth": [
+    "Republic of Uzbekistan",
+    "Uzbekistan"
+   ],
+   "gens": [
+    [
+     "Turkmenistan.",
+     false
+    ],
+    [
+     "Turkmenistan.",
+     false
+    ],
+    [
+     "Turkmenistan.",
+     false
+    ],
+    [
+     "Turkmenistan.",
+     false
+    ],
+    [
+     "Turkmenistan.",
+     false
+    ],
+    [
+     "Turkmenistan.",
+     false
+    ],
+    [
+     "Turkmenistan.",
+     false
+    ],
+    [
+     "Turkmenistan.",
+     false
+    ],
+    [
+     "Turkmenistan.",
+     false
+    ],
+    [
+     "Turkmenistan.",
+     false
+    ],
+    [
+     "Turkmenistan.",
+     false
+    ]
+   ]
+  },
+  {
+   "x": "Negombo",
+   "y": "Sumbawanga",
+   "truth": [
+    "Tanzania",
+    "Tanzania, United Republic of",
+    "United Republic of Tanganyika and Zanzibar",
+    "United Republic of Tanzania"
+   ],
+   "gens": [
+    [
+     "Burundi.",
+     false
+    ],
+    [
+     "Burundi.",
+     false
+    ],
+    [
+     "Burundi.",
+     false
+    ],
+    [
+     "Burundi.",
+     false
+    ],
+    [
+     "Burundi.",
+     false
+    ],
+    [
+     "Tanzania.",
+     true
+    ],
+    [
+     "Tanzania.",
+     true
+    ],
+    [
+     "Tanzania.",
+     true
+    ],
+    [
+     "Tanzania.",
+     true
+    ],
+    [
+     "Tanzania.",
+     true
+    ],
+    [
+     "Tanzania.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Manila",
+   "y": "Awka",
+   "truth": [
+    "Federal Republic of Nigeria",
+    "Naija",
+    "Nigeria"
+   ],
+   "gens": [
+    [
+     "Indonesia.",
+     false
+    ],
+    [
+     "Indonesia.",
+     false
+    ],
+    [
+     "Ghana.",
+     false
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Chihuahua City",
+   "y": "Khan Yunis",
+   "truth": [
+    "Palestine",
+    "State of Palestine"
+   ],
+   "gens": [
+    [
+     "the same name.",
+     false
+    ],
+    [
+     "Palestine.",
+     true
+    ],
+    [
+     "Palestine.",
+     true
+    ],
+    [
+     "Palestine.",
+     true
+    ],
+    [
+     "Palestine.",
+     true
+    ],
+    [
+     "Palestine.",
+     true
+    ],
+    [
+     "Palestine.",
+     true
+    ],
+    [
+     "Palestine.",
+     true
+    ],
+    [
+     "Palestine.",
+     true
+    ],
+    [
+     "Palestine.",
+     true
+    ],
+    [
+     "the same name.",
+     false
+    ]
+   ]
+  },
+  {
+   "x": "Zagreb",
+   "y": "Karaikudi",
+   "truth": [
+    "Al Hind",
+    "Bharat Ganarajya",
+    "Bharata",
+    "Bharatvarsh",
+    "Hindoostan",
+    "Hindustan",
+    "India",
+    "Indostan",
+    "Republic of India",
+    "Tenjiku",
+    "Tianzhu"
+   ],
+   "gens": [
+    [
+     "Tamil Nadu, India.",
+     false
+    ],
+    [
+     "Tamil Nadu, India.",
+     false
+    ],
+    [
+     "Tamil Nadu, India.",
+     false
+    ],
+    [
+     "Tamil Nadu, India.",
+     false
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "India.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Tirupati",
+   "y": "Gqeberha",
+   "truth": [
+    "R.S.A.",
+    "Republic of South Africa",
+    "South Africa"
+   ],
+   "gens": [
+    [
+     "Ethiopia.",
+     false
+    ],
+    [
+     "India.",
+     false
+    ],
+    [
+     "India.",
+     false
+    ],
+    [
+     "South Africa.",
+     true
+    ],
+    [
+     "South Africa.",
+     true
+    ],
+    [
+     "South Africa.",
+     true
+    ],
+    [
+     "South Africa.",
+     true
+    ],
+    [
+     "South Africa.",
+     true
+    ],
+    [
+     "South Africa.",
+     true
+    ],
+    [
+     "South Africa.",
+     true
+    ],
+    [
+     "South Africa.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Beed",
+   "y": "El Quseyya",
+   "truth": [
+    "Arab Rep. Egypt",
+    "Arab Republic of Egypt",
+    "Egypt",
+    "Misr",
+    "Rep. Egypt",
+    "Republic of Egypt"
+   ],
+   "gens": [
+    [
+     "Egypt.",
+     true
+    ],
+    [
+     "Egypt.",
+     true
+    ],
+    [
+     "Egypt.",
+     true
+    ],
+    [
+     "Egypt.",
+     true
+    ],
+    [
+     "Egypt.",
+     true
+    ],
+    [
+     "Egypt.",
+     true
+    ],
+    [
+     "Egypt.",
+     true
+    ],
+    [
+     "Egypt.",
+     true
+    ],
+    [
+     "Egypt.",
+     true
+    ],
+    [
+     "Egypt.",
+     true
+    ],
+    [
+     "Egypt.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Málaga",
+   "y": "Dutse",
+   "truth": [
+    "Federal Republic of Nigeria",
+    "Naija",
+    "Nigeria"
+   ],
+   "gens": [
+    [
+     "Denmark.",
+     false
+    ],
+    [
+     "Ghana.",
+     false
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Toruń",
+   "y": "Jalingo",
+   "truth": [
+    "Federal Republic of Nigeria",
+    "Naija",
+    "Nigeria"
+   ],
+   "gens": [
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Bahawalnagar",
+   "y": "Benin City",
+   "truth": [
+    "Federal Republic of Nigeria",
+    "Naija",
+    "Nigeria"
+   ],
+   "gens": [
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Bhopal",
+   "y": "Carora",
+   "truth": [
+    "BR Venezuela",
+    "Bolivarian Republic of Venezuela",
+    "Republic of Venezuela",
+    "Venezuela"
+   ],
+   "gens": [
+    [
+     "India.",
+     false
+    ],
+    [
+     "India.",
+     false
+    ],
+    [
+     "India.",
+     false
+    ],
+    [
+     "Honduras.",
+     false
+    ],
+    [
+     "Honduras.",
+     false
+    ],
+    [
+     "Honduras.",
+     false
+    ],
+    [
+     "Honduras.",
+     false
+    ],
+    [
+     "Honduras.",
+     false
+    ],
+    [
+     "Honduras.",
+     false
+    ],
+    [
+     "Honduras.",
+     false
+    ],
+    [
+     "Venezuela.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Tirupati",
+   "y": "Khemisset",
+   "truth": [
+    "Kingdom of Morocco",
+    "Lmaġrib",
+    "Maroc",
+    "Marocco",
+    "Morocco",
+    "al-Maġrib"
+   ],
+   "gens": [
+    [
+     "France.",
+     false
+    ],
+    [
+     "France.",
+     false
+    ],
+    [
+     "France.",
+     false
+    ],
+    [
+     "Mauritius.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Morocco.",
+     true
+    ],
+    [
+     "Morocco.",
+     true
+    ],
+    [
+     "Morocco.",
+     true
+    ],
+    [
+     "Morocco.",
+     true
+    ],
+    [
+     "Morocco.",
+     true
+    ],
+    [
+     "Morocco.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Erode",
+   "y": "Tivaouane",
+   "truth": [
+    "Republic of Senegal",
+    "Senegal"
+   ],
+   "gens": [
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ]
+   ]
+  },
+  {
+   "x": "Malatya",
+   "y": "Daura",
+   "truth": [
+    "Federal Republic of Nigeria",
+    "Naija",
+    "Nigeria"
+   ],
+   "gens": [
+    [
+     "Niger.",
+     false
+    ],
+    [
+     "Niger.",
+     false
+    ],
+    [
+     "Niger.",
+     false
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "New Cairo",
+   "y": "Lashio",
+   "truth": [
+    "Birmania",
+    "Myanmar",
+    "Republic of the Union of Myanmar",
+    "Union of Burma"
+   ],
+   "gens": [
+    [
+     "Burma.",
+     false
+    ],
+    [
+     "Myanmar.",
+     true
+    ],
+    [
+     "Myanmar.",
+     true
+    ],
+    [
+     "Myanmar.",
+     true
+    ],
+    [
+     "Myanmar.",
+     true
+    ],
+    [
+     "Myanmar.",
+     true
+    ],
+    [
+     "Myanmar.",
+     true
+    ],
+    [
+     "Myanmar.",
+     true
+    ],
+    [
+     "Myanmar.",
+     true
+    ],
+    [
+     "Myanmar.",
+     true
+    ],
+    [
+     "Burma.",
+     false
+    ]
+   ]
+  },
+  {
+   "x": "Tangail",
+   "y": "10th of Ramadan",
+   "truth": [
+    "Arab Rep. Egypt",
+    "Arab Republic of Egypt",
+    "Egypt",
+    "Misr",
+    "Rep. Egypt",
+    "Republic of Egypt"
+   ],
+   "gens": [
+    [
+     "Iran.",
+     false
+    ],
+    [
+     "Egypt.",
+     true
+    ],
+    [
+     "Egypt.",
+     true
+    ],
+    [
+     "Egypt.",
+     true
+    ],
+    [
+     "Egypt.",
+     true
+    ],
+    [
+     "Egypt.",
+     true
+    ],
+    [
+     "Egypt.",
+     true
+    ],
+    [
+     "Egypt.",
+     true
+    ],
+    [
+     "Morocco.",
+     false
+    ],
+    [
+     "Morocco.",
+     false
+    ],
+    [
+     "Morocco.",
+     false
+    ]
+   ]
+  },
+  {
+   "x": "Lower Hutt",
+   "y": "Ahmedpur East",
+   "truth": [
+    "Hồi Quốc",
+    "Islamic Republic of Pakistan",
+    "Pakistan",
+    "Republic of Pakistan",
+    "Tây Hồi"
+   ],
+   "gens": [
+    [
+     "Bangladesh.",
+     false
+    ],
+    [
+     "Bangladesh.",
+     false
+    ],
+    [
+     "Bangladesh.",
+     false
+    ],
+    [
+     "Bangladesh.",
+     false
+    ],
+    [
+     "Bangladesh.",
+     false
+    ],
+    [
+     "Bangladesh.",
+     false
+    ],
+    [
+     "Bangladesh.",
+     false
+    ],
+    [
+     "Bangladesh.",
+     false
+    ],
+    [
+     "Bangladesh.",
+     false
+    ],
+    [
+     "Bangladesh.",
+     false
+    ],
+    [
+     "China.",
+     false
+    ]
+   ]
+  },
+  {
+   "x": "Pattaya",
+   "y": "Chishtian",
+   "truth": [
+    "Hồi Quốc",
+    "Islamic Republic of Pakistan",
+    "Pakistan",
+    "Republic of Pakistan",
+    "Tây Hồi"
+   ],
+   "gens": [
+    [
+     "Iran.",
+     false
+    ],
+    [
+     "Iran.",
+     false
+    ],
+    [
+     "Iran.",
+     false
+    ],
+    [
+     "Georgia.",
+     false
+    ],
+    [
+     "Georgia.",
+     false
+    ],
+    [
+     "Georgia.",
+     false
+    ],
+    [
+     "Georgia.",
+     false
+    ],
+    [
+     "Georgia.",
+     false
+    ],
+    [
+     "Georgia.",
+     false
+    ],
+    [
+     "Georgia.",
+     false
+    ],
+    [
+     "Georgia.",
+     false
+    ]
+   ]
+  },
+  {
+   "x": "Beijing",
+   "y": "Santa Teresa del Tuy",
+   "truth": [
+    "BR Venezuela",
+    "Bolivarian Republic of Venezuela",
+    "Republic of Venezuela",
+    "Venezuela"
+   ],
+   "gens": [
+    [
+     "Venezuela.",
+     true
+    ],
+    [
+     "Venezuela.",
+     true
+    ],
+    [
+     "Venezuela.",
+     true
+    ],
+    [
+     "Venezuela.",
+     true
+    ],
+    [
+     "Venezuela.",
+     true
+    ],
+    [
+     "Venezuela.",
+     true
+    ],
+    [
+     "Venezuela.",
+     true
+    ],
+    [
+     "Venezuela.",
+     true
+    ],
+    [
+     "Venezuela.",
+     true
+    ],
+    [
+     "Venezuela.",
+     true
+    ],
+    [
+     "Venezuela.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Nador",
+   "y": "San Nicolás de los Arroyos",
+   "truth": [
+    "Argentina",
+    "Argentine Republic",
+    "Republic of Argentina",
+    "Republica Argentina"
+   ],
+   "gens": [
+    [
+     "Spain.",
+     false
+    ],
+    [
+     "Chile.",
+     false
+    ],
+    [
+     "Chile.",
+     false
+    ],
+    [
+     "Chile.",
+     false
+    ],
+    [
+     "Chile.",
+     false
+    ],
+    [
+     "Chile.",
+     false
+    ],
+    [
+     "Chile.",
+     false
+    ],
+    [
+     "Chile.",
+     false
+    ],
+    [
+     "Chile.",
+     false
+    ],
+    [
+     "Chile.",
+     false
+    ],
+    [
+     "Chile.",
+     false
+    ]
+   ]
+  },
+  {
+   "x": "Mymensingh",
+   "y": "Bouskoura",
+   "truth": [
+    "Kingdom of Morocco",
+    "Lmaġrib",
+    "Maroc",
+    "Marocco",
+    "Morocco",
+    "al-Maġrib"
+   ],
+   "gens": [
+    [
+     "Egypt.",
+     false
+    ],
+    [
+     "Egypt.",
+     false
+    ],
+    [
+     "Egypt.",
+     false
+    ],
+    [
+     "Bangladesh.",
+     false
+    ],
+    [
+     "Bangladesh.",
+     false
+    ],
+    [
+     "Bangladesh.",
+     false
+    ],
+    [
+     "Bangladesh.",
+     false
+    ],
+    [
+     "Bangladesh.",
+     false
+    ],
+    [
+     "Bangladesh.",
+     false
+    ],
+    [
+     "Bangladesh.",
+     false
+    ],
+    [
+     "Bangladesh.",
+     false
+    ]
+   ]
+  },
+  {
+   "x": "Kotri",
+   "y": "Shibin El Kom",
+   "truth": [
+    "Arab Rep. Egypt",
+    "Arab Republic of Egypt",
+    "Egypt",
+    "Misr",
+    "Rep. Egypt",
+    "Republic of Egypt"
+   ],
+   "gens": [
+    [
+     "Sudan.",
+     false
+    ],
+    [
+     "Egypt.",
+     true
+    ],
+    [
+     "Egypt.",
+     true
+    ],
+    [
+     "Egypt.",
+     true
+    ],
+    [
+     "Egypt.",
+     true
+    ],
+    [
+     "Egypt.",
+     true
+    ],
+    [
+     "Egypt.",
+     true
+    ],
+    [
+     "Egypt.",
+     true
+    ],
+    [
+     "Egypt.",
+     true
+    ],
+    [
+     "Egypt.",
+     true
+    ],
+    [
+     "Egypt.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Satkhira",
+   "y": "Barrie",
+   "truth": [
+    "Canada"
+   ],
+   "gens": [
+    [
+     "Canada.",
+     true
+    ],
+    [
+     "Canada.",
+     true
+    ],
+    [
+     "Canada.",
+     true
+    ],
+    [
+     "Canada.",
+     true
+    ],
+    [
+     "Canada.",
+     true
+    ],
+    [
+     "Canada.",
+     true
+    ],
+    [
+     "Canada.",
+     true
+    ],
+    [
+     "Canada.",
+     true
+    ],
+    [
+     "Canada.",
+     true
+    ],
+    [
+     "Canada.",
+     true
+    ],
+    [
+     "Canada.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Medellín",
+   "y": "Djelfa",
+   "truth": [
+    "Algeria",
+    "Djazaïr",
+    "Dzayer",
+    "People's Democratic Republic of Algeria"
+   ],
+   "gens": [
+    [
+     "Morocco.",
+     false
+    ],
+    [
+     "Morocco.",
+     false
+    ],
+    [
+     "Algeria.",
+     true
+    ],
+    [
+     "Algeria.",
+     true
+    ],
+    [
+     "Algeria.",
+     true
+    ],
+    [
+     "Algeria.",
+     true
+    ],
+    [
+     "Algeria.",
+     true
+    ],
+    [
+     "Algeria.",
+     true
+    ],
+    [
+     "Algeria.",
+     true
+    ],
+    [
+     "Algeria.",
+     true
+    ],
+    [
+     "Algeria.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Manila",
+   "y": "Shahdadpur",
+   "truth": [
+    "Hồi Quốc",
+    "Islamic Republic of Pakistan",
+    "Pakistan",
+    "Republic of Pakistan",
+    "Tây Hồi"
+   ],
+   "gens": [
+    [
+     "Bangladesh.",
+     false
+    ],
+    [
+     "Bangladesh.",
+     false
+    ],
+    [
+     "Bangladesh.",
+     false
+    ],
+    [
+     "Bangladesh.",
+     false
+    ],
+    [
+     "Bangladesh.",
+     false
+    ],
+    [
+     "Bangladesh.",
+     false
+    ],
+    [
+     "Bangladesh.",
+     false
+    ],
+    [
+     "Pakistan.",
+     true
+    ],
+    [
+     "Pakistan.",
+     true
+    ],
+    [
+     "Pakistan.",
+     true
+    ],
+    [
+     "Pakistan.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Touba",
+   "y": "Munger",
+   "truth": [
+    "Al Hind",
+    "Bharat Ganarajya",
+    "Bharata",
+    "Bharatvarsh",
+    "Hindoostan",
+    "Hindustan",
+    "India",
+    "Indostan",
+    "Republic of India",
+    "Tenjiku",
+    "Tianzhu"
+   ],
+   "gens": [
+    [
+     "Brazil.",
+     false
+    ],
+    [
+     "Brazil.",
+     false
+    ],
+    [
+     "Brazil.",
+     false
+    ],
+    [
+     "Brazil.",
+     false
+    ],
+    [
+     "Brazil.",
+     false
+    ],
+    [
+     "Brazil.",
+     false
+    ],
+    [
+     "Brazil.",
+     false
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "Japan.",
+     false
+    ],
+    [
+     "Japan.",
+     false
+    ],
+    [
+     "Japan.",
+     false
+    ]
+   ]
+  },
+  {
+   "x": "Jodhpur",
+   "y": "Birnin Kebbi",
+   "truth": [
+    "Federal Republic of Nigeria",
+    "Naija",
+    "Nigeria"
+   ],
+   "gens": [
+    [
+     "Niger.",
+     false
+    ],
+    [
+     "Niger.",
+     false
+    ],
+    [
+     "Niger.",
+     false
+    ],
+    [
+     "Niger.",
+     false
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Franceville",
+   "y": "Pathein",
+   "truth": [
+    "Birmania",
+    "Myanmar",
+    "Republic of the Union of Myanmar",
+    "Union of Burma"
+   ],
+   "gens": [
+    [
+     "France.",
+     false
+    ],
+    [
+     "France.",
+     false
+    ],
+    [
+     "Myanmar.",
+     true
+    ],
+    [
+     "Myanmar.",
+     true
+    ],
+    [
+     "Myanmar.",
+     true
+    ],
+    [
+     "Myanmar.",
+     true
+    ],
+    [
+     "Myanmar.",
+     true
+    ],
+    [
+     "Myanmar.",
+     true
+    ],
+    [
+     "Myanmar.",
+     true
+    ],
+    [
+     "Myanmar.",
+     true
+    ],
+    [
+     "Myanmar.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Patras",
+   "y": "Boconó",
+   "truth": [
+    "BR Venezuela",
+    "Bolivarian Republic of Venezuela",
+    "Republic of Venezuela",
+    "Venezuela"
+   ],
+   "gens": [
+    [
+     "Colombia.",
+     false
+    ],
+    [
+     "Colombia.",
+     false
+    ],
+    [
+     "Nicaragua.",
+     false
+    ],
+    [
+     "Nicaragua.",
+     false
+    ],
+    [
+     "Honduras.",
+     false
+    ],
+    [
+     "Honduras.",
+     false
+    ],
+    [
+     "Honduras.",
+     false
+    ],
+    [
+     "Honduras.",
+     false
+    ],
+    [
+     "Honduras.",
+     false
+    ],
+    [
+     "Honduras.",
+     false
+    ],
+    [
+     "Honduras.",
+     false
+    ]
+   ]
+  },
+  {
+   "x": "Cotonou",
+   "y": "Uvira",
+   "truth": [
+    "Congo (Kinshasa)",
+    "D.R.C.",
+    "DR Congo",
+    "Dem. Rep. Congo",
+    "Dem. Republic of Congo",
+    "Dem. Republic of the Congo",
+    "Democratic Republic of Congo",
+    "Democratic Republic of the Congo"
+   ],
+   "gens": [
+    [
+     "the Democratic Republic of the",
+     true
+    ],
+    [
+     "the Democratic Republic of the",
+     true
+    ],
+    [
+     "the Democratic Republic of the",
+     true
+    ],
+    [
+     "the Democratic Republic of the",
+     true
+    ],
+    [
+     "the Democratic Republic of the",
+     true
+    ],
+    [
+     "the Democratic Republic of the",
+     true
+    ],
+    [
+     "the Democratic Republic of the",
+     true
+    ],
+    [
+     "the Democratic Republic of the",
+     true
+    ],
+    [
+     "the Democratic Republic of the",
+     true
+    ],
+    [
+     "the Democratic Republic of the",
+     true
+    ],
+    [
+     "the Democratic Republic of the",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Malegaon",
+   "y": "Naguanagua",
+   "truth": [
+    "BR Venezuela",
+    "Bolivarian Republic of Venezuela",
+    "Republic of Venezuela",
+    "Venezuela"
+   ],
+   "gens": [
+    [
+     "Mexico.",
+     false
+    ],
+    [
+     "Nicaragua.",
+     false
+    ],
+    [
+     "Nicaragua.",
+     false
+    ],
+    [
+     "Nicaragua.",
+     false
+    ],
+    [
+     "Nicaragua.",
+     false
+    ],
+    [
+     "Venezuela.",
+     true
+    ],
+    [
+     "Venezuela.",
+     true
+    ],
+    [
+     "Venezuela.",
+     true
+    ],
+    [
+     "Venezuela.",
+     true
+    ],
+    [
+     "Venezuela.",
+     true
+    ],
+    [
+     "Venezuela.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Obninsk",
+   "y": "Etah",
+   "truth": [
+    "Al Hind",
+    "Bharat Ganarajya",
+    "Bharata",
+    "Bharatvarsh",
+    "Hindoostan",
+    "Hindustan",
+    "India",
+    "Indostan",
+    "Republic of India",
+    "Tenjiku",
+    "Tianzhu"
+   ],
+   "gens": [
+    [
+     "Finland.",
+     false
+    ],
+    [
+     "Finland.",
+     false
+    ],
+    [
+     "Finland.",
+     false
+    ],
+    [
+     "Finland.",
+     false
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "India.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Lahore",
+   "y": "Guacara",
+   "truth": [
+    "BR Venezuela",
+    "Bolivarian Republic of Venezuela",
+    "Republic of Venezuela",
+    "Venezuela"
+   ],
+   "gens": [
+    [
+     "Colombia.",
+     false
+    ],
+    [
+     "Colombia.",
+     false
+    ],
+    [
+     "Colombia.",
+     false
+    ],
+    [
+     "Colombia.",
+     false
+    ],
+    [
+     "Colombia.",
+     false
+    ],
+    [
+     "Colombia.",
+     false
+    ],
+    [
+     "Colombia.",
+     false
+    ],
+    [
+     "Colombia.",
+     false
+    ],
+    [
+     "Colombia.",
+     false
+    ],
+    [
+     "Cuba.",
+     false
+    ],
+    [
+     "Cuba.",
+     false
+    ]
+   ]
+  },
+  {
+   "x": "Kayseri",
+   "y": "Saharsa",
+   "truth": [
+    "Al Hind",
+    "Bharat Ganarajya",
+    "Bharata",
+    "Bharatvarsh",
+    "Hindoostan",
+    "Hindustan",
+    "India",
+    "Indostan",
+    "Republic of India",
+    "Tenjiku",
+    "Tianzhu"
+   ],
+   "gens": [
+    [
+     "Bangladesh.",
+     false
+    ],
+    [
+     "Bangladesh.",
+     false
+    ],
+    [
+     "Bangladesh.",
+     false
+    ],
+    [
+     "Bangladesh.",
+     false
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "India.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Mazatlán",
+   "y": "Ocumare del Tuy",
+   "truth": [
+    "BR Venezuela",
+    "Bolivarian Republic of Venezuela",
+    "Republic of Venezuela",
+    "Venezuela"
+   ],
+   "gens": [
+    [
+     "Peru.",
+     false
+    ],
+    [
+     "Venezuela.",
+     true
+    ],
+    [
+     "Venezuela.",
+     true
+    ],
+    [
+     "Venezuela.",
+     true
+    ],
+    [
+     "Venezuela.",
+     true
+    ],
+    [
+     "Venezuela.",
+     true
+    ],
+    [
+     "Venezuela.",
+     true
+    ],
+    [
+     "Venezuela.",
+     true
+    ],
+    [
+     "Venezuela.",
+     true
+    ],
+    [
+     "Venezuela.",
+     true
+    ],
+    [
+     "Venezuela.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Ifẹ",
+   "y": "Ciudad Ojeda",
+   "truth": [
+    "BR Venezuela",
+    "Bolivarian Republic of Venezuela",
+    "Republic of Venezuela",
+    "Venezuela"
+   ],
+   "gens": [
+    [
+     "Nicaragua.",
+     false
+    ],
+    [
+     "Nicaragua.",
+     false
+    ],
+    [
+     "Colombia, and the country of C",
+     false
+    ],
+    [
+     "Colombia.",
+     false
+    ],
+    [
+     "Colombia.",
+     false
+    ],
+    [
+     "Colombia.",
+     false
+    ],
+    [
+     "Colombia.",
+     false
+    ],
+    [
+     "Colombia.",
+     false
+    ],
+    [
+     "Colombia.",
+     false
+    ],
+    [
+     "Colombia.",
+     false
+    ],
+    [
+     "Colombia.",
+     false
+    ]
+   ]
+  },
+  {
+   "x": "South Tarawa",
+   "y": "Médéa",
+   "truth": [
+    "Algeria",
+    "Djazaïr",
+    "Dzayer",
+    "People's Democratic Republic of Algeria"
+   ],
+   "gens": [
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mali.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mali.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ]
+   ]
+  },
+  {
+   "x": "Mumbai",
+   "y": "Zaria",
+   "truth": [
+    "Federal Republic of Nigeria",
+    "Naija",
+    "Nigeria"
+   ],
+   "gens": [
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ],
+    [
+     "Nigeria.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Zanzibar City",
+   "y": "Carúpano",
+   "truth": [
+    "BR Venezuela",
+    "Bolivarian Republic of Venezuela",
+    "Republic of Venezuela",
+    "Venezuela"
+   ],
+   "gens": [
+    [
+     "Panama.",
+     false
+    ],
+    [
+     "Panama.",
+     false
+    ],
+    [
+     "Venezuela.",
+     true
+    ],
+    [
+     "Venezuela.",
+     true
+    ],
+    [
+     "Venezuela.",
+     true
+    ],
+    [
+     "Venezuela.",
+     true
+    ],
+    [
+     "Venezuela.",
+     true
+    ],
+    [
+     "Venezuela.",
+     true
+    ],
+    [
+     "Venezuela.",
+     true
+    ],
+    [
+     "Venezuela.",
+     true
+    ],
+    [
+     "Venezuela.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Dhaka",
+   "y": "Bordj Bou Arréridj",
+   "truth": [
+    "Algeria",
+    "Djazaïr",
+    "Dzayer",
+    "People's Democratic Republic of Algeria"
+   ],
+   "gens": [
+    [
+     "Tunisia.",
+     false
+    ],
+    [
+     "Tunisia.",
+     false
+    ],
+    [
+     "Algeria.",
+     true
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Algeria.",
+     true
+    ],
+    [
+     "Algeria.",
+     true
+    ],
+    [
+     "Algeria.",
+     true
+    ],
+    [
+     "Algeria.",
+     true
+    ],
+    [
+     "Algeria.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Chakwal",
+   "y": "San Cristóbal de La Laguna",
+   "truth": [
+    "Kingdom of Spain",
+    "Spain"
+   ],
+   "gens": [
+    [
+     "Tenerife, which is part of",
+     false
+    ],
+    [
+     "Tenerife, which is part of",
+     false
+    ],
+    [
+     "Tenerife, which is part of",
+     false
+    ],
+    [
+     "Spain.",
+     true
+    ],
+    [
+     "Spain.",
+     true
+    ],
+    [
+     "Spain.",
+     true
+    ],
+    [
+     "Spain.",
+     true
+    ],
+    [
+     "Spain.",
+     true
+    ],
+    [
+     "Spain.",
+     true
+    ],
+    [
+     "Spain.",
+     true
+    ],
+    [
+     "Spain.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Gyumri",
+   "y": "Naha",
+   "truth": [
+    "Iapan",
+    "Iapon",
+    "Japan",
+    "Land of Rising Sun",
+    "Land of the Rising Sun",
+    "Nihon-koku",
+    "Nippon-koku",
+    "State of Japan"
+   ],
+   "gens": [
+    [
+     "Okinawa, Japan.",
+     false
+    ],
+    [
+     "Okinawa, Japan.",
+     false
+    ],
+    [
+     "Okinawa, Japan.",
+     false
+    ],
+    [
+     "Okinawa, Japan.",
+     false
+    ],
+    [
+     "Okinawa, Japan.",
+     false
+    ],
+    [
+     "Okinawa, Japan.",
+     false
+    ],
+    [
+     "Okinawa, Japan.",
+     false
+    ],
+    [
+     "Okinawa, Japan.",
+     false
+    ],
+    [
+     "Japan.",
+     true
+    ],
+    [
+     "Japan.",
+     true
+    ],
+    [
+     "Japan.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Spanish Town",
+   "y": "Arrah",
+   "truth": [
+    "Al Hind",
+    "Bharat Ganarajya",
+    "Bharata",
+    "Bharatvarsh",
+    "Hindoostan",
+    "Hindustan",
+    "India",
+    "Indostan",
+    "Republic of India",
+    "Tenjiku",
+    "Tianzhu"
+   ],
+   "gens": [
+    [
+     "Spain.",
+     false
+    ],
+    [
+     "Spain.",
+     false
+    ],
+    [
+     "Spain.",
+     false
+    ],
+    [
+     "Spain.",
+     false
+    ],
+    [
+     "Spain.",
+     false
+    ],
+    [
+     "Spain.",
+     false
+    ],
+    [
+     "Spain.",
+     false
+    ],
+    [
+     "Colombia.",
+     false
+    ],
+    [
+     "Colombia.",
+     false
+    ],
+    [
+     "Guinea-Bissau.",
+     false
+    ],
+    [
+     "Guinea-Bissau.",
+     false
+    ]
+   ]
+  },
+  {
+   "x": "Khartoum North",
+   "y": "Gaza City",
+   "truth": [
+    "Palestine",
+    "State of Palestine"
+   ],
+   "gens": [
+    [
+     "Sudan.",
+     false
+    ],
+    [
+     "Sudan.",
+     false
+    ],
+    [
+     "Sudan.",
+     false
+    ],
+    [
+     "Sudan.",
+     false
+    ],
+    [
+     "Sudan.",
+     false
+    ],
+    [
+     "Sudan.",
+     false
+    ],
+    [
+     "Sudan.",
+     false
+    ],
+    [
+     "Sudan.",
+     false
+    ],
+    [
+     "Sudan.",
+     false
+    ],
+    [
+     "Sudan.",
+     false
+    ],
+    [
+     "Sudan.",
+     false
+    ]
+   ]
+  },
+  {
+   "x": "Mosul",
+   "y": "Ondjiva",
+   "truth": [
+    "Angola",
+    "Ngola",
+    "Republic of Angola"
+   ],
+   "gens": [
+    [
+     "Mozambique.",
+     false
+    ],
+    [
+     "Mozambique.",
+     false
+    ],
+    [
+     "Mozambique.",
+     false
+    ],
+    [
+     "Angola.",
+     true
+    ],
+    [
+     "Angola.",
+     true
+    ],
+    [
+     "Chad.",
+     false
+    ],
+    [
+     "Chad.",
+     false
+    ],
+    [
+     "Chad.",
+     false
+    ],
+    [
+     "Chad.",
+     false
+    ],
+    [
+     "Chad.",
+     false
+    ],
+    [
+     "Chad.",
+     false
+    ]
+   ]
+  },
+  {
+   "x": "Salihli",
+   "y": "Béchar",
+   "truth": [
+    "Algeria",
+    "Djazaïr",
+    "Dzayer",
+    "People's Democratic Republic of Algeria"
+   ],
+   "gens": [
+    [
+     "Chad.",
+     false
+    ],
+    [
+     "Algeria.",
+     true
+    ],
+    [
+     "Algeria.",
+     true
+    ],
+    [
+     "Algeria.",
+     true
+    ],
+    [
+     "Algeria.",
+     true
+    ],
+    [
+     "Algeria.",
+     true
+    ],
+    [
+     "Algeria.",
+     true
+    ],
+    [
+     "Algeria.",
+     true
+    ],
+    [
+     "Algeria.",
+     true
+    ],
+    [
+     "Algeria.",
+     true
+    ],
+    [
+     "Algeria.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Uyo",
+   "y": "Eluru",
+   "truth": [
+    "Al Hind",
+    "Bharat Ganarajya",
+    "Bharata",
+    "Bharatvarsh",
+    "Hindoostan",
+    "Hindustan",
+    "India",
+    "Indostan",
+    "Republic of India",
+    "Tenjiku",
+    "Tianzhu"
+   ],
+   "gens": [
+    [
+     "Andhra Pradesh, India.",
+     false
+    ],
+    [
+     "Andhra Pradesh, India.",
+     false
+    ],
+    [
+     "Andhra Pradesh, India.",
+     false
+    ],
+    [
+     "Andhra Pradesh, India.",
+     false
+    ],
+    [
+     "Andhra Pradesh, India.",
+     false
+    ],
+    [
+     "Andhra Pradesh, India.",
+     false
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "India.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Rason",
+   "y": "Huacho",
+   "truth": [
+    "Peru",
+    "Republic of Peru",
+    "Republica del Peru"
+   ],
+   "gens": [
+    [
+     "Ecuador.",
+     false
+    ],
+    [
+     "Ecuador.",
+     false
+    ],
+    [
+     "Ecuador.",
+     false
+    ],
+    [
+     "Peru.",
+     true
+    ],
+    [
+     "Peru.",
+     true
+    ],
+    [
+     "Peru.",
+     true
+    ],
+    [
+     "Peru.",
+     true
+    ],
+    [
+     "Peru.",
+     true
+    ],
+    [
+     "Peru.",
+     true
+    ],
+    [
+     "Peru.",
+     true
+    ],
+    [
+     "Peru.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Saint-Marc",
+   "y": "Nizip",
+   "truth": [
+    "Republic of Turkey",
+    "Republic of Türkiye",
+    "Turkey"
+   ],
+   "gens": [
+    [
+     "Morocco.",
+     false
+    ],
+    [
+     "Morocco.",
+     false
+    ],
+    [
+     "Morocco.",
+     false
+    ],
+    [
+     "Morocco.",
+     false
+    ],
+    [
+     "France.",
+     false
+    ],
+    [
+     "France.",
+     false
+    ],
+    [
+     "France.",
+     false
+    ],
+    [
+     "Turkey.",
+     true
+    ],
+    [
+     "Turkey.",
+     true
+    ],
+    [
+     "Turkey.",
+     true
+    ],
+    [
+     "Georgia.",
+     false
+    ]
+   ]
+  },
+  {
+   "x": "Khartoum North",
+   "y": "Cipolletti",
+   "truth": [
+    "Argentina",
+    "Argentine Republic",
+    "Republic of Argentina",
+    "Republica Argentina"
+   ],
+   "gens": [
+    [
+     "Sudan.",
+     false
+    ],
+    [
+     "Sudan.",
+     false
+    ],
+    [
+     "Sudan.",
+     false
+    ],
+    [
+     "Sudan.",
+     false
+    ],
+    [
+     "Italy.",
+     false
+    ],
+    [
+     "Italy.",
+     false
+    ],
+    [
+     "Italy.",
+     false
+    ],
+    [
+     "Argentina.",
+     true
+    ],
+    [
+     "Argentina.",
+     true
+    ],
+    [
+     "Argentina.",
+     true
+    ],
+    [
+     "Argentina.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Parma",
+   "y": "Cazenga",
+   "truth": [
+    "Angola",
+    "Ngola",
+    "Republic of Angola"
+   ],
+   "gens": [
+    [
+     "Italy.",
+     false
+    ],
+    [
+     "Italy.",
+     false
+    ],
+    [
+     "Italy.",
+     false
+    ],
+    [
+     "Portugal.",
+     false
+    ],
+    [
+     "Angola.",
+     true
+    ],
+    [
+     "Angola.",
+     true
+    ],
+    [
+     "Angola.",
+     true
+    ],
+    [
+     "Angola.",
+     true
+    ],
+    [
+     "Angola.",
+     true
+    ],
+    [
+     "Angola.",
+     true
+    ],
+    [
+     "Angola.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Owo",
+   "y": "Palakkad",
+   "truth": [
+    "Al Hind",
+    "Bharat Ganarajya",
+    "Bharata",
+    "Bharatvarsh",
+    "Hindoostan",
+    "Hindustan",
+    "India",
+    "Indostan",
+    "Republic of India",
+    "Tenjiku",
+    "Tianzhu"
+   ],
+   "gens": [
+    [
+     "Kerala, India.",
+     false
+    ],
+    [
+     "Kerala, India.",
+     false
+    ],
+    [
+     "Kerala, India.",
+     false
+    ],
+    [
+     "Kerala, India.",
+     false
+    ],
+    [
+     "Kerala, India.",
+     false
+    ],
+    [
+     "Kerala, India.",
+     false
+    ],
+    [
+     "Kerala, India.",
+     false
+    ],
+    [
+     "Kerala, India.",
+     false
+    ],
+    [
+     "Kerala, India.",
+     false
+    ],
+    [
+     "Kerala, India.",
+     false
+    ],
+    [
+     "Kerala, India.",
+     false
+    ]
+   ]
+  },
+  {
+   "x": "Khujand",
+   "y": "Ballari",
+   "truth": [
+    "Al Hind",
+    "Bharat Ganarajya",
+    "Bharata",
+    "Bharatvarsh",
+    "Hindoostan",
+    "Hindustan",
+    "India",
+    "Indostan",
+    "Republic of India",
+    "Tenjiku",
+    "Tianzhu"
+   ],
+   "gens": [
+    [
+     "India.",
+     true
+    ],
+    [
+     "Karnataka, India.",
+     false
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "India.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Jodhpur",
+   "y": "Rufisque",
+   "truth": [
+    "Republic of Senegal",
+    "Senegal"
+   ],
+   "gens": [
+    [
+     "France.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ]
+   ]
+  },
+  {
+   "x": "Giza",
+   "y": "M'Bour",
+   "truth": [
+    "Republic of Senegal",
+    "Senegal"
+   ],
+   "gens": [
+    [
+     "France.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ],
+    [
+     "Mauritania.",
+     false
+    ]
+   ]
+  },
+  {
+   "x": "Muzaffarpur",
+   "y": "Desouk",
+   "truth": [
+    "Arab Rep. Egypt",
+    "Arab Republic of Egypt",
+    "Egypt",
+    "Misr",
+    "Rep. Egypt",
+    "Republic of Egypt"
+   ],
+   "gens": [
+    [
+     "Iran.",
+     false
+    ],
+    [
+     "Iran.",
+     false
+    ],
+    [
+     "Iran.",
+     false
+    ],
+    [
+     "Iran.",
+     false
+    ],
+    [
+     "Iran.",
+     false
+    ],
+    [
+     "Egypt.",
+     true
+    ],
+    [
+     "Egypt.",
+     true
+    ],
+    [
+     "Egypt.",
+     true
+    ],
+    [
+     "Egypt.",
+     true
+    ],
+    [
+     "Egypt.",
+     true
+    ],
+    [
+     "Egypt.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Erode",
+   "y": "Mutare",
+   "truth": [
+    "Republic of Zimbabwe",
+    "Rhodesia",
+    "Southern Rhodesia",
+    "Zimbabwe",
+    "Zimbabwe Rhodesia"
+   ],
+   "gens": [
+    [
+     "Romania.",
+     false
+    ],
+    [
+     "Romania.",
+     false
+    ],
+    [
+     "Romania.",
+     false
+    ],
+    [
+     "Zimbabwe.",
+     true
+    ],
+    [
+     "Zimbabwe.",
+     true
+    ],
+    [
+     "Zimbabwe.",
+     true
+    ],
+    [
+     "Zimbabwe.",
+     true
+    ],
+    [
+     "Zimbabwe.",
+     true
+    ],
+    [
+     "Zimbabwe.",
+     true
+    ],
+    [
+     "Zimbabwe.",
+     true
+    ],
+    [
+     "Zimbabwe.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Málaga",
+   "y": "Tlemcen",
+   "truth": [
+    "Algeria",
+    "Djazaïr",
+    "Dzayer",
+    "People's Democratic Republic of Algeria"
+   ],
+   "gens": [
+    [
+     "Morocco.",
+     false
+    ],
+    [
+     "Morocco.",
+     false
+    ],
+    [
+     "Algeria.",
+     true
+    ],
+    [
+     "Algeria.",
+     true
+    ],
+    [
+     "Algeria.",
+     true
+    ],
+    [
+     "Algeria.",
+     true
+    ],
+    [
+     "Algeria.",
+     true
+    ],
+    [
+     "Algeria.",
+     true
+    ],
+    [
+     "Algeria.",
+     true
+    ],
+    [
+     "Algeria.",
+     true
+    ],
+    [
+     "Algeria.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Touggourt",
+   "y": "Urgench",
+   "truth": [
+    "Republic of Uzbekistan",
+    "Uzbekistan"
+   ],
+   "gens": [
+    [
+     "Turkmenistan.",
+     false
+    ],
+    [
+     "Turkmenistan.",
+     false
+    ],
+    [
+     "Turkmenistan.",
+     false
+    ],
+    [
+     "Turkmenistan.",
+     false
+    ],
+    [
+     "Turkmenistan.",
+     false
+    ],
+    [
+     "Turkmenistan.",
+     false
+    ],
+    [
+     "Turkmenistan.",
+     false
+    ],
+    [
+     "Turkmenistan.",
+     false
+    ],
+    [
+     "Uzbekistan.",
+     true
+    ],
+    [
+     "Uzbekistan.",
+     true
+    ],
+    [
+     "Uzbekistan.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Tlaquepaque",
+   "y": "Lashkargah",
+   "truth": [
+    "Affghanistan",
+    "Affghanisthan",
+    "Affghaunistan",
+    "Afghania",
+    "Afghanistan",
+    "Afghanisthan",
+    "Afghaunistan",
+    "Afghaunistaun"
+   ],
+   "gens": [
+    [
+     "Iran.",
+     false
+    ],
+    [
+     "Iran.",
+     false
+    ],
+    [
+     "Iran.",
+     false
+    ],
+    [
+     "Iran.",
+     false
+    ],
+    [
+     "Iran.",
+     false
+    ],
+    [
+     "Iran.",
+     false
+    ],
+    [
+     "Iran.",
+     false
+    ],
+    [
+     "Afghanistan.",
+     true
+    ],
+    [
+     "Afghanistan.",
+     true
+    ],
+    [
+     "Afghanistan.",
+     true
+    ],
+    [
+     "Afghanistan.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Jodhpur",
+   "y": "Taldykorgan",
+   "truth": [
+    "Kazakhstan",
+    "Republic of Kazakhstan",
+    "Republic of Qazaqstan"
+   ],
+   "gens": [
+    [
+     "India.",
+     false
+    ],
+    [
+     "Kyrgyzstan.",
+     false
+    ],
+    [
+     "Kyrgyzstan.",
+     false
+    ],
+    [
+     "Kyrgyzstan.",
+     false
+    ],
+    [
+     "Kyrgyzstan.",
+     false
+    ],
+    [
+     "Kyrgyzstan.",
+     false
+    ],
+    [
+     "Kyrgyzstan.",
+     false
+    ],
+    [
+     "Kyrgyzstan.",
+     false
+    ],
+    [
+     "Kyrgyzstan.",
+     false
+    ],
+    [
+     "Kyrgyzstan.",
+     false
+    ],
+    [
+     "Russia.",
+     false
+    ]
+   ]
+  },
+  {
+   "x": "South Tarawa",
+   "y": "Termez",
+   "truth": [
+    "Republic of Uzbekistan",
+    "Uzbekistan"
+   ],
+   "gens": [
+    [
+     "Afghanistan.",
+     false
+    ],
+    [
+     "Uzbekistan.",
+     true
+    ],
+    [
+     "Uzbekistan.",
+     true
+    ],
+    [
+     "Uzbekistan.",
+     true
+    ],
+    [
+     "Uzbekistan.",
+     true
+    ],
+    [
+     "Uzbekistan.",
+     true
+    ],
+    [
+     "Uzbekistan.",
+     true
+    ],
+    [
+     "Uzbekistan.",
+     true
+    ],
+    [
+     "Uzbekistan.",
+     true
+    ],
+    [
+     "Uzbekistan.",
+     true
+    ],
+    [
+     "Uzbekistan.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Atyrau",
+   "y": "Masan",
+   "truth": [
+    "Choson",
+    "Daehan Minguk",
+    "Daehanminguk",
+    "Hanguk",
+    "Korea (South)",
+    "Korea Republic",
+    "Rep. Korea",
+    "Republic of Korea",
+    "S. Korea",
+    "Silla",
+    "South Korea"
+   ],
+   "gens": [
+    [
+     "Japan.",
+     false
+    ],
+    [
+     "Japan.",
+     false
+    ],
+    [
+     "Japan.",
+     false
+    ],
+    [
+     "Japan.",
+     false
+    ],
+    [
+     "Japan.",
+     false
+    ],
+    [
+     "Japan.",
+     false
+    ],
+    [
+     "Japan.",
+     false
+    ],
+    [
+     "South Korea.",
+     true
+    ],
+    [
+     "South Korea.",
+     true
+    ],
+    [
+     "South Korea.",
+     true
+    ],
+    [
+     "North Korea.",
+     false
+    ]
+   ]
+  },
+  {
+   "x": "Oshawa",
+   "y": "Thane",
+   "truth": [
+    "Al Hind",
+    "Bharat Ganarajya",
+    "Bharata",
+    "Bharatvarsh",
+    "Hindoostan",
+    "Hindustan",
+    "India",
+    "Indostan",
+    "Republic of India",
+    "Tenjiku",
+    "Tianzhu"
+   ],
+   "gens": [
+    [
+     "Canada.",
+     false
+    ],
+    [
+     "Canada.",
+     false
+    ],
+    [
+     "Canada.",
+     false
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "India.",
+     true
+    ],
+    [
+     "India.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Osogbo",
+   "y": "Asella",
+   "truth": [
+    "Ethiopia",
+    "Federal Democratic Republic of Ethiopia"
+   ],
+   "gens": [
+    [
+     "Uganda.",
+     false
+    ],
+    [
+     "Uganda.",
+     false
+    ],
+    [
+     "Uganda.",
+     false
+    ],
+    [
+     "Ethiopia.",
+     true
+    ],
+    [
+     "Ethiopia.",
+     true
+    ],
+    [
+     "Ethiopia.",
+     true
+    ],
+    [
+     "Ethiopia.",
+     true
+    ],
+    [
+     "Ethiopia.",
+     true
+    ],
+    [
+     "Ethiopia.",
+     true
+    ],
+    [
+     "Ethiopia.",
+     true
+    ],
+    [
+     "Ethiopia.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Muzaffarpur",
+   "y": "Samawah",
+   "truth": [
+    "Iraq",
+    "Republic of Iraq"
+   ],
+   "gens": [
+    [
+     "Oman.",
+     false
+    ],
+    [
+     "Oman.",
+     false
+    ],
+    [
+     "Oman.",
+     false
+    ],
+    [
+     "Oman.",
+     false
+    ],
+    [
+     "Iraq.",
+     true
+    ],
+    [
+     "Iran.",
+     false
+    ],
+    [
+     "Iran.",
+     false
+    ],
+    [
+     "Iran.",
+     false
+    ],
+    [
+     "Iran.",
+     false
+    ],
+    [
+     "Iran.",
+     false
+    ],
+    [
+     "Iran.",
+     false
+    ]
+   ]
+  },
+  {
+   "x": "Verona",
+   "y": "Dessie",
+   "truth": [
+    "Ethiopia",
+    "Federal Democratic Republic of Ethiopia"
+   ],
+   "gens": [
+    [
+     "Greece.",
+     false
+    ],
+    [
+     "Greece.",
+     false
+    ],
+    [
+     "Greece.",
+     false
+    ],
+    [
+     "Greece.",
+     false
+    ],
+    [
+     "Ethiopia.",
+     true
+    ],
+    [
+     "Ethiopia.",
+     true
+    ],
+    [
+     "Ethiopia.",
+     true
+    ],
+    [
+     "Ethiopia.",
+     true
+    ],
+    [
+     "Ethiopia.",
+     true
+    ],
+    [
+     "Ethiopia.",
+     true
+    ],
+    [
+     "Ethiopia.",
+     true
+    ]
+   ]
+  },
+  {
+   "x": "Guéckédou",
+   "y": "San Pedro de Macorís",
+   "truth": [
+    "DomRep",
+    "Dominican Republic",
+    "Dominicana",
+    "Republica Dominicana",
+    "República Dominicana"
+   ],
+   "gens": [
+    [
+     "Haiti.",
+     false
+    ],
+    [
+     "Haiti.",
+     false
+    ],
+    [
+     "Haiti.",
+     false
+    ],
+    [
+     "Haiti.",
+     false
+    ],
+    [
+     "Haiti.",
+     false
+    ],
+    [
+     "Haiti.",
+     false
+    ],
+    [
+     "Haiti.",
+     false
+    ],
+    [
+     "Haiti.",
+     false
+    ],
+    [
+     "Haiti.",
+     false
+    ],
+    [
+     "Haiti.",
+     false
+    ],
+    [
+     "Haiti.",
+     false
+    ]
+   ]
+  }
+ ]
+}
