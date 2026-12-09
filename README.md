@@ -3,6 +3,7 @@
 **When one AI model gets a fact wrong, another model's internal representation of that fact can often fix the answer, with no retraining and no text passed between them.**
 
 📄 **Read the research note:** [Borrowed Knowledge (PDF, 13 pages)](paper/borrowed_knowledge.pdf)
+
 🔗 **Builds on:** [Plato's Key](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key), Hazy Research, Stanford (V. Cheng, J. Liu, M. Yau, C. Ré, Nov 2026)
 
 ![Rotated keys from one model land in the right place in another](figures/fig_maps.png)
