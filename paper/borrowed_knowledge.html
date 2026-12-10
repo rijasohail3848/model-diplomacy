@@ -90,7 +90,7 @@ When a model gets a fact wrong, how often can another model's representation cor
 geography, does it cross languages, and what does the geometry look like when it works?</p>
 
 <p class="intro">Often, quite far. SmolLM2-1.7B, prompted with "Fact: Carora is a city in the country of",
-answers "Canada". We take Qwen2.5-1.5B's hidden state at "Carora", rotate and scale it, and swap it in for SmolLM2's
+answers "Canada". I take Qwen2.5-1.5B's hidden state at "Carora", rotate and scale it, and swap it in for SmolLM2's
 state at a <i>different</i> city. SmolLM2 now answers "Venezuela" (Fig. 1). No weights change, and no text passes
 between the models.</p>
 
@@ -6960,7 +6960,7 @@ z
 </svg>
 <figcaption><b>Figure 1.</b> Where city representations sit inside SmolLM2. Dots: SmolLM2's own keys for cities it knows, coloured by continent. Rings: Qwen's keys for held-out cities after rotation. The 2-D view is a projection that separates continents, fit on SmolLM2's keys alone. Right: for Carora, SmolLM2's own key (cross) sits away from Venezuela and it answers &ldquo;Canada&rdquo;; Qwen's rotated key (star) lands among Venezuelan cities and it answers &ldquo;Venezuela&rdquo;.</figcaption></figure>
 
-<p class="lead">Our main findings:</p>
+<p class="lead">My main findings:</p>
 <ul class="findings">
 <li><b>Rotated keys correct wrong answers.</b> On cities the recipient places in the wrong country, a rotated donor key
 gives the right country 56% of the time for SmolLM2 and 48% for OLMo-2-1B, against 16% and 8% with the recipient's own
@@ -6981,7 +6981,7 @@ rather than missing, and a better-placed key from another model can put it right
 <h2><span>1</span>Rotated keys correct wrong answers</h2>
 <p>Factual recall in language models resembles a key–value lookup. Early and middle layers build a <i>key</i> at the last
 token of the subject ("Carora"), a vector of about 1,500–2,000 numbers; later layers use it to retrieve the answer
-("Venezuela"). Following Plato's Key, we map keys between models with an orthogonal Procrustes rotation and one global
+("Venezuela"). Following Plato's Key, I map keys between models with an orthogonal Procrustes rotation and one global
 scale, ẑ<sub>B</sub> = μ<sub>B</sub> + s·R(z<sub>A</sub> − μ<sub>A</sub>), and swap the mapped key into the recipient (Fig. 2).</p>
 <figure class="">
 <svg viewBox="0 0 620 250" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica Neue, Helvetica, Arial" font-size="12.5">
@@ -7013,9 +7013,9 @@ scale, ẑ<sub>B</sub> = μ<sub>B</sub> + s·R(z<sub>A</sub> − μ<sub>A</sub>)
 </svg><figcaption><b>Figure 2.</b> One swap. The donor's key for the subject is rotated and scaled, then written over the recipient's key for a different subject inside the recipient's own prompt. If the recipient now gives the donor subject's answer, it can only have come from the swapped key.</figcaption></figure>
 <p>The donor is Qwen2.5-1.5B; the recipients are SmolLM2-1.7B and OLMo-2-1B, built by different groups on different data.
 Facts come from Wikidata: about 1,300 cities (country), 1,646 drugs (condition treated) and 2,665 companies (country, at
-most 150 per country). A <i>gap fact</i> is one the donor answers correctly and the recipient does not. We fit the map on
+most 150 per country). A <i>gap fact</i> is one the donor answers correctly and the recipient does not. I fit the map on
 70% of the facts both models recall, select swap layers on a separate validation set, and never use gap facts for either.
-We compare the rotated donor key against the recipient's own key for the same subject, a random rotation, the
+I compare the rotated donor key against the recipient's own key for the same subject, a random rotation, the
 recipient's mean key, and donor-key outputs scored against shuffled answers, over three random splits.</p>
 <figure class="">
 
@@ -7435,7 +7435,7 @@ know, the recipient's own key scores 49%.</p>
 <p class="take">One model's key can supply a fact another model gets wrong, across three domains and two recipients.</p>
 
 <h2><span>2</span>The donor key lands in the right neighbourhood</h2>
-<p>Plato's Key showed that representations are interchangeable. Here we ask <i>where</i> a rotated key lands in the
+<p>Plato's Key showed that representations are interchangeable. Here I ask <i>where</i> a rotated key lands in the
 recipient's space, using the stored city keys from the SmolLM2 experiment. Except for the blending experiment, no model
 is run.</p>
 <div class="tiles">
@@ -7445,7 +7445,7 @@ is run.</p>
 </div>
 <p><b>The two maps align closely.</b> For 331 cities not used to fit the map, the recipient key nearest to the rotated donor
 key belongs to the same city in 225 cases and to a city in the same country in 310 (Fig. 1, left).</p>
-<p><b>Misplaced cities are misfiled.</b> For each of the 74 cities SmolLM2 gets wrong, we take the ten nearest known cities
+<p><b>Misplaced cities are misfiled.</b> For each of the 74 cities SmolLM2 gets wrong, I take the ten nearest known cities
 around SmolLM2's own key and around Qwen's rotated key. The most common country among them is correct for 57% of cities
 around the donor key, 28% around the own key, and none under a random rotation (Fig. 4).</p>
 <div class="keep"><div class="nbs"><div class="nb"><div class="nbh"><b>Carora</b> <span>is in Venezuela. SmolLM2 says
@@ -7461,7 +7461,7 @@ around the donor key, 28% around the own key, and none under a random rotation (
 <p class="tcap"><b>Figure 4.</b> The five nearest known cities in SmolLM2's space, around its own key (left) and Qwen's
 rotated key (right). Green: correct country. SmolLM2 files Gqeberha among Egyptian cities; Qwen's key places it among
 southern African ones.</p></div>
-<p><b>Blending moves the answer across the map.</b> We interpolate between the two keys, (1−α)·own + α·donor, and re-run
+<p><b>Blending moves the answer across the map.</b> I interpolate between the two keys, (1−α)·own + α·donor, and re-run
 the 74 swaps at each α. Accuracy rises from 14% at α = 0 to 66% at α = 0.7–0.8 and is 61% at α = 1 (Fig. 5). Answers
 rarely jump straight to the right one; they move geographically, often through the right region first (Table 2).</p>
 <figure class="">
@@ -8254,7 +8254,7 @@ iVBORw0KGgoAAAANSUhEUgAAAAwAAADnCAYAAAAq9remAAABJklEQVR4nOVYMZLEMAziPP7/a6/YxrBv
 <p class="take">The recipient's representation is often in the wrong place. A rotated key from another model puts it back.</p>
 
 <h2><span>3</span>Keys cross scripts</h2>
-<p>We fit the rotation on English names only. Then we give the donor each name in Arabic, Chinese, Japanese, German or
+<p>I fit the rotation on English names only. Then I give the donor each name in Arabic, Chinese, Japanese, German or
 French, rotate its key with the English-fit map, and swap it into SmolLM2, which sees only English. For example, Qwen
 reads <span lang="ar">فرنسا</span> (France), and SmolLM2, prompted about a different country's capital, answers "Paris".</p>
 <figure class="">
@@ -9178,8 +9178,8 @@ n = 5), but at the level of single facts they do not identify the donor's mistak
 only on which entity a name denotes but on where it sits among everything else they know. This is a small study, with one
 donor, two recipients of 1–2B parameters, and one-hop facts. If the donor can simply be asked, it is right on every gap
 fact by construction, so the result is about shared representations rather than a replacement for asking. The recipient
-must already be able to produce the answer word; the key selects, it does not teach a new name. We have not yet checked
-which of our gap facts are dark memories in Plato's Key's sense, and "gets it wrong" rests on one prompt.</p>
+must already be able to produce the answer word; the key selects, it does not teach a new name. I have not yet checked
+which of my gap facts are dark memories in Plato's Key's sense, and "gets it wrong" rests on one prompt.</p>
 <p>Two directions seem most promising: understanding the shared geometry, with more and larger model pairs, per-domain
 layer selection and multi-hop facts; and asking when another model's representation is a cheaper fix than retraining.</p>
 
