@@ -4,13 +4,13 @@
 
 [Plato's Key](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key) (Cheng, Liu, Yau, Ré, 2026) showed that a rotation and one global scale, fit in closed form, let one LLM use another's representations. As a proof of concept, rotated donor keys also unlocked 18% of a recipient's *dark memories*: facts it stores but fails to recall. How far does this go when the recipient gets a fact wrong? Does it hold beyond simple factual recall, across scripts, and what does the geometry look like when it works?
 
-For example, SmolLM2-1.7B, prompted with "Fact: Carora is a city in the country of", answers "Canada". We take Qwen2.5-1.5B's hidden state at "Carora", rotate and scale it, and swap it in for SmolLM2's state at a *different* city. SmolLM2 answers "Venezuela" (Fig. 1).
+For example, SmolLM2-1.7B, prompted with "Fact: Carora is a city in the country of", answers "Canada". I take Qwen2.5-1.5B's hidden state at "Carora", rotate and scale it, and swap it in for SmolLM2's state at a *different* city. SmolLM2 answers "Venezuela" (Fig. 1).
 
 ![Rotated donor keys land among the right cities in the recipient's space](figures/fig_maps.png)
 
 *Figure 1. City keys in SmolLM2's representation space (dots) and Qwen's rotated keys for held-out cities (rings), in a 2-D projection fit on SmolLM2's keys alone. Right: SmolLM2's own key for Carora sits away from Venezuela; Qwen's rotated key lands among Venezuelan cities.*
 
-Our main findings:
+My main findings:
 
 - **Rotated donor keys correct facts the recipient gets wrong.** On cities the recipient places in the wrong country, the rotated donor key gives the right country 56% of the time for SmolLM2 and 48% for OLMo-2-1B, against 16% and 8% for the recipient's own key and under 1% for controls (Fig. 2).
 - **The effect holds beyond geography.** Drugs (what they treat): 34% vs 12%. Companies (home country): 25% vs 8%.
@@ -21,7 +21,7 @@ These results fit Plato's Key's reading of failed recall: often the recipient's 
 
 ## 1. Rotated keys correct wrong answers
 
-We use Qwen2.5-1.5B as donor and SmolLM2-1.7B and OLMo-2-1B as recipients, with facts from Wikidata. A *gap fact* is one the donor answers correctly and the recipient does not. We fit the map on 70% of facts both models recall, never on gap facts, and swap each gap subject's key into a prompt about a different subject with a different answer, so a correct answer can only come from the swapped key.
+I use Qwen2.5-1.5B as donor and SmolLM2-1.7B and OLMo-2-1B as recipients, with facts from Wikidata. A *gap fact* is one the donor answers correctly and the recipient does not. I fit the map on 70% of facts both models recall, never on gap facts, and swap each gap subject's key into a prompt about a different subject with a different answer, so a correct answer can only come from the swapped key.
 
 ![Accuracy on gap facts](figures/fig_gaps.png)
 
@@ -41,7 +41,7 @@ The effect survives the obvious confounds. Restricting to cases where the recipi
 
 ## 2. Why it works: the donor key lands in the right neighbourhood
 
-Plato's Key showed that representations are interchangeable. We look at *where* a rotated key lands in the recipient's space, using stored keys only.
+Plato's Key showed that representations are interchangeable. I look at *where* a rotated key lands in the recipient's space, using stored keys only.
 
 - **The maps align closely.** For 331 held-out cities, the nearest recipient key to the rotated donor key is the same city in 225 cases (68%) and a city in the same country in 310 (94%). Under a random rotation: 0.3%.
 - **Misplaced cities are misfiled.** Among the ten nearest known cities, the majority country is correct 57% of the time around the donor key and 28% around the recipient's own key. SmolLM2 files Gqeberha among Egyptian cities; Qwen's key places it next to Bulawayo, Potchefstroom and Gaborone.
@@ -59,7 +59,7 @@ Plato's Key showed that representations are interchangeable. We look at *where* 
 
 ## 3. Keys cross scripts
 
-We fit the rotation on English names only, then give the donor each name in Arabic, Chinese, Japanese, German or French. The recipient sees only English.
+I fit the rotation on English names only, then give the donor each name in Arabic, Chinese, Japanese, German or French. The recipient sees only English.
 
 ![Transfer across languages](figures/fig_languages.png)
 
@@ -82,7 +82,7 @@ For non-Latin scripts the recipient alone gets 8–12% right; the donor's key fr
 
 ## Looking ahead
 
-Rotated keys from one LLM can correct another's wrong answers, and the geometry suggests why: models agree not only on which entity a name denotes but on where it sits among everything else they know. This is a small study (1–2B models, one donor, one-hop facts), and we have not yet checked which of our gap facts are dark memories in Plato's Key's sense. Natural next steps: more and larger model pairs, per-domain layer selection, and multi-hop relations.
+Rotated keys from one LLM can correct another's wrong answers, and the geometry suggests why: models agree not only on which entity a name denotes but on where it sits among everything else they know. This is a small study (1–2B models, one donor, one-hop facts), and I have not yet checked which of my gap facts are dark memories in Plato's Key's sense. Natural next steps: more and larger model pairs, per-domain layer selection, and multi-hop relations.
 
 ## Reproduce
 
